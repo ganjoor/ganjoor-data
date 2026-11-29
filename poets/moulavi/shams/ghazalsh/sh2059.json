@@ -33,7 +33,7 @@
       "Text": "گفت لَبَم ناگهان نامِ گل و گل‌سِتان",
       "CoupletIndex": 0,
       "SectionIndex1": 0,
-      "CoupletSummary": "ناگهان نام گل و گلستان از دهانم بیرون آمد.\u00A0 آن زیبا رو آمد و بر دهانم زد ( که )"
+      "CoupletSummary": "ناگهان نام گل و گلستان از دهانم بیرون آمد. بعد آن منی که به هیچ چیز معتقد نیست و سرچشمه وجود همه موجودات را از به وجود آمدن هستی میداند زد بر دهانم"
     },
     {
       "VOrder": 2,
@@ -48,7 +48,7 @@
       "Text": "گفت که سلطان مَنم، جانِ گلستان مَنم",
       "CoupletIndex": 1,
       "SectionIndex1": 0,
-      "CoupletSummary": "حضرت در اینجا یعنی در حضورِ"
+      "CoupletSummary": "منشأ تمام اتفاقات خودت هستی آن را به گردن خدا و پیغمبر نینداز\u00A0"
     },
     {
       "VOrder": 4,
@@ -93,7 +93,7 @@
       "Text": "جُغد بُوَد کو به باغ یادِ خَرابه کند",
       "CoupletIndex": 4,
       "SectionIndex1": 0,
-      "CoupletSummary": "\u00A0معنی درست این بیت شاید این باشد که پرنده ای که در باغ زیبا خوش نیست و یاد ویرانه می‌کند جغد است که به خرابه عادت دارد و نه باغ و سزاوار بودن در باغ نیست.. و پرنده ای که در بهار و زیبایی های آن مست و خوش نباشد و به یاد پاییز باشد زاغ و کلاغ است که در فصل پاییز و سردی و ریختن برگ درختان می‌خواند و شایسته حضور در بهار دل انگیز نیست و درکی از آن ندارد"
+      "CoupletSummary": "\u00A0کسی که به دیگران اعتقاد دارد مانند جغدی است که به جای باغ درون خود ، میرود سراغ خرابه به دنبال موش برای امرار معاش ، زاغ هم مثال دیگریست"
     },
     {
       "VOrder": 10,
@@ -191,6 +191,54 @@
       "Text": "دُزدِ مَرا باد داد آن دَغَلِ کَژنِشان",
       "CoupletIndex": 10,
       "SectionIndex1": 0
+    }
+  ],
+  "LiteraryTags": [
+    {
+      "CoupletIndex": 7,
+      "DeviceId": 2,
+      "Uncertain": false,
+      "Origin": "Editor",
+      "MachineGenerated": false,
+      "Parts": [
+        {
+          "SlotId": 5,
+          "CoupletIndex": 7,
+          "Misra": 1,
+          "WordStart": 2,
+          "WordEnd": 2,
+          "ConceptId": 75
+        },
+        {
+          "SlotId": 6,
+          "CoupletIndex": -1,
+          "Misra": 0,
+          "ConceptId": 1149
+        }
+      ]
+    },
+    {
+      "CoupletIndex": 7,
+      "DeviceId": 2,
+      "Uncertain": false,
+      "Origin": "Editor",
+      "MachineGenerated": false,
+      "Parts": [
+        {
+          "SlotId": 5,
+          "CoupletIndex": 7,
+          "Misra": 1,
+          "WordStart": 4,
+          "WordEnd": 4,
+          "ConceptId": 969
+        },
+        {
+          "SlotId": 6,
+          "CoupletIndex": -1,
+          "Misra": 0,
+          "ConceptId": 760
+        }
+      ]
     }
   ]
 }

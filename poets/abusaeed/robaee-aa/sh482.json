@@ -57,5 +57,45 @@
       "CoupletIndex": 1,
       "SectionIndex1": 0
     }
+  ],
+  "LiteraryTags": [
+    {
+      "CoupletIndex": 1,
+      "DeviceId": 1,
+      "Uncertain": false,
+      "Origin": "Editor",
+      "MachineGenerated": false,
+      "Parts": [
+        {
+          "SlotId": 1,
+          "CoupletIndex": 1,
+          "Misra": 2,
+          "WordStart": 2,
+          "WordEnd": 2,
+          "ConceptId": 1285
+        },
+        {
+          "SlotId": 2,
+          "CoupletIndex": 1,
+          "Misra": 1,
+          "WordStart": 5,
+          "WordEnd": 6,
+          "ConceptId": 1286
+        },
+        {
+          "SlotId": 3,
+          "CoupletIndex": -1,
+          "Misra": 0,
+          "Text": "بیکار نبودن ضمن حضور نداشتن در کار"
+        },
+        {
+          "SlotId": 4,
+          "CoupletIndex": 1,
+          "Misra": 1,
+          "WordStart": 4,
+          "WordEnd": 4
+        }
+      ]
+    }
   ]
 }

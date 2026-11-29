@@ -342,5 +342,77 @@
       "CoupletIndex": 20,
       "SectionIndex1": 0
     }
+  ],
+  "LiteraryTags": [
+    {
+      "CoupletIndex": 1,
+      "DeviceId": 6,
+      "Uncertain": false,
+      "Origin": "Editor",
+      "MachineGenerated": false,
+      "Parts": [
+        {
+          "SlotId": 13,
+          "CoupletIndex": 1,
+          "Misra": 2,
+          "WordStart": 1,
+          "WordEnd": 1
+        },
+        {
+          "SlotId": 14,
+          "CoupletIndex": 1,
+          "Misra": 2,
+          "WordStart": 5,
+          "WordEnd": 5
+        }
+      ]
+    },
+    {
+      "CoupletIndex": 1,
+      "DeviceId": 20,
+      "Uncertain": false,
+      "Note": "واج آرایی ر",
+      "Origin": "Editor",
+      "MachineGenerated": false,
+      "Parts": [
+        {
+          "SlotId": 50,
+          "CoupletIndex": 1,
+          "Misra": 1,
+          "WordStart": 1,
+          "WordEnd": 8
+        }
+      ]
+    },
+    {
+      "CoupletIndex": 8,
+      "DeviceId": 8,
+      "Uncertain": false,
+      "Origin": "Editor",
+      "MachineGenerated": false,
+      "Parts": [
+        {
+          "SlotId": 17,
+          "CoupletIndex": 8,
+          "Misra": 1,
+          "WordStart": 4,
+          "WordEnd": 4
+        },
+        {
+          "SlotId": 17,
+          "CoupletIndex": 8,
+          "Misra": 1,
+          "WordStart": 10,
+          "WordEnd": 10
+        },
+        {
+          "SlotId": 17,
+          "CoupletIndex": 8,
+          "Misra": 2,
+          "WordStart": 3,
+          "WordEnd": 3
+        }
+      ]
+    }
   ]
 }

@@ -1012,5 +1012,121 @@
       "SectionIndex1": 0,
       "SectionIndex2": 35
     }
+  ],
+  "LiteraryTags": [
+    {
+      "CoupletIndex": 0,
+      "DeviceId": 2,
+      "Uncertain": false,
+      "Origin": "Editor",
+      "MachineGenerated": false,
+      "Parts": [
+        {
+          "SlotId": 5,
+          "CoupletIndex": 0,
+          "Misra": 1,
+          "WordStart": 3,
+          "WordEnd": 3,
+          "ConceptId": 1287
+        },
+        {
+          "SlotId": 6,
+          "CoupletIndex": -1,
+          "Misra": 0,
+          "ConceptId": 1288
+        }
+      ]
+    },
+    {
+      "CoupletIndex": 0,
+      "DeviceId": 13,
+      "Uncertain": false,
+      "Origin": "Editor",
+      "MachineGenerated": false,
+      "Parts": [
+        {
+          "SlotId": 32,
+          "CoupletIndex": 0,
+          "Misra": 1,
+          "WordStart": 3,
+          "WordEnd": 3
+        },
+        {
+          "SlotId": 33,
+          "CoupletIndex": 0,
+          "Misra": 1,
+          "WordStart": 5,
+          "WordEnd": 6
+        }
+      ]
+    },
+    {
+      "CoupletIndex": 0,
+      "DeviceId": 13,
+      "Uncertain": false,
+      "Origin": "Editor",
+      "MachineGenerated": false,
+      "Parts": [
+        {
+          "SlotId": 32,
+          "CoupletIndex": 0,
+          "Misra": 1,
+          "WordStart": 3,
+          "WordEnd": 3
+        },
+        {
+          "SlotId": 33,
+          "CoupletIndex": 0,
+          "Misra": 2,
+          "WordStart": 3,
+          "WordEnd": 4
+        }
+      ]
+    },
+    {
+      "CoupletIndex": 1,
+      "DeviceId": 4,
+      "Uncertain": false,
+      "Origin": "Editor",
+      "MachineGenerated": false,
+      "Parts": [
+        {
+          "SlotId": 9,
+          "CoupletIndex": 1,
+          "Misra": 2,
+          "WordStart": 3,
+          "WordEnd": 5
+        },
+        {
+          "SlotId": 10,
+          "CoupletIndex": -1,
+          "Misra": 0,
+          "ConceptId": 1289
+        }
+      ]
+    },
+    {
+      "CoupletIndex": 8,
+      "DeviceId": 6,
+      "Uncertain": true,
+      "Origin": "Editor",
+      "MachineGenerated": false,
+      "Parts": [
+        {
+          "SlotId": 13,
+          "CoupletIndex": 8,
+          "Misra": 1,
+          "WordStart": 7,
+          "WordEnd": 8
+        },
+        {
+          "SlotId": 14,
+          "CoupletIndex": 8,
+          "Misra": 2,
+          "WordStart": 6,
+          "WordEnd": 7
+        }
+      ]
+    }
   ]
 }

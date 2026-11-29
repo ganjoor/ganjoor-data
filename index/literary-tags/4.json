@@ -4032,6 +4032,29 @@
     ]
   },
   {
+    "PoemId": 7893,
+    "CoupletIndex": 1,
+    "DeviceId": 4,
+    "Uncertain": false,
+    "Origin": "Editor",
+    "MachineGenerated": false,
+    "Parts": [
+      {
+        "SlotId": 9,
+        "CoupletIndex": 1,
+        "Misra": 2,
+        "WordStart": 3,
+        "WordEnd": 5
+      },
+      {
+        "SlotId": 10,
+        "CoupletIndex": -1,
+        "Misra": 0,
+        "ConceptId": 1289
+      }
+    ]
+  },
+  {
     "PoemId": 63820,
     "CoupletIndex": 21,
     "DeviceId": 4,

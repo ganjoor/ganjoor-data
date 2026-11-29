@@ -2420,6 +2420,30 @@
     ]
   },
   {
+    "PoemId": 2384,
+    "CoupletIndex": 3,
+    "DeviceId": 6,
+    "Uncertain": false,
+    "Origin": "Editor",
+    "MachineGenerated": false,
+    "Parts": [
+      {
+        "SlotId": 13,
+        "CoupletIndex": 3,
+        "Misra": 1,
+        "WordStart": 1,
+        "WordEnd": 1
+      },
+      {
+        "SlotId": 14,
+        "CoupletIndex": 3,
+        "Misra": 1,
+        "WordStart": 4,
+        "WordEnd": 4
+      }
+    ]
+  },
+  {
     "PoemId": 2386,
     "CoupletIndex": 7,
     "DeviceId": 6,
@@ -6133,6 +6157,54 @@
     ]
   },
   {
+    "PoemId": 4017,
+    "CoupletIndex": 1,
+    "DeviceId": 6,
+    "Uncertain": false,
+    "Origin": "Editor",
+    "MachineGenerated": false,
+    "Parts": [
+      {
+        "SlotId": 13,
+        "CoupletIndex": 1,
+        "Misra": 2,
+        "WordStart": 1,
+        "WordEnd": 1
+      },
+      {
+        "SlotId": 14,
+        "CoupletIndex": 1,
+        "Misra": 2,
+        "WordStart": 5,
+        "WordEnd": 5
+      }
+    ]
+  },
+  {
+    "PoemId": 7893,
+    "CoupletIndex": 8,
+    "DeviceId": 6,
+    "Uncertain": true,
+    "Origin": "Editor",
+    "MachineGenerated": false,
+    "Parts": [
+      {
+        "SlotId": 13,
+        "CoupletIndex": 8,
+        "Misra": 1,
+        "WordStart": 7,
+        "WordEnd": 8
+      },
+      {
+        "SlotId": 14,
+        "CoupletIndex": 8,
+        "Misra": 2,
+        "WordStart": 6,
+        "WordEnd": 7
+      }
+    ]
+  },
+  {
     "PoemId": 9325,
     "CoupletIndex": 5,
     "DeviceId": 6,
@@ -6178,6 +6250,126 @@
         "Misra": 2,
         "WordStart": 12,
         "WordEnd": 12
+      }
+    ]
+  },
+  {
+    "PoemId": 10540,
+    "CoupletIndex": 0,
+    "DeviceId": 6,
+    "Uncertain": false,
+    "Origin": "Editor",
+    "MachineGenerated": false,
+    "Parts": [
+      {
+        "SlotId": 13,
+        "CoupletIndex": 0,
+        "Misra": 1,
+        "WordStart": 7,
+        "WordEnd": 7
+      },
+      {
+        "SlotId": 14,
+        "CoupletIndex": 0,
+        "Misra": 2,
+        "WordStart": 7,
+        "WordEnd": 7
+      }
+    ]
+  },
+  {
+    "PoemId": 66040,
+    "CoupletIndex": 0,
+    "DeviceId": 6,
+    "Uncertain": false,
+    "Origin": "Editor",
+    "MachineGenerated": false,
+    "Parts": [
+      {
+        "SlotId": 13,
+        "CoupletIndex": 0,
+        "Misra": 2,
+        "WordStart": 1,
+        "WordEnd": 1
+      },
+      {
+        "SlotId": 14,
+        "CoupletIndex": 0,
+        "Misra": 2,
+        "WordStart": 6,
+        "WordEnd": 6
+      }
+    ]
+  },
+  {
+    "PoemId": 66040,
+    "CoupletIndex": 1,
+    "DeviceId": 6,
+    "Uncertain": false,
+    "Origin": "Editor",
+    "MachineGenerated": false,
+    "Parts": [
+      {
+        "SlotId": 13,
+        "CoupletIndex": 1,
+        "Misra": 1,
+        "WordStart": 3,
+        "WordEnd": 3
+      },
+      {
+        "SlotId": 14,
+        "CoupletIndex": 1,
+        "Misra": 2,
+        "WordStart": 2,
+        "WordEnd": 2
+      }
+    ]
+  },
+  {
+    "PoemId": 66040,
+    "CoupletIndex": 1,
+    "DeviceId": 6,
+    "Uncertain": false,
+    "Origin": "Editor",
+    "MachineGenerated": false,
+    "Parts": [
+      {
+        "SlotId": 13,
+        "CoupletIndex": 1,
+        "Misra": 1,
+        "WordStart": 5,
+        "WordEnd": 5
+      },
+      {
+        "SlotId": 14,
+        "CoupletIndex": 1,
+        "Misra": 2,
+        "WordStart": 6,
+        "WordEnd": 6
+      }
+    ]
+  },
+  {
+    "PoemId": 66040,
+    "CoupletIndex": 5,
+    "DeviceId": 6,
+    "Uncertain": false,
+    "Origin": "Editor",
+    "MachineGenerated": false,
+    "Parts": [
+      {
+        "SlotId": 13,
+        "CoupletIndex": 5,
+        "Misra": 1,
+        "WordStart": 5,
+        "WordEnd": 5
+      },
+      {
+        "SlotId": 14,
+        "CoupletIndex": 5,
+        "Misra": 2,
+        "WordStart": 4,
+        "WordEnd": 4
       }
     ]
   }

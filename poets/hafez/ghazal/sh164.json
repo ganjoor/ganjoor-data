@@ -191,6 +191,37 @@
       ]
     },
     {
+      "CoupletIndex": 2,
+      "DeviceId": 1,
+      "Uncertain": false,
+      "Origin": "Editor",
+      "MachineGenerated": false,
+      "Parts": [
+        {
+          "SlotId": 1,
+          "CoupletIndex": 2,
+          "Misra": 1,
+          "WordStart": 7,
+          "WordEnd": 7,
+          "ConceptId": 989
+        },
+        {
+          "SlotId": 2,
+          "CoupletIndex": 2,
+          "Misra": 1,
+          "WordStart": 6,
+          "WordEnd": 6,
+          "ConceptId": 1274
+        },
+        {
+          "SlotId": 3,
+          "CoupletIndex": -1,
+          "Misra": 0,
+          "Text": "از نظر سخت بودن"
+        }
+      ]
+    },
+    {
       "CoupletIndex": 4,
       "DeviceId": 1,
       "Uncertain": false,

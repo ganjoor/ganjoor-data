@@ -11,7 +11,7 @@ allowlisted to contain none of the site's user-account-linked data
 the application this data set is exported from, or want to run your own copy of Ganjoor locally
 using this data.
 
-Currently tracks **246 poets** / **139417 poems**, generated 2026-11-20T14:18:42.1181600Z.
+Currently tracks **247 poets** / **139583 poems**, generated 2026-11-29T06:18:05.6900929Z.
 
 ## Where do I start?
 

@@ -57,5 +57,29 @@
       "CoupletIndex": 1,
       "SectionIndex1": 0
     }
+  ],
+  "LiteraryTags": [
+    {
+      "CoupletIndex": 1,
+      "DeviceId": 10,
+      "Uncertain": false,
+      "Origin": "Editor",
+      "MachineGenerated": false,
+      "Parts": [
+        {
+          "SlotId": 19,
+          "CoupletIndex": 1,
+          "Misra": 1,
+          "WordStart": 6,
+          "WordEnd": 6
+        },
+        {
+          "SlotId": 20,
+          "CoupletIndex": -1,
+          "Misra": 0,
+          "ConceptId": 436
+        }
+      ]
+    }
   ]
 }

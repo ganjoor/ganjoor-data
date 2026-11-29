@@ -5037,6 +5037,38 @@
   },
   {
     "PoemId": 2293,
+    "CoupletIndex": 2,
+    "DeviceId": 1,
+    "Uncertain": false,
+    "Origin": "Editor",
+    "MachineGenerated": false,
+    "Parts": [
+      {
+        "SlotId": 1,
+        "CoupletIndex": 2,
+        "Misra": 1,
+        "WordStart": 7,
+        "WordEnd": 7,
+        "ConceptId": 989
+      },
+      {
+        "SlotId": 2,
+        "CoupletIndex": 2,
+        "Misra": 1,
+        "WordStart": 6,
+        "WordEnd": 6,
+        "ConceptId": 1274
+      },
+      {
+        "SlotId": 3,
+        "CoupletIndex": -1,
+        "Misra": 0,
+        "Text": "از نظر سخت بودن"
+      }
+    ]
+  },
+  {
+    "PoemId": 2293,
     "CoupletIndex": 4,
     "DeviceId": 1,
     "Uncertain": false,
@@ -17276,6 +17308,173 @@
     ]
   },
   {
+    "PoemId": 10540,
+    "CoupletIndex": 4,
+    "DeviceId": 1,
+    "Uncertain": false,
+    "Origin": "Editor",
+    "MachineGenerated": false,
+    "Parts": [
+      {
+        "SlotId": 1,
+        "CoupletIndex": 4,
+        "Misra": 2,
+        "WordStart": 1,
+        "WordEnd": 2,
+        "ConceptId": 1263
+      },
+      {
+        "SlotId": 2,
+        "CoupletIndex": 4,
+        "Misra": 2,
+        "WordStart": 5,
+        "WordEnd": 5,
+        "ConceptId": 1264
+      },
+      {
+        "SlotId": 3,
+        "CoupletIndex": -1,
+        "Misra": 0,
+        "Text": "از نظر نداشتن دل و عقل"
+      }
+    ]
+  },
+  {
+    "PoemId": 10540,
+    "CoupletIndex": 6,
+    "DeviceId": 1,
+    "Uncertain": false,
+    "Origin": "Editor",
+    "MachineGenerated": false,
+    "Parts": [
+      {
+        "SlotId": 1,
+        "CoupletIndex": 6,
+        "Misra": 2,
+        "WordStart": 7,
+        "WordEnd": 7,
+        "ConceptId": 1267
+      },
+      {
+        "SlotId": 2,
+        "CoupletIndex": 6,
+        "Misra": 2,
+        "WordStart": 6,
+        "WordEnd": 6,
+        "ConceptId": 1268
+      },
+      {
+        "SlotId": 3,
+        "CoupletIndex": -1,
+        "Misra": 0,
+        "Text": "از نظر بی خبری و غفلت"
+      }
+    ]
+  },
+  {
+    "PoemId": 10540,
+    "CoupletIndex": 8,
+    "DeviceId": 1,
+    "Uncertain": false,
+    "Origin": "Editor",
+    "MachineGenerated": false,
+    "Parts": [
+      {
+        "SlotId": 1,
+        "CoupletIndex": 8,
+        "Misra": 2,
+        "WordStart": 4,
+        "WordEnd": 4,
+        "ConceptId": 1269
+      },
+      {
+        "SlotId": 2,
+        "CoupletIndex": 8,
+        "Misra": 1,
+        "WordStart": 5,
+        "WordEnd": 5,
+        "ConceptId": 1270
+      },
+      {
+        "SlotId": 3,
+        "CoupletIndex": -1,
+        "Misra": 0,
+        "Text": "سر پایین انداختن و بی خبر بودن"
+      }
+    ]
+  },
+  {
+    "PoemId": 10540,
+    "CoupletIndex": 40,
+    "DeviceId": 1,
+    "Uncertain": false,
+    "Origin": "Editor",
+    "MachineGenerated": false,
+    "Parts": [
+      {
+        "SlotId": 1,
+        "CoupletIndex": 40,
+        "Misra": 1,
+        "WordStart": 5,
+        "WordEnd": 5,
+        "ConceptId": 1272
+      },
+      {
+        "SlotId": 2,
+        "CoupletIndex": 40,
+        "Misra": 1,
+        "WordStart": 4,
+        "WordEnd": 4,
+        "ConceptId": 1118
+      },
+      {
+        "SlotId": 3,
+        "CoupletIndex": -1,
+        "Misra": 0,
+        "Text": "از نظر رساندن انسان به خوشبختی"
+      }
+    ]
+  },
+  {
+    "PoemId": 20990,
+    "CoupletIndex": 1,
+    "DeviceId": 1,
+    "Uncertain": false,
+    "Origin": "Editor",
+    "MachineGenerated": false,
+    "Parts": [
+      {
+        "SlotId": 1,
+        "CoupletIndex": 1,
+        "Misra": 2,
+        "WordStart": 2,
+        "WordEnd": 2,
+        "ConceptId": 1285
+      },
+      {
+        "SlotId": 2,
+        "CoupletIndex": 1,
+        "Misra": 1,
+        "WordStart": 5,
+        "WordEnd": 6,
+        "ConceptId": 1286
+      },
+      {
+        "SlotId": 3,
+        "CoupletIndex": -1,
+        "Misra": 0,
+        "Text": "بیکار نبودن ضمن حضور نداشتن در کار"
+      },
+      {
+        "SlotId": 4,
+        "CoupletIndex": 1,
+        "Misra": 1,
+        "WordStart": 4,
+        "WordEnd": 4
+      }
+    ]
+  },
+  {
     "PoemId": 25224,
     "CoupletIndex": 2,
     "DeviceId": 1,
@@ -17305,6 +17504,187 @@
         "CoupletIndex": -1,
         "Misra": 0,
         "Text": "سرخی"
+      }
+    ]
+  },
+  {
+    "PoemId": 25306,
+    "CoupletIndex": 4,
+    "DeviceId": 1,
+    "Uncertain": false,
+    "Origin": "Editor",
+    "MachineGenerated": false,
+    "Parts": [
+      {
+        "SlotId": 1,
+        "CoupletIndex": 4,
+        "Misra": 1,
+        "WordStart": 1,
+        "WordEnd": 1,
+        "ConceptId": 1283
+      },
+      {
+        "SlotId": 2,
+        "CoupletIndex": 4,
+        "Misra": 1,
+        "WordStart": 2,
+        "WordEnd": 2,
+        "ConceptId": 75
+      }
+    ]
+  },
+  {
+    "PoemId": 25306,
+    "CoupletIndex": 4,
+    "DeviceId": 1,
+    "Uncertain": false,
+    "Origin": "Editor",
+    "MachineGenerated": false,
+    "Parts": [
+      {
+        "SlotId": 1,
+        "CoupletIndex": 4,
+        "Misra": 1,
+        "WordStart": 5,
+        "WordEnd": 5,
+        "ConceptId": 1284
+      },
+      {
+        "SlotId": 2,
+        "CoupletIndex": 4,
+        "Misra": 1,
+        "WordStart": 6,
+        "WordEnd": 6,
+        "ConceptId": 284
+      }
+    ]
+  },
+  {
+    "PoemId": 66040,
+    "CoupletIndex": 1,
+    "DeviceId": 1,
+    "Uncertain": false,
+    "Note": "با هر قدمی که راه می‌رفت خدا را شکر میکرد و انکار دانه ای از شکر می کاشت",
+    "Origin": "Editor",
+    "MachineGenerated": false,
+    "Parts": [
+      {
+        "SlotId": 1,
+        "CoupletIndex": 1,
+        "Misra": 2,
+        "WordStart": 4,
+        "WordEnd": 4,
+        "ConceptId": 1275
+      },
+      {
+        "SlotId": 2,
+        "CoupletIndex": 1,
+        "Misra": 2,
+        "WordStart": 3,
+        "WordEnd": 3,
+        "ConceptId": 68
+      },
+      {
+        "SlotId": 3,
+        "CoupletIndex": -1,
+        "Misra": 0,
+        "Text": "از نظر به نتیجه رسیدن"
+      }
+    ]
+  },
+  {
+    "PoemId": 66040,
+    "CoupletIndex": 4,
+    "DeviceId": 1,
+    "Uncertain": false,
+    "Origin": "Editor",
+    "MachineGenerated": false,
+    "Parts": [
+      {
+        "SlotId": 1,
+        "CoupletIndex": 4,
+        "Misra": 2,
+        "WordStart": 2,
+        "WordEnd": 2,
+        "ConceptId": 1272
+      },
+      {
+        "SlotId": 2,
+        "CoupletIndex": 4,
+        "Misra": 2,
+        "WordStart": 1,
+        "WordEnd": 1,
+        "ConceptId": 147
+      },
+      {
+        "SlotId": 3,
+        "CoupletIndex": -1,
+        "Misra": 0,
+        "Text": "از نظر به خوشبختی و عزت رسیدن"
+      }
+    ]
+  },
+  {
+    "PoemId": 66040,
+    "CoupletIndex": 5,
+    "DeviceId": 1,
+    "Uncertain": false,
+    "Origin": "Editor",
+    "MachineGenerated": false,
+    "Parts": [
+      {
+        "SlotId": 1,
+        "CoupletIndex": 5,
+        "Misra": 2,
+        "WordStart": 2,
+        "WordEnd": 2,
+        "ConceptId": 1276
+      },
+      {
+        "SlotId": 2,
+        "CoupletIndex": 5,
+        "Misra": 2,
+        "WordStart": 1,
+        "WordEnd": 1,
+        "ConceptId": 902
+      },
+      {
+        "SlotId": 3,
+        "CoupletIndex": -1,
+        "Misra": 0,
+        "Text": "به خوشبختی رساندن"
+      }
+    ]
+  },
+  {
+    "PoemId": 66040,
+    "CoupletIndex": 6,
+    "DeviceId": 1,
+    "Uncertain": false,
+    "Origin": "Editor",
+    "MachineGenerated": false,
+    "Parts": [
+      {
+        "SlotId": 1,
+        "CoupletIndex": 6,
+        "Misra": 2,
+        "WordStart": 2,
+        "WordEnd": 2,
+        "ConceptId": 1277
+      },
+      {
+        "SlotId": 2,
+        "CoupletIndex": 6,
+        "Misra": 2,
+        "WordStart": 1,
+        "WordEnd": 1,
+        "ConceptId": 1278
+      },
+      {
+        "SlotId": 3,
+        "CoupletIndex": -1,
+        "Misra": 0,
+        "Text": "از نظر سرعت"
       }
     ]
   }

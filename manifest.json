@@ -1,15 +1,15 @@
 {
   "SchemaVersion": 4,
-  "GeneratedAtUtc": "2026-11-20T14:18:42.1181600Z",
-  "PoetsCount": 246,
-  "PoemsCount": 139417,
+  "GeneratedAtUtc": "2026-11-29T06:18:05.6900929Z",
+  "PoetsCount": 247,
+  "PoemsCount": 139583,
   "PeopleCount": 662,
   "LocationsCount": 200,
   "GeoTagsCount": 186,
-  "PersonTagsCount": 5725,
-  "LiteraryDevicesCount": 17,
-  "LiteraryConceptsCount": 1261,
-  "LiteraryTagsCount": 2987,
+  "PersonTagsCount": 5726,
+  "LiteraryDevicesCount": 23,
+  "LiteraryConceptsCount": 1289,
+  "LiteraryTagsCount": 3043,
   "PersonIndexShardSize": 500,
   "IdIndexShardSize": 2000,
   "UrlTemplates": {
@@ -1260,6 +1260,11 @@
       "Id": 247,
       "Nickname": "عماد خراسانی",
       "FullUrl": "/emad"
+    },
+    {
+      "Id": 248,
+      "Nickname": "دولتشاه سمرقندی",
+      "FullUrl": "/dowlatshah"
     }
   ]
 }

@@ -24,17 +24,6 @@
     {
       "Index": 1,
       "Number": 2,
-      "SectionType": "WholePoem",
-      "VerseType": "First",
-      "RhymeLetters": "ر",
-      "PlainText": "بسوخت غیرو چو من نامده ازان منصور\r\nکه در طریق سخن شاعرم روش هموار\r\nسوخت غیر و چو من نامده منصور\r\nدر طریق سخن شاعر مشهور",
-      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبسوخت غیرو چو من نامده ازان منصور\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eکه در طریق سخن شاعرم روش هموار\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b2\u0022 id=\u0022bn2\u0022\u003E\u003Cp\u003Eسوخت غیر و چو من نامده منصور\u003C/p\u003E\r\n\u003Cp\u003Eدر طریق سخن شاعر مشهور\u003C/p\u003E\u003C/div\u003E",
-      "PoemFormat": "MultiBand",
-      "CoupletsCount": 2
-    },
-    {
-      "Index": 1,
-      "Number": 2,
       "SectionType": "Band",
       "VerseType": "Second",
       "RhymeLetters": "ار",
@@ -43,6 +32,17 @@
       "CoupletsCount": 2,
       "MetreId": 18,
       "MetreRefSectionIndex": 0
+    },
+    {
+      "Index": 1,
+      "Number": 2,
+      "SectionType": "WholePoem",
+      "VerseType": "First",
+      "RhymeLetters": "ر",
+      "PlainText": "بسوخت غیرو چو من نامده ازان منصور\r\nکه در طریق سخن شاعرم روش هموار\r\nسوخت غیر و چو من نامده منصور\r\nدر طریق سخن شاعر مشهور",
+      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبسوخت غیرو چو من نامده ازان منصور\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eکه در طریق سخن شاعرم روش هموار\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b2\u0022 id=\u0022bn2\u0022\u003E\u003Cp\u003Eسوخت غیر و چو من نامده منصور\u003C/p\u003E\r\n\u003Cp\u003Eدر طریق سخن شاعر مشهور\u003C/p\u003E\u003C/div\u003E",
+      "PoemFormat": "MultiBand",
+      "CoupletsCount": 2
     },
     {
       "Index": 2,
@@ -141,6 +141,18 @@
     {
       "Index": 5,
       "Number": 6,
+      "SectionType": "WholePoem",
+      "VerseType": "First",
+      "RhymeLetters": "ار",
+      "PlainText": "یقین که خالی و پر باشد و بود یارب\r\nهمیشه پر کفت از سیم و خالی از اغیار\r\nنگاه تا دم یوم الحسیب دار جهان\r\nبپای و دشمن از افسردگی بخاک سپار\r\nخالی و پر باد یارب تا دم یوم الحسیب\r\nپرکفت از سیم و خالی پای دشمن از رکیب",
+      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eیقین که خالی و پر باشد و بود یارب\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eهمیشه پر کفت از سیم و خالی از اغیار\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eنگاه تا دم یوم الحسیب دار جهان\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبپای و دشمن از افسردگی بخاک سپار\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b2\u0022 id=\u0022bn3\u0022\u003E\u003Cp\u003Eخالی و پر باد یارب تا دم یوم الحسیب\u003C/p\u003E\r\n\u003Cp\u003Eپرکفت از سیم و خالی پای دشمن از رکیب\u003C/p\u003E\u003C/div\u003E",
+      "PoemFormat": "MultiBand",
+      "CoupletsCount": 3,
+      "MetreId": 3
+    },
+    {
+      "Index": 5,
+      "Number": 6,
       "SectionType": "BandCouplets",
       "VerseType": "Second",
       "RhymeLetters": "ر",
@@ -163,16 +175,16 @@
       "MetreRefSectionIndex": 4
     },
     {
-      "Index": 5,
-      "Number": 6,
-      "SectionType": "WholePoem",
-      "VerseType": "First",
-      "RhymeLetters": "ار",
-      "PlainText": "یقین که خالی و پر باشد و بود یارب\r\nهمیشه پر کفت از سیم و خالی از اغیار\r\nنگاه تا دم یوم الحسیب دار جهان\r\nبپای و دشمن از افسردگی بخاک سپار\r\nخالی و پر باد یارب تا دم یوم الحسیب\r\nپرکفت از سیم و خالی پای دشمن از رکیب",
-      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eیقین که خالی و پر باشد و بود یارب\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eهمیشه پر کفت از سیم و خالی از اغیار\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eنگاه تا دم یوم الحسیب دار جهان\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبپای و دشمن از افسردگی بخاک سپار\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b2\u0022 id=\u0022bn3\u0022\u003E\u003Cp\u003Eخالی و پر باد یارب تا دم یوم الحسیب\u003C/p\u003E\r\n\u003Cp\u003Eپرکفت از سیم و خالی پای دشمن از رکیب\u003C/p\u003E\u003C/div\u003E",
-      "PoemFormat": "MultiBand",
+      "Index": 6,
+      "Number": 7,
+      "SectionType": "BandCouplets",
+      "VerseType": "Second",
+      "RhymeLetters": "رت",
+      "PlainText": "بود نامش از آن قانون فکرت\r\nکه شد قانون فکرت سال هجرت",
+      "HtmlText": "\u003Cdiv class=\u0022b2\u0022 id=\u0022bn1\u0022\u003E\u003Cp\u003Eبود نامش از آن قانون فکرت\u003C/p\u003E\r\n\u003Cp\u003Eکه شد قانون فکرت سال هجرت\u003C/p\u003E\u003C/div\u003E",
       "CoupletsCount": 3,
-      "MetreId": 3
+      "MetreId": 3,
+      "MetreRefSectionIndex": 3
     },
     {
       "Index": 6,
@@ -185,18 +197,6 @@
       "CoupletsCount": 3,
       "MetreId": 3,
       "MetreRefSectionIndex": 5
-    },
-    {
-      "Index": 6,
-      "Number": 7,
-      "SectionType": "BandCouplets",
-      "VerseType": "Second",
-      "RhymeLetters": "رت",
-      "PlainText": "بود نامش از آن قانون فکرت\r\nکه شد قانون فکرت سال هجرت",
-      "HtmlText": "\u003Cdiv class=\u0022b2\u0022 id=\u0022bn1\u0022\u003E\u003Cp\u003Eبود نامش از آن قانون فکرت\u003C/p\u003E\r\n\u003Cp\u003Eکه شد قانون فکرت سال هجرت\u003C/p\u003E\u003C/div\u003E",
-      "CoupletsCount": 3,
-      "MetreId": 3,
-      "MetreRefSectionIndex": 3
     },
     {
       "Index": 7,

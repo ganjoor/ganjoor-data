@@ -1,5 +1,34 @@
 [
   {
+    "PoemId": 1121,
+    "CoupletIndex": 1,
+    "DeviceId": 5,
+    "Uncertain": false,
+    "Origin": "Editor",
+    "MachineGenerated": false,
+    "Parts": [
+      {
+        "SlotId": 11,
+        "CoupletIndex": 1,
+        "Misra": 2,
+        "WordStart": 4,
+        "WordEnd": 4
+      },
+      {
+        "SlotId": 12,
+        "CoupletIndex": -1,
+        "Misra": 0,
+        "Text": "شراب"
+      },
+      {
+        "SlotId": 12,
+        "CoupletIndex": -1,
+        "Misra": 0,
+        "Text": "دائم"
+      }
+    ]
+  },
+  {
     "PoemId": 2130,
     "CoupletIndex": 1,
     "DeviceId": 5,
@@ -7160,6 +7189,35 @@
     ]
   },
   {
+    "PoemId": 2384,
+    "CoupletIndex": 4,
+    "DeviceId": 5,
+    "Uncertain": false,
+    "Origin": "Editor",
+    "MachineGenerated": false,
+    "Parts": [
+      {
+        "SlotId": 11,
+        "CoupletIndex": 4,
+        "Misra": 2,
+        "WordStart": 3,
+        "WordEnd": 3
+      },
+      {
+        "SlotId": 12,
+        "CoupletIndex": -1,
+        "Misra": 0,
+        "Text": "حجاب و مانعی که عالم غیب را از چشم انسان پنهان میدارد"
+      },
+      {
+        "SlotId": 12,
+        "CoupletIndex": -1,
+        "Misra": 0,
+        "Text": "پرده نمایش"
+      }
+    ]
+  },
+  {
     "PoemId": 2385,
     "CoupletIndex": 3,
     "DeviceId": 5,
@@ -10647,6 +10705,58 @@
         "CoupletIndex": -1,
         "Misra": 0,
         "Text": "دارای وزن و بار زیاد"
+      }
+    ]
+  },
+  {
+    "PoemId": 10540,
+    "CoupletIndex": 40,
+    "DeviceId": 5,
+    "Uncertain": false,
+    "Origin": "Editor",
+    "MachineGenerated": false,
+    "Parts": [
+      {
+        "SlotId": 11,
+        "CoupletIndex": 40,
+        "Misra": 1,
+        "WordStart": 4,
+        "WordEnd": 4
+      },
+      {
+        "SlotId": 12,
+        "CoupletIndex": -1,
+        "Misra": 0,
+        "Text": "گوی در ایهام به معنی گویی که در بازی چوگان از آن استفاده میکردند و باید آن را از راه راست و صاف به هدف می‌رساندند دارد که در بیت دوم نیز به راست و صاف بردن اشاره شده است"
+      }
+    ]
+  },
+  {
+    "PoemId": 43855,
+    "CoupletIndex": 0,
+    "DeviceId": 5,
+    "Uncertain": false,
+    "Origin": "Editor",
+    "MachineGenerated": false,
+    "Parts": [
+      {
+        "SlotId": 11,
+        "CoupletIndex": 0,
+        "Misra": 2,
+        "WordStart": 9,
+        "WordEnd": 9
+      },
+      {
+        "SlotId": 12,
+        "CoupletIndex": -1,
+        "Misra": 0,
+        "Text": "شیر نوشیدنی"
+      },
+      {
+        "SlotId": 12,
+        "CoupletIndex": -1,
+        "Misra": 0,
+        "Text": "شیر درنده"
       }
     ]
   }

@@ -22,17 +22,6 @@
     {
       "Index": 1,
       "Number": 2,
-      "SectionType": "WholePoem",
-      "VerseType": "First",
-      "PlainText": "بیت\r\nشاهان چو قطره او گهر شاهوار بحر\r\nبحری که مشتق است ازو صد هزار بحر",
-      "HtmlText": "\u003Cdiv class=\u0022b2\u0022 id=\u0022bn1\u0022\u003E\u003Cp\u003Eبیت\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eشاهان چو قطره او گهر شاهوار بحر\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبحری که مشتق است ازو صد هزار بحر\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "PoemFormat": "MultiBand",
-      "CoupletsCount": 2,
-      "MetreId": 1
-    },
-    {
-      "Index": 1,
-      "Number": 2,
       "SectionType": "Band",
       "VerseType": "Second",
       "RhymeLetters": "دم",
@@ -43,16 +32,15 @@
       "MetreRefSectionIndex": 0
     },
     {
-      "Index": 2,
-      "Number": 3,
-      "SectionType": "BandCouplets",
-      "VerseType": "Second",
-      "RhymeLetters": "",
-      "PlainText": "بیت",
-      "HtmlText": "\u003Cdiv class=\u0022b2\u0022 id=\u0022bn1\u0022\u003E\u003Cp\u003Eبیت\u003C/p\u003E\u003C/div\u003E",
+      "Index": 1,
+      "Number": 2,
+      "SectionType": "WholePoem",
+      "VerseType": "First",
+      "PlainText": "بیت\r\nشاهان چو قطره او گهر شاهوار بحر\r\nبحری که مشتق است ازو صد هزار بحر",
+      "HtmlText": "\u003Cdiv class=\u0022b2\u0022 id=\u0022bn1\u0022\u003E\u003Cp\u003Eبیت\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eشاهان چو قطره او گهر شاهوار بحر\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبحری که مشتق است ازو صد هزار بحر\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
+      "PoemFormat": "MultiBand",
       "CoupletsCount": 2,
-      "MetreId": 23,
-      "MetreRefSectionIndex": 0
+      "MetreId": 1
     },
     {
       "Index": 2,
@@ -75,6 +63,18 @@
       "HtmlText": "\u003Cdiv class=\u0022b2\u0022 id=\u0022bn1\u0022\u003E\u003Cp\u003Eبیت\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eشاهی که مظهر هنر و گنج حکمت است\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبیت القصیده کرم و بحر رحمت است\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "PoemFormat": "MultiBand",
       "CoupletsCount": 2
+    },
+    {
+      "Index": 2,
+      "Number": 3,
+      "SectionType": "BandCouplets",
+      "VerseType": "Second",
+      "RhymeLetters": "",
+      "PlainText": "بیت",
+      "HtmlText": "\u003Cdiv class=\u0022b2\u0022 id=\u0022bn1\u0022\u003E\u003Cp\u003Eبیت\u003C/p\u003E\u003C/div\u003E",
+      "CoupletsCount": 2,
+      "MetreId": 23,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 3,

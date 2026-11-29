@@ -267,5 +267,59 @@
       "CoupletIndex": 15,
       "SectionIndex1": 0
     }
+  ],
+  "LiteraryTags": [
+    {
+      "CoupletIndex": 13,
+      "DeviceId": 11,
+      "Uncertain": false,
+      "Origin": "Editor",
+      "MachineGenerated": false,
+      "Parts": [
+        {
+          "SlotId": 25,
+          "CoupletIndex": 13,
+          "Misra": 1,
+          "WordStart": 1,
+          "WordEnd": 1
+        },
+        {
+          "SlotId": 25,
+          "CoupletIndex": 13,
+          "Misra": 1,
+          "WordStart": 6,
+          "WordEnd": 6
+        },
+        {
+          "SlotId": 25,
+          "CoupletIndex": 13,
+          "Misra": 2,
+          "WordStart": 1,
+          "WordEnd": 1
+        },
+        {
+          "SlotId": 26,
+          "CoupletIndex": -1,
+          "Misra": 0,
+          "ConceptId": 1279
+        }
+      ]
+    },
+    {
+      "CoupletIndex": 13,
+      "DeviceId": 19,
+      "Uncertain": false,
+      "Origin": "Editor",
+      "MachineGenerated": false,
+      "Parts": [
+        {
+          "SlotId": 49,
+          "CoupletIndex": 13,
+          "Misra": 2,
+          "WordStart": 4,
+          "WordEnd": 5
+        }
+      ]
+    }
   ]
 }

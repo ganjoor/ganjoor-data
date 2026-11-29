@@ -57,5 +57,35 @@
       "CoupletIndex": 1,
       "SectionIndex1": 0
     }
+  ],
+  "LiteraryTags": [
+    {
+      "CoupletIndex": 1,
+      "DeviceId": 5,
+      "Uncertain": false,
+      "Origin": "Editor",
+      "MachineGenerated": false,
+      "Parts": [
+        {
+          "SlotId": 11,
+          "CoupletIndex": 1,
+          "Misra": 2,
+          "WordStart": 4,
+          "WordEnd": 4
+        },
+        {
+          "SlotId": 12,
+          "CoupletIndex": -1,
+          "Misra": 0,
+          "Text": "شراب"
+        },
+        {
+          "SlotId": 12,
+          "CoupletIndex": -1,
+          "Misra": 0,
+          "Text": "دائم"
+        }
+      ]
+    }
   ]
 }

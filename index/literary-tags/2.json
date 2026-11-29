@@ -1474,6 +1474,31 @@
   },
   {
     "PoemId": 2166,
+    "CoupletIndex": 0,
+    "DeviceId": 2,
+    "Uncertain": false,
+    "Note": "عمر مانند قصری است که بنیاد دارد",
+    "Origin": "Editor",
+    "MachineGenerated": false,
+    "Parts": [
+      {
+        "SlotId": 5,
+        "CoupletIndex": 0,
+        "Misra": 2,
+        "WordStart": 5,
+        "WordEnd": 5,
+        "ConceptId": 300
+      },
+      {
+        "SlotId": 6,
+        "CoupletIndex": -1,
+        "Misra": 0,
+        "ConceptId": 171
+      }
+    ]
+  },
+  {
+    "PoemId": 2166,
     "CoupletIndex": 1,
     "DeviceId": 2,
     "Uncertain": false,
@@ -8374,6 +8399,30 @@
     ]
   },
   {
+    "PoemId": 2384,
+    "CoupletIndex": 5,
+    "DeviceId": 2,
+    "Uncertain": false,
+    "Origin": "Editor",
+    "MachineGenerated": false,
+    "Parts": [
+      {
+        "SlotId": 5,
+        "CoupletIndex": 5,
+        "Misra": 1,
+        "WordStart": 6,
+        "WordEnd": 7,
+        "ConceptId": 215
+      },
+      {
+        "SlotId": 6,
+        "CoupletIndex": -1,
+        "Misra": 0,
+        "ConceptId": 109
+      }
+    ]
+  },
+  {
     "PoemId": 2385,
     "CoupletIndex": 7,
     "DeviceId": 2,
@@ -14578,6 +14627,78 @@
     ]
   },
   {
+    "PoemId": 4683,
+    "CoupletIndex": 7,
+    "DeviceId": 2,
+    "Uncertain": false,
+    "Origin": "Editor",
+    "MachineGenerated": false,
+    "Parts": [
+      {
+        "SlotId": 5,
+        "CoupletIndex": 7,
+        "Misra": 1,
+        "WordStart": 2,
+        "WordEnd": 2,
+        "ConceptId": 75
+      },
+      {
+        "SlotId": 6,
+        "CoupletIndex": -1,
+        "Misra": 0,
+        "ConceptId": 1149
+      }
+    ]
+  },
+  {
+    "PoemId": 4683,
+    "CoupletIndex": 7,
+    "DeviceId": 2,
+    "Uncertain": false,
+    "Origin": "Editor",
+    "MachineGenerated": false,
+    "Parts": [
+      {
+        "SlotId": 5,
+        "CoupletIndex": 7,
+        "Misra": 1,
+        "WordStart": 4,
+        "WordEnd": 4,
+        "ConceptId": 969
+      },
+      {
+        "SlotId": 6,
+        "CoupletIndex": -1,
+        "Misra": 0,
+        "ConceptId": 760
+      }
+    ]
+  },
+  {
+    "PoemId": 7893,
+    "CoupletIndex": 0,
+    "DeviceId": 2,
+    "Uncertain": false,
+    "Origin": "Editor",
+    "MachineGenerated": false,
+    "Parts": [
+      {
+        "SlotId": 5,
+        "CoupletIndex": 0,
+        "Misra": 1,
+        "WordStart": 3,
+        "WordEnd": 3,
+        "ConceptId": 1287
+      },
+      {
+        "SlotId": 6,
+        "CoupletIndex": -1,
+        "Misra": 0,
+        "ConceptId": 1288
+      }
+    ]
+  },
+  {
     "PoemId": 9325,
     "CoupletIndex": 6,
     "DeviceId": 2,
@@ -14623,6 +14744,78 @@
         "CoupletIndex": -1,
         "Misra": 0,
         "ConceptId": 661
+      }
+    ]
+  },
+  {
+    "PoemId": 9669,
+    "CoupletIndex": 5,
+    "DeviceId": 2,
+    "Uncertain": false,
+    "Origin": "Editor",
+    "MachineGenerated": false,
+    "Parts": [
+      {
+        "SlotId": 5,
+        "CoupletIndex": 5,
+        "Misra": 2,
+        "WordStart": 6,
+        "WordEnd": 6,
+        "ConceptId": 1262
+      },
+      {
+        "SlotId": 6,
+        "CoupletIndex": -1,
+        "Misra": 0,
+        "ConceptId": 1261
+      }
+    ]
+  },
+  {
+    "PoemId": 9669,
+    "CoupletIndex": 5,
+    "DeviceId": 2,
+    "Uncertain": false,
+    "Origin": "Editor",
+    "MachineGenerated": false,
+    "Parts": [
+      {
+        "SlotId": 5,
+        "CoupletIndex": 5,
+        "Misra": 2,
+        "WordStart": 7,
+        "WordEnd": 7,
+        "ConceptId": 1082
+      },
+      {
+        "SlotId": 6,
+        "CoupletIndex": -1,
+        "Misra": 0,
+        "ConceptId": 11
+      }
+    ]
+  },
+  {
+    "PoemId": 10540,
+    "CoupletIndex": 4,
+    "DeviceId": 2,
+    "Uncertain": false,
+    "Origin": "Editor",
+    "MachineGenerated": false,
+    "Parts": [
+      {
+        "SlotId": 5,
+        "CoupletIndex": 4,
+        "Misra": 1,
+        "WordStart": 9,
+        "WordEnd": 9,
+        "ConceptId": 215
+      },
+      {
+        "SlotId": 6,
+        "CoupletIndex": -1,
+        "Misra": 0,
+        "ConceptId": 109
       }
     ]
   },

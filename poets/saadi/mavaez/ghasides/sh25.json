@@ -672,5 +672,423 @@
       "CoupletIndex": 42,
       "SectionIndex1": 0
     }
+  ],
+  "LiteraryTags": [
+    {
+      "CoupletIndex": 0,
+      "DeviceId": 6,
+      "Uncertain": false,
+      "Origin": "Editor",
+      "MachineGenerated": false,
+      "Parts": [
+        {
+          "SlotId": 13,
+          "CoupletIndex": 0,
+          "Misra": 1,
+          "WordStart": 7,
+          "WordEnd": 7
+        },
+        {
+          "SlotId": 14,
+          "CoupletIndex": 0,
+          "Misra": 2,
+          "WordStart": 7,
+          "WordEnd": 7
+        }
+      ]
+    },
+    {
+      "CoupletIndex": 0,
+      "DeviceId": 7,
+      "Uncertain": false,
+      "Origin": "Editor",
+      "MachineGenerated": false,
+      "Parts": [
+        {
+          "SlotId": 15,
+          "CoupletIndex": 0,
+          "Misra": 1,
+          "WordStart": 5,
+          "WordEnd": 5
+        },
+        {
+          "SlotId": 16,
+          "CoupletIndex": 0,
+          "Misra": 1,
+          "WordStart": 7,
+          "WordEnd": 7
+        }
+      ]
+    },
+    {
+      "CoupletIndex": 4,
+      "DeviceId": 1,
+      "Uncertain": false,
+      "Origin": "Editor",
+      "MachineGenerated": false,
+      "Parts": [
+        {
+          "SlotId": 1,
+          "CoupletIndex": 4,
+          "Misra": 2,
+          "WordStart": 1,
+          "WordEnd": 2,
+          "ConceptId": 1263
+        },
+        {
+          "SlotId": 2,
+          "CoupletIndex": 4,
+          "Misra": 2,
+          "WordStart": 5,
+          "WordEnd": 5,
+          "ConceptId": 1264
+        },
+        {
+          "SlotId": 3,
+          "CoupletIndex": -1,
+          "Misra": 0,
+          "Text": "از نظر نداشتن دل و عقل"
+        }
+      ]
+    },
+    {
+      "CoupletIndex": 4,
+      "DeviceId": 2,
+      "Uncertain": false,
+      "Origin": "Editor",
+      "MachineGenerated": false,
+      "Parts": [
+        {
+          "SlotId": 5,
+          "CoupletIndex": 4,
+          "Misra": 1,
+          "WordStart": 9,
+          "WordEnd": 9,
+          "ConceptId": 215
+        },
+        {
+          "SlotId": 6,
+          "CoupletIndex": -1,
+          "Misra": 0,
+          "ConceptId": 109
+        }
+      ]
+    },
+    {
+      "CoupletIndex": 5,
+      "DeviceId": 10,
+      "Uncertain": false,
+      "Origin": "Editor",
+      "MachineGenerated": false,
+      "Parts": [
+        {
+          "SlotId": 19,
+          "CoupletIndex": 5,
+          "Misra": 1,
+          "WordStart": 1,
+          "WordEnd": 8
+        },
+        {
+          "SlotId": 20,
+          "CoupletIndex": -1,
+          "Misra": 0,
+          "ConceptId": 1265
+        }
+      ]
+    },
+    {
+      "CoupletIndex": 5,
+      "DeviceId": 11,
+      "Uncertain": false,
+      "Origin": "Editor",
+      "MachineGenerated": false,
+      "Parts": [
+        {
+          "SlotId": 25,
+          "CoupletIndex": 5,
+          "Misra": 1,
+          "WordStart": 1,
+          "WordEnd": 1
+        },
+        {
+          "SlotId": 25,
+          "CoupletIndex": 5,
+          "Misra": 1,
+          "WordStart": 3,
+          "WordEnd": 3
+        },
+        {
+          "SlotId": 25,
+          "CoupletIndex": 5,
+          "Misra": 1,
+          "WordStart": 5,
+          "WordEnd": 5
+        },
+        {
+          "SlotId": 26,
+          "CoupletIndex": -1,
+          "Misra": 0,
+          "ConceptId": 1266
+        }
+      ]
+    },
+    {
+      "CoupletIndex": 6,
+      "DeviceId": 1,
+      "Uncertain": false,
+      "Origin": "Editor",
+      "MachineGenerated": false,
+      "Parts": [
+        {
+          "SlotId": 1,
+          "CoupletIndex": 6,
+          "Misra": 2,
+          "WordStart": 7,
+          "WordEnd": 7,
+          "ConceptId": 1267
+        },
+        {
+          "SlotId": 2,
+          "CoupletIndex": 6,
+          "Misra": 2,
+          "WordStart": 6,
+          "WordEnd": 6,
+          "ConceptId": 1268
+        },
+        {
+          "SlotId": 3,
+          "CoupletIndex": -1,
+          "Misra": 0,
+          "Text": "از نظر بی خبری و غفلت"
+        }
+      ]
+    },
+    {
+      "CoupletIndex": 6,
+      "DeviceId": 13,
+      "Uncertain": false,
+      "Origin": "Editor",
+      "MachineGenerated": false,
+      "Parts": [
+        {
+          "SlotId": 32,
+          "CoupletIndex": 6,
+          "Misra": 1,
+          "WordStart": 4,
+          "WordEnd": 5
+        },
+        {
+          "SlotId": 33,
+          "CoupletIndex": 6,
+          "Misra": 1,
+          "WordStart": 6,
+          "WordEnd": 6
+        }
+      ]
+    },
+    {
+      "CoupletIndex": 8,
+      "DeviceId": 1,
+      "Uncertain": false,
+      "Origin": "Editor",
+      "MachineGenerated": false,
+      "Parts": [
+        {
+          "SlotId": 1,
+          "CoupletIndex": 8,
+          "Misra": 2,
+          "WordStart": 4,
+          "WordEnd": 4,
+          "ConceptId": 1269
+        },
+        {
+          "SlotId": 2,
+          "CoupletIndex": 8,
+          "Misra": 1,
+          "WordStart": 5,
+          "WordEnd": 5,
+          "ConceptId": 1270
+        },
+        {
+          "SlotId": 3,
+          "CoupletIndex": -1,
+          "Misra": 0,
+          "Text": "سر پایین انداختن و بی خبر بودن"
+        }
+      ]
+    },
+    {
+      "CoupletIndex": 8,
+      "DeviceId": 11,
+      "Uncertain": false,
+      "Origin": "Editor",
+      "MachineGenerated": false,
+      "Parts": [
+        {
+          "SlotId": 25,
+          "CoupletIndex": 8,
+          "Misra": 1,
+          "WordStart": 5,
+          "WordEnd": 5
+        },
+        {
+          "SlotId": 25,
+          "CoupletIndex": 8,
+          "Misra": 2,
+          "WordStart": 8,
+          "WordEnd": 8
+        },
+        {
+          "SlotId": 26,
+          "CoupletIndex": -1,
+          "Misra": 0,
+          "ConceptId": 1271
+        }
+      ]
+    },
+    {
+      "CoupletIndex": 8,
+      "DeviceId": 13,
+      "Uncertain": false,
+      "Origin": "Editor",
+      "MachineGenerated": false,
+      "Parts": [
+        {
+          "SlotId": 32,
+          "CoupletIndex": 8,
+          "Misra": 2,
+          "WordStart": 8,
+          "WordEnd": 8
+        },
+        {
+          "SlotId": 33,
+          "CoupletIndex": 8,
+          "Misra": 2,
+          "WordStart": 9,
+          "WordEnd": 9
+        }
+      ]
+    },
+    {
+      "CoupletIndex": 30,
+      "DeviceId": 7,
+      "Uncertain": false,
+      "Origin": "Editor",
+      "MachineGenerated": false,
+      "Parts": [
+        {
+          "SlotId": 15,
+          "CoupletIndex": 30,
+          "Misra": 2,
+          "WordStart": 7,
+          "WordEnd": 7
+        },
+        {
+          "SlotId": 16,
+          "CoupletIndex": 30,
+          "Misra": 2,
+          "WordStart": 9,
+          "WordEnd": 9
+        }
+      ]
+    },
+    {
+      "CoupletIndex": 30,
+      "DeviceId": 11,
+      "Uncertain": false,
+      "Origin": "Editor",
+      "MachineGenerated": false,
+      "Parts": [
+        {
+          "SlotId": 25,
+          "CoupletIndex": 30,
+          "Misra": 2,
+          "WordStart": 1,
+          "WordEnd": 1
+        },
+        {
+          "SlotId": 25,
+          "CoupletIndex": 30,
+          "Misra": 2,
+          "WordStart": 3,
+          "WordEnd": 3
+        }
+      ]
+    },
+    {
+      "CoupletIndex": 40,
+      "DeviceId": 1,
+      "Uncertain": false,
+      "Origin": "Editor",
+      "MachineGenerated": false,
+      "Parts": [
+        {
+          "SlotId": 1,
+          "CoupletIndex": 40,
+          "Misra": 1,
+          "WordStart": 5,
+          "WordEnd": 5,
+          "ConceptId": 1272
+        },
+        {
+          "SlotId": 2,
+          "CoupletIndex": 40,
+          "Misra": 1,
+          "WordStart": 4,
+          "WordEnd": 4,
+          "ConceptId": 1118
+        },
+        {
+          "SlotId": 3,
+          "CoupletIndex": -1,
+          "Misra": 0,
+          "Text": "از نظر رساندن انسان به خوشبختی"
+        }
+      ]
+    },
+    {
+      "CoupletIndex": 40,
+      "DeviceId": 5,
+      "Uncertain": false,
+      "Origin": "Editor",
+      "MachineGenerated": false,
+      "Parts": [
+        {
+          "SlotId": 11,
+          "CoupletIndex": 40,
+          "Misra": 1,
+          "WordStart": 4,
+          "WordEnd": 4
+        },
+        {
+          "SlotId": 12,
+          "CoupletIndex": -1,
+          "Misra": 0,
+          "Text": "گوی در ایهام به معنی گویی که در بازی چوگان از آن استفاده میکردند و باید آن را از راه راست و صاف به هدف می‌رساندند دارد که در بیت دوم نیز به راست و صاف بردن اشاره شده است"
+        }
+      ]
+    },
+    {
+      "CoupletIndex": 40,
+      "DeviceId": 10,
+      "Uncertain": false,
+      "Origin": "Editor",
+      "MachineGenerated": false,
+      "Parts": [
+        {
+          "SlotId": 19,
+          "CoupletIndex": 40,
+          "Misra": 2,
+          "WordStart": 4,
+          "WordEnd": 7
+        },
+        {
+          "SlotId": 20,
+          "CoupletIndex": -1,
+          "Misra": 0,
+          "ConceptId": 1273
+        }
+      ]
+    }
   ]
 }

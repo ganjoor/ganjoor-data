@@ -465,5 +465,109 @@
         "Order": 0
       }
     ]
+  },
+  {
+    "Id": 19,
+    "Name": "پارادوکس",
+    "Category": "Structure",
+    "Definition": "در ارایه ی پارادوکس شاعر در بیتی کلمه یا چیزی را بیان میکند و در ادامه ی بیت دقیقا مخالف آن را بیان میکند و انگار یک کار هم انجام میشود و هم انجام نمیشود یا این که یک اتفاق هم اتفاق می افتد هم اتفاق نمی افتد",
+    "Example": "گوش مروتی کو کز ما نظر نپوشد دست غریق یعنی فریاد بی صداییم",
+    "IsCore": false,
+    "Slots": [
+      {
+        "Id": 49,
+        "Name": "پارادوکس",
+        "Kind": "Span",
+        "Required": true,
+        "AllowMultiple": false,
+        "Order": 0
+      }
+    ]
+  },
+  {
+    "Id": 20,
+    "Name": "واج آرایی",
+    "Category": "BadiLafzi",
+    "Definition": "واج‌آرایی یا نغمهء حروف یعنی تکرار یک صدا یا نشانه (معمولاً همخوان) که در آغاز چند واژهٔ پشت سر هم یا نزدیک به هم، برای خوش‌آهنگی یا تأکید در گفتار و نوشتار قرار می‌گیرند.",
+    "Example": "وقتی می‌گوییم: «بادِ بیدادگر» یا «سروِ سرسبز»، تکرار صدای «ب» و «س» نمونهٔ واج‌آرایی است",
+    "IsCore": false,
+    "Slots": [
+      {
+        "Id": 50,
+        "Name": "واج آرایی",
+        "Kind": "Span",
+        "Required": true,
+        "AllowMultiple": false,
+        "Order": 0
+      }
+    ]
+  },
+  {
+    "Id": 21,
+    "Name": "ارسال المثل",
+    "Category": "BadiManavi",
+    "Definition": "آوردن مطلبی حکیمانه در شعر، که نتیجه آن باعث آرایش کلام و تقویت بنیه سخن می‌شود.",
+    "IsCore": false,
+    "Slots": [
+      {
+        "Id": 51,
+        "Name": "ارسال المثل",
+        "Kind": "SpanConcept",
+        "Required": true,
+        "AllowMultiple": false,
+        "Order": 0
+      }
+    ]
+  },
+  {
+    "Id": 22,
+    "Name": "ایهام تناسب",
+    "Category": "BadiManavi",
+    "Definition": "به کار بردن واژه ای که دو معنا دارد، تنها یک معنا از آن در متن معنی می‌دهد و معنی دوم با یک یا چند کلمه تناسب دارد به گونه ای که معنای دوم به ذهن بیاید",
+    "IsCore": false,
+    "Slots": [
+      {
+        "Id": 52,
+        "Name": "ایهام تناسب",
+        "Kind": "Span",
+        "Required": true,
+        "AllowMultiple": false,
+        "Order": 0
+      }
+    ]
+  },
+  {
+    "Id": 23,
+    "Name": "حسن تعلیل",
+    "Category": "BadiManavi",
+    "Definition": "آن است که نویسنده علتی غیر واقعی برای یک پدیده بیاورد که به علت زیبایی علت، پذیرفته باشد",
+    "IsCore": false,
+    "Slots": [
+      {
+        "Id": 53,
+        "Name": "حسن تعلیل",
+        "Kind": "Span",
+        "Required": true,
+        "AllowMultiple": false,
+        "Order": 0
+      }
+    ]
+  },
+  {
+    "Id": 24,
+    "Name": "مراعات نظیر",
+    "Category": "Other",
+    "Definition": "آوردن دو یا چند کلمه که هر یک دیگری را در ذهن می آورند",
+    "IsCore": false,
+    "Slots": [
+      {
+        "Id": 54,
+        "Name": "مراعات نظیر",
+        "Kind": "Span",
+        "Required": true,
+        "AllowMultiple": true,
+        "Order": 0
+      }
+    ]
   }
 ]

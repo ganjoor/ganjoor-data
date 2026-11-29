@@ -23,6 +23,52 @@
     ]
   },
   {
+    "PoemId": 2384,
+    "CoupletIndex": 0,
+    "DeviceId": 10,
+    "Uncertain": false,
+    "Origin": "Editor",
+    "MachineGenerated": false,
+    "Parts": [
+      {
+        "SlotId": 19,
+        "CoupletIndex": 0,
+        "Misra": 1,
+        "WordStart": 1,
+        "WordEnd": 7
+      },
+      {
+        "SlotId": 20,
+        "CoupletIndex": -1,
+        "Misra": 0,
+        "ConceptId": 1280
+      }
+    ]
+  },
+  {
+    "PoemId": 2384,
+    "CoupletIndex": 4,
+    "DeviceId": 10,
+    "Uncertain": false,
+    "Origin": "Editor",
+    "MachineGenerated": false,
+    "Parts": [
+      {
+        "SlotId": 19,
+        "CoupletIndex": 4,
+        "Misra": 1,
+        "WordStart": 1,
+        "WordEnd": 9
+      },
+      {
+        "SlotId": 20,
+        "CoupletIndex": -1,
+        "Misra": 0,
+        "ConceptId": 1282
+      }
+    ]
+  },
+  {
     "PoemId": 9324,
     "CoupletIndex": 1,
     "DeviceId": 10,
@@ -65,6 +111,75 @@
         "CoupletIndex": -1,
         "Misra": 0,
         "ConceptId": 1255
+      }
+    ]
+  },
+  {
+    "PoemId": 10062,
+    "CoupletIndex": 1,
+    "DeviceId": 10,
+    "Uncertain": false,
+    "Origin": "Editor",
+    "MachineGenerated": false,
+    "Parts": [
+      {
+        "SlotId": 19,
+        "CoupletIndex": 1,
+        "Misra": 1,
+        "WordStart": 6,
+        "WordEnd": 6
+      },
+      {
+        "SlotId": 20,
+        "CoupletIndex": -1,
+        "Misra": 0,
+        "ConceptId": 436
+      }
+    ]
+  },
+  {
+    "PoemId": 10540,
+    "CoupletIndex": 5,
+    "DeviceId": 10,
+    "Uncertain": false,
+    "Origin": "Editor",
+    "MachineGenerated": false,
+    "Parts": [
+      {
+        "SlotId": 19,
+        "CoupletIndex": 5,
+        "Misra": 1,
+        "WordStart": 1,
+        "WordEnd": 8
+      },
+      {
+        "SlotId": 20,
+        "CoupletIndex": -1,
+        "Misra": 0,
+        "ConceptId": 1265
+      }
+    ]
+  },
+  {
+    "PoemId": 10540,
+    "CoupletIndex": 40,
+    "DeviceId": 10,
+    "Uncertain": false,
+    "Origin": "Editor",
+    "MachineGenerated": false,
+    "Parts": [
+      {
+        "SlotId": 19,
+        "CoupletIndex": 40,
+        "Misra": 2,
+        "WordStart": 4,
+        "WordEnd": 7
+      },
+      {
+        "SlotId": 20,
+        "CoupletIndex": -1,
+        "Misra": 0,
+        "ConceptId": 1273
       }
     ]
   },

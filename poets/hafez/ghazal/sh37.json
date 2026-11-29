@@ -222,6 +222,30 @@
     },
     {
       "CoupletIndex": 0,
+      "DeviceId": 2,
+      "Uncertain": false,
+      "Note": "عمر مانند قصری است که بنیاد دارد",
+      "Origin": "Editor",
+      "MachineGenerated": false,
+      "Parts": [
+        {
+          "SlotId": 5,
+          "CoupletIndex": 0,
+          "Misra": 2,
+          "WordStart": 5,
+          "WordEnd": 5,
+          "ConceptId": 300
+        },
+        {
+          "SlotId": 6,
+          "CoupletIndex": -1,
+          "Misra": 0,
+          "ConceptId": 171
+        }
+      ]
+    },
+    {
+      "CoupletIndex": 0,
       "DeviceId": 3,
       "Uncertain": false,
       "Origin": "Editor",
@@ -290,6 +314,29 @@
           "Misra": 2,
           "WordStart": 1,
           "WordEnd": 1
+        }
+      ]
+    },
+    {
+      "CoupletIndex": 0,
+      "DeviceId": 7,
+      "Uncertain": false,
+      "Origin": "Editor",
+      "MachineGenerated": false,
+      "Parts": [
+        {
+          "SlotId": 15,
+          "CoupletIndex": 0,
+          "Misra": 1,
+          "WordStart": 5,
+          "WordEnd": 5
+        },
+        {
+          "SlotId": 16,
+          "CoupletIndex": 0,
+          "Misra": 1,
+          "WordStart": 6,
+          "WordEnd": 6
         }
       ]
     },

@@ -34,6 +34,17 @@
     },
     {
       "Index": 4,
+      "Number": 5,
+      "SectionType": "WholePoem",
+      "VerseType": "First",
+      "RhymeLetters": "برانحککردهاندگاهبودکهباطلسحربود",
+      "PlainText": "گویند عقیق از آن رو که سر حقیقی را\r\nبرآن حک کرده اند گاه بود که باطل سحر بود",
+      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eگویند عقیق از آن رو که سر حقیقی را\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبرآن حک کرده اند، گاه بود که باطل سحر بود\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
+      "PoemFormat": "Masnavi",
+      "CoupletsCount": 1
+    },
+    {
+      "Index": 4,
       "Number": 4,
       "SectionType": "Couplet",
       "VerseType": "Second",
@@ -43,17 +54,6 @@
       "CoupletsCount": 2,
       "MetreId": 12,
       "MetreRefSectionIndex": 2
-    },
-    {
-      "Index": 4,
-      "Number": 5,
-      "SectionType": "WholePoem",
-      "VerseType": "First",
-      "RhymeLetters": "برانحککردهاندگاهبودکهباطلسحربود",
-      "PlainText": "گویند عقیق از آن رو که سر حقیقی را\r\nبرآن حک کرده اند گاه بود که باطل سحر بود",
-      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eگویند عقیق از آن رو که سر حقیقی را\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبرآن حک کرده اند، گاه بود که باطل سحر بود\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "PoemFormat": "Masnavi",
-      "CoupletsCount": 1
     },
     {
       "Index": 4,
@@ -98,8 +98,8 @@
       "PlainText": "لیک یک باشد همه انوارشان\r\nچون که برگیری تو دیوار از میان\r\nبه صدجان ارزد آن نازی که جانان\r\nنخواهم گوید و خواهد به صد جان",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eلیک یک باشد همه انوارشان\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eچون که برگیری تو دیوار از میان\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبه صدجان ارزد آن نازی که جانان\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eنخواهم گوید و خواهد به صد جان\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "CoupletsCount": 2,
-      "MetreId": 12,
-      "MetreRefSectionIndex": 2
+      "MetreId": 6,
+      "MetreRefSectionIndex": 1
     },
     {
       "Index": 6,
@@ -110,20 +110,8 @@
       "PlainText": "لیک یک باشد همه انوارشان\r\nچون که برگیری تو دیوار از میان\r\nبه صدجان ارزد آن نازی که جانان\r\nنخواهم گوید و خواهد به صد جان",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eلیک یک باشد همه انوارشان\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eچون که برگیری تو دیوار از میان\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبه صدجان ارزد آن نازی که جانان\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eنخواهم گوید و خواهد به صد جان\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "CoupletsCount": 2,
-      "MetreId": 6,
-      "MetreRefSectionIndex": 1
-    },
-    {
-      "Index": 7,
-      "Number": 7,
-      "SectionType": "Couplet",
-      "VerseType": "Second",
-      "RhymeLetters": "ده",
-      "PlainText": "چون نماند خانه ها را قاعده\r\nمؤمنان باشند نفس واحده",
-      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eچون نماند خانه ها را قاعده\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eمؤمنان باشند نفس واحده\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 2,
-      "MetreId": 6,
-      "MetreRefSectionIndex": 1
+      "MetreId": 12,
+      "MetreRefSectionIndex": 2
     },
     {
       "Index": 7,
@@ -138,16 +126,16 @@
       "MetreRefSectionIndex": 2
     },
     {
-      "Index": 8,
-      "Number": 8,
+      "Index": 7,
+      "Number": 7,
       "SectionType": "Couplet",
       "VerseType": "Second",
-      "RhymeLetters": "د",
-      "PlainText": "و زیر آن گاو و روی دیگری\r\nخرانی در آبادی ها یله گشته اند\r\nروح بخشی ای نسیم صبحدم\r\nگوییا میآیی از ملک عجم",
-      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eو زیر آن گاو و روی دیگری\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eخرانی در آبادی‌ها یله گشته‌اند\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eروح بخشی ای نسیم صبحدم\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eگوئیا میآئی از ملک عجم\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
+      "RhymeLetters": "ده",
+      "PlainText": "چون نماند خانه ها را قاعده\r\nمؤمنان باشند نفس واحده",
+      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eچون نماند خانه ها را قاعده\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eمؤمنان باشند نفس واحده\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "CoupletsCount": 2,
-      "MetreId": 12,
-      "MetreRefSectionIndex": 2
+      "MetreId": 6,
+      "MetreRefSectionIndex": 1
     },
     {
       "Index": 8,
@@ -160,6 +148,18 @@
       "CoupletsCount": 2,
       "MetreId": 6,
       "MetreRefSectionIndex": 6
+    },
+    {
+      "Index": 8,
+      "Number": 8,
+      "SectionType": "Couplet",
+      "VerseType": "Second",
+      "RhymeLetters": "د",
+      "PlainText": "و زیر آن گاو و روی دیگری\r\nخرانی در آبادی ها یله گشته اند\r\nروح بخشی ای نسیم صبحدم\r\nگوییا میآیی از ملک عجم",
+      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eو زیر آن گاو و روی دیگری\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eخرانی در آبادی‌ها یله گشته‌اند\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eروح بخشی ای نسیم صبحدم\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eگوئیا میآئی از ملک عجم\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
+      "CoupletsCount": 2,
+      "MetreId": 12,
+      "MetreRefSectionIndex": 2
     },
     {
       "Index": 9,

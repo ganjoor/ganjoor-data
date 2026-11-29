@@ -251,6 +251,28 @@
       ]
     },
     {
+      "CoupletIndex": 0,
+      "DeviceId": 10,
+      "Uncertain": false,
+      "Origin": "Editor",
+      "MachineGenerated": false,
+      "Parts": [
+        {
+          "SlotId": 19,
+          "CoupletIndex": 0,
+          "Misra": 1,
+          "WordStart": 1,
+          "WordEnd": 7
+        },
+        {
+          "SlotId": 20,
+          "CoupletIndex": -1,
+          "Misra": 0,
+          "ConceptId": 1280
+        }
+      ]
+    },
+    {
       "CoupletIndex": 1,
       "DeviceId": 3,
       "Uncertain": false,
@@ -397,6 +419,122 @@
       ]
     },
     {
+      "CoupletIndex": 3,
+      "DeviceId": 6,
+      "Uncertain": false,
+      "Origin": "Editor",
+      "MachineGenerated": false,
+      "Parts": [
+        {
+          "SlotId": 13,
+          "CoupletIndex": 3,
+          "Misra": 1,
+          "WordStart": 1,
+          "WordEnd": 1
+        },
+        {
+          "SlotId": 14,
+          "CoupletIndex": 3,
+          "Misra": 1,
+          "WordStart": 4,
+          "WordEnd": 4
+        }
+      ]
+    },
+    {
+      "CoupletIndex": 4,
+      "DeviceId": 5,
+      "Uncertain": false,
+      "Origin": "Editor",
+      "MachineGenerated": false,
+      "Parts": [
+        {
+          "SlotId": 11,
+          "CoupletIndex": 4,
+          "Misra": 2,
+          "WordStart": 3,
+          "WordEnd": 3
+        },
+        {
+          "SlotId": 12,
+          "CoupletIndex": -1,
+          "Misra": 0,
+          "Text": "حجاب و مانعی که عالم غیب را از چشم انسان پنهان میدارد"
+        },
+        {
+          "SlotId": 12,
+          "CoupletIndex": -1,
+          "Misra": 0,
+          "Text": "پرده نمایش"
+        }
+      ]
+    },
+    {
+      "CoupletIndex": 4,
+      "DeviceId": 10,
+      "Uncertain": false,
+      "Origin": "Editor",
+      "MachineGenerated": false,
+      "Parts": [
+        {
+          "SlotId": 19,
+          "CoupletIndex": 4,
+          "Misra": 1,
+          "WordStart": 1,
+          "WordEnd": 9
+        },
+        {
+          "SlotId": 20,
+          "CoupletIndex": -1,
+          "Misra": 0,
+          "ConceptId": 1282
+        }
+      ]
+    },
+    {
+      "CoupletIndex": 4,
+      "DeviceId": 11,
+      "Uncertain": false,
+      "Origin": "Editor",
+      "MachineGenerated": false,
+      "Parts": [
+        {
+          "SlotId": 25,
+          "CoupletIndex": 4,
+          "Misra": 1,
+          "WordStart": 8,
+          "WordEnd": 8
+        },
+        {
+          "SlotId": 25,
+          "CoupletIndex": 4,
+          "Misra": 1,
+          "WordStart": 9,
+          "WordEnd": 9
+        },
+        {
+          "SlotId": 25,
+          "CoupletIndex": 4,
+          "Misra": 2,
+          "WordStart": 3,
+          "WordEnd": 3
+        },
+        {
+          "SlotId": 25,
+          "CoupletIndex": 4,
+          "Misra": 2,
+          "WordStart": 5,
+          "WordEnd": 5
+        },
+        {
+          "SlotId": 26,
+          "CoupletIndex": -1,
+          "Misra": 0,
+          "ConceptId": 1281
+        }
+      ]
+    },
+    {
       "CoupletIndex": 5,
       "DeviceId": 1,
       "Uncertain": false,
@@ -419,6 +557,29 @@
           "WordStart": 4,
           "WordEnd": 4,
           "ConceptId": 487
+        }
+      ]
+    },
+    {
+      "CoupletIndex": 5,
+      "DeviceId": 2,
+      "Uncertain": false,
+      "Origin": "Editor",
+      "MachineGenerated": false,
+      "Parts": [
+        {
+          "SlotId": 5,
+          "CoupletIndex": 5,
+          "Misra": 1,
+          "WordStart": 6,
+          "WordEnd": 7,
+          "ConceptId": 215
+        },
+        {
+          "SlotId": 6,
+          "CoupletIndex": -1,
+          "Misra": 0,
+          "ConceptId": 109
         }
       ]
     }
