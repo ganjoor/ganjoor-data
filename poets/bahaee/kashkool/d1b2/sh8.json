@@ -34,18 +34,6 @@
     },
     {
       "Index": 2,
-      "Number": 2,
-      "SectionType": "Couplet",
-      "VerseType": "Second",
-      "RhymeLetters": "ام",
-      "PlainText": "این جهان همچون درخت است ای کرام\r\nما بر او چون میوه های نیم خام",
-      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eاین جهان همچون درخت است ای کرام\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eما بر او چون میوه های نیم خام\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1,
-      "MetreId": 6,
-      "MetreRefSectionIndex": 0
-    },
-    {
-      "Index": 2,
       "Number": 3,
       "SectionType": "WholePoem",
       "VerseType": "First",
@@ -55,6 +43,18 @@
       "PoemFormat": "Masnavi",
       "CoupletsCount": 4,
       "MetreId": 6
+    },
+    {
+      "Index": 2,
+      "Number": 2,
+      "SectionType": "Couplet",
+      "VerseType": "Second",
+      "RhymeLetters": "ام",
+      "PlainText": "این جهان همچون درخت است ای کرام\r\nما بر او چون میوه های نیم خام",
+      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eاین جهان همچون درخت است ای کرام\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eما بر او چون میوه های نیم خام\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
+      "CoupletsCount": 1,
+      "MetreId": 6,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 3,
@@ -94,18 +94,6 @@
     },
     {
       "Index": 4,
-      "Number": 5,
-      "SectionType": "WholePoem",
-      "VerseType": "First",
-      "RhymeLetters": "",
-      "PlainText": "از فتنه ی این زمانه ی شورانگیز\r\nبرخیز و بهرجا که توانی بگریز\r\nور پای گریختن نداری باری\r\nدستی زن و در دامن عزلت آویز\r\nهر دل که پریشان شود از ناله ی بلبل\r\nدر دامنش آویز که با وی خبری هست\r\nعرفی سخنت گرچه معما رنگ است\r\nوین زمزمه را به ذوق و یاران چنگ است\r\nبخروش که مرغان چمن میدانند\r\nکاین نغمه و ناقوس کدام آهنگ است\r\nای دل پس زنجیر چو دیوانه نشین\r\nبر دامن درد خویش مردانه نشین\r\nزآمد شد بیگانه تو خود را پی کن\r\nمعشوقه چو خانگیست در خانه نشین\r\nدوش از درم آمد آن مه لاله نقاب\r\nسیرش بندیدیم و روان شد بشتاب\r\nگفتم که دگر کیت بخواهم دیدن\r\nگفتا که بوقت سحر اما در خواب",
-      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eاز فتنه ی این زمانه ی شورانگیز\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبرخیز و بهرجا که توانی بگریز\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eور پای گریختن نداری باری\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eدستی زن و در دامن عزلت آویز\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn3\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eهر دل که پریشان شود از ناله ی بلبل\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eدر دامنش آویز که با وی خبری هست\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn4\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eعرفی سخنت گرچه معما رنگ است\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eوین زمزمه را به ذوق و یاران چنگ است\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn5\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبخروش که مرغان چمن میدانند\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eکاین نغمه و ناقوس کدام آهنگ است\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn6\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eای دل پس زنجیر چو دیوانه نشین\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبر دامن درد خویش مردانه نشین\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn7\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eزآمد شد بیگانه تو خود را پی کن\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eمعشوقه چو خانگیست، در خانه نشین\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn8\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eدوش از درم آمد آن مه لاله نقاب\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eسیرش بندیدیم و روان شد بشتاب\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn9\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eگفتم که دگر کیت بخواهم دیدن؟\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eگفتا که بوقت سحر اما در خواب\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "PoemFormat": "Masnavi",
-      "CoupletsCount": 9,
-      "MetreId": 24
-    },
-    {
-      "Index": 4,
       "Number": 4,
       "SectionType": "Couplet",
       "VerseType": "Second",
@@ -115,6 +103,18 @@
       "CoupletsCount": 2,
       "MetreId": 6,
       "MetreRefSectionIndex": 2
+    },
+    {
+      "Index": 4,
+      "Number": 5,
+      "SectionType": "WholePoem",
+      "VerseType": "First",
+      "RhymeLetters": "",
+      "PlainText": "از فتنه ی این زمانه ی شورانگیز\r\nبرخیز و بهرجا که توانی بگریز\r\nور پای گریختن نداری باری\r\nدستی زن و در دامن عزلت آویز\r\nهر دل که پریشان شود از ناله ی بلبل\r\nدر دامنش آویز که با وی خبری هست\r\nعرفی سخنت گرچه معما رنگ است\r\nوین زمزمه را به ذوق و یاران چنگ است\r\nبخروش که مرغان چمن میدانند\r\nکاین نغمه و ناقوس کدام آهنگ است\r\nای دل پس زنجیر چو دیوانه نشین\r\nبر دامن درد خویش مردانه نشین\r\nزآمد شد بیگانه تو خود را پی کن\r\nمعشوقه چو خانگیست در خانه نشین\r\nدوش از درم آمد آن مه لاله نقاب\r\nسیرش بندیدیم و روان شد بشتاب\r\nگفتم که دگر کیت بخواهم دیدن\r\nگفتا که بوقت سحر اما در خواب",
+      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eاز فتنه ی این زمانه ی شورانگیز\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبرخیز و بهرجا که توانی بگریز\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eور پای گریختن نداری باری\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eدستی زن و در دامن عزلت آویز\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn3\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eهر دل که پریشان شود از ناله ی بلبل\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eدر دامنش آویز که با وی خبری هست\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn4\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eعرفی سخنت گرچه معما رنگ است\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eوین زمزمه را به ذوق و یاران چنگ است\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn5\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبخروش که مرغان چمن میدانند\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eکاین نغمه و ناقوس کدام آهنگ است\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn6\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eای دل پس زنجیر چو دیوانه نشین\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبر دامن درد خویش مردانه نشین\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn7\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eزآمد شد بیگانه تو خود را پی کن\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eمعشوقه چو خانگیست، در خانه نشین\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn8\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eدوش از درم آمد آن مه لاله نقاب\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eسیرش بندیدیم و روان شد بشتاب\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn9\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eگفتم که دگر کیت بخواهم دیدن؟\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eگفتا که بوقت سحر اما در خواب\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
+      "PoemFormat": "Masnavi",
+      "CoupletsCount": 9,
+      "MetreId": 24
     },
     {
       "Index": 5,
@@ -133,24 +133,24 @@
       "Number": 5,
       "SectionType": "Couplet",
       "VerseType": "Second",
-      "RhymeLetters": "ام",
-      "PlainText": "تا که گوش طفل از گفتار مام\r\nپر نشد ناطق نشد او در کلام",
-      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eتا که گوش طفل از گفتار مام\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eپر نشد ناطق نشد او در کلام\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 3,
-      "MetreId": 6,
-      "MetreRefSectionIndex": 2
-    },
-    {
-      "Index": 5,
-      "Number": 5,
-      "SectionType": "Couplet",
-      "VerseType": "Second",
       "RhymeLetters": "مان",
       "PlainText": "تو ز دیو نفس اگر جویی امان\r\nرو نهان شو چون پری از مردمان",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eتو ز دیو نفس اگر جوئی امان\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eرو نهان شو چون پری از مردمان\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "CoupletsCount": 3,
       "MetreId": 6,
       "MetreRefSectionIndex": 3
+    },
+    {
+      "Index": 5,
+      "Number": 5,
+      "SectionType": "Couplet",
+      "VerseType": "Second",
+      "RhymeLetters": "ام",
+      "PlainText": "تا که گوش طفل از گفتار مام\r\nپر نشد ناطق نشد او در کلام",
+      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eتا که گوش طفل از گفتار مام\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eپر نشد ناطق نشد او در کلام\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
+      "CoupletsCount": 3,
+      "MetreId": 6,
+      "MetreRefSectionIndex": 2
     },
     {
       "Index": 5,
@@ -181,12 +181,12 @@
       "Number": 6,
       "SectionType": "Couplet",
       "VerseType": "Second",
-      "RhymeLetters": "ام",
-      "PlainText": "گنج خواهی کنج عزلت کن مقام\r\nواستتر و استخف عن کل الانام",
-      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eگنج خواهی کنج عزلت کن مقام\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eواستتر و استخف عن کل الانام\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
+      "RhymeLetters": "د",
+      "PlainText": "ور نباشد طفل را گوش رشد\r\nگفت مادر نشنود گنگی شود",
+      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eور نباشد طفل را گوش رشد\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eگفت مادر نشنود، گنگی شود\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "CoupletsCount": 4,
       "MetreId": 6,
-      "MetreRefSectionIndex": 3
+      "MetreRefSectionIndex": 2
     },
     {
       "Index": 6,
@@ -205,24 +205,24 @@
       "Number": 6,
       "SectionType": "Couplet",
       "VerseType": "Second",
-      "RhymeLetters": "د",
-      "PlainText": "ور نباشد طفل را گوش رشد\r\nگفت مادر نشنود گنگی شود",
-      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eور نباشد طفل را گوش رشد\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eگفت مادر نشنود، گنگی شود\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
+      "RhymeLetters": "ام",
+      "PlainText": "گنج خواهی کنج عزلت کن مقام\r\nواستتر و استخف عن کل الانام",
+      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eگنج خواهی کنج عزلت کن مقام\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eواستتر و استخف عن کل الانام\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "CoupletsCount": 4,
       "MetreId": 6,
-      "MetreRefSectionIndex": 2
+      "MetreRefSectionIndex": 3
     },
     {
       "Index": 7,
       "Number": 7,
       "SectionType": "Couplet",
       "VerseType": "Second",
-      "RhymeLetters": "ز",
-      "PlainText": "ور پای گریختن نداری باری\r\nدستی زن و در دامن عزلت آویز",
-      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eور پای گریختن نداری باری\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eدستی زن و در دامن عزلت آویز\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
+      "RhymeLetters": "ورشد",
+      "PlainText": "چون شب قدر از همه مستور شد\r\nلاجرم از پای تا سر نور شد",
+      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eچون شب قدر از همه مستور شد\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eلاجرم از پای تا سر نور شد\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "CoupletsCount": 5,
       "MetreId": 6,
-      "MetreRefSectionIndex": 4
+      "MetreRefSectionIndex": 3
     },
     {
       "Index": 7,
@@ -241,24 +241,24 @@
       "Number": 7,
       "SectionType": "Couplet",
       "VerseType": "Second",
-      "RhymeLetters": "ود",
-      "PlainText": "دایما هر گنگ اصلی کر ببود\r\nناطق آن کس شد که از مادر شنود",
-      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eدائما هر گنگ اصلی کر ببود\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eناطق آن کس شد که از مادر شنود\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
+      "RhymeLetters": "ز",
+      "PlainText": "ور پای گریختن نداری باری\r\nدستی زن و در دامن عزلت آویز",
+      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eور پای گریختن نداری باری\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eدستی زن و در دامن عزلت آویز\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "CoupletsCount": 5,
       "MetreId": 6,
-      "MetreRefSectionIndex": 2
+      "MetreRefSectionIndex": 4
     },
     {
       "Index": 7,
       "Number": 7,
       "SectionType": "Couplet",
       "VerseType": "Second",
-      "RhymeLetters": "ورشد",
-      "PlainText": "چون شب قدر از همه مستور شد\r\nلاجرم از پای تا سر نور شد",
-      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eچون شب قدر از همه مستور شد\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eلاجرم از پای تا سر نور شد\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
+      "RhymeLetters": "ود",
+      "PlainText": "دایما هر گنگ اصلی کر ببود\r\nناطق آن کس شد که از مادر شنود",
+      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eدائما هر گنگ اصلی کر ببود\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eناطق آن کس شد که از مادر شنود\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "CoupletsCount": 5,
       "MetreId": 6,
-      "MetreRefSectionIndex": 3
+      "MetreRefSectionIndex": 2
     },
     {
       "Index": 7,
@@ -289,12 +289,12 @@
       "Number": 8,
       "SectionType": "Couplet",
       "VerseType": "Second",
-      "RhymeLetters": "دش",
-      "PlainText": "اسم اعظم چون کسی نشناسدش\r\nسروری بر کل اسما باشدش",
-      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eاسم اعظم چون کسی نشناسدش\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eسروری بر کل اسما باشدش\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
+      "RhymeLetters": "ت",
+      "PlainText": "هر دل که پریشان شود از ناله ی بلبل\r\nدر دامنش آویز که با وی خبری هست",
+      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eهر دل که پریشان شود از ناله ی بلبل\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eدر دامنش آویز که با وی خبری هست\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "CoupletsCount": 4,
       "MetreId": 6,
-      "MetreRefSectionIndex": 3
+      "MetreRefSectionIndex": 4
     },
     {
       "Index": 8,
@@ -313,24 +313,24 @@
       "Number": 8,
       "SectionType": "Couplet",
       "VerseType": "Second",
-      "RhymeLetters": "ت",
-      "PlainText": "هر دل که پریشان شود از ناله ی بلبل\r\nدر دامنش آویز که با وی خبری هست",
-      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eهر دل که پریشان شود از ناله ی بلبل\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eدر دامنش آویز که با وی خبری هست\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
+      "RhymeLetters": "دش",
+      "PlainText": "اسم اعظم چون کسی نشناسدش\r\nسروری بر کل اسما باشدش",
+      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eاسم اعظم چون کسی نشناسدش\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eسروری بر کل اسما باشدش\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "CoupletsCount": 4,
       "MetreId": 6,
-      "MetreRefSectionIndex": 4
+      "MetreRefSectionIndex": 3
     },
     {
       "Index": 9,
       "Number": 9,
       "SectionType": "Couplet",
       "VerseType": "Second",
-      "RhymeLetters": "نگاست",
-      "PlainText": "عرفی سخنت گرچه معما رنگ است\r\nوین زمزمه را به ذوق و یاران چنگ است",
-      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eعرفی سخنت گرچه معما رنگ است\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eوین زمزمه را به ذوق و یاران چنگ است\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
+      "RhymeLetters": "می",
+      "PlainText": "تا تو نیز از خلق پنهانی همی\r\nلیله القدری و اسم اعظمی",
+      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eتا تو نیز از خلق پنهانی همی\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eلیله القدری و اسم اعظمی\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "CoupletsCount": 4,
       "MetreId": 6,
-      "MetreRefSectionIndex": 4
+      "MetreRefSectionIndex": 3
     },
     {
       "Index": 9,
@@ -349,12 +349,12 @@
       "Number": 9,
       "SectionType": "Couplet",
       "VerseType": "Second",
-      "RhymeLetters": "می",
-      "PlainText": "تا تو نیز از خلق پنهانی همی\r\nلیله القدری و اسم اعظمی",
-      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eتا تو نیز از خلق پنهانی همی\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eلیله القدری و اسم اعظمی\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
+      "RhymeLetters": "نگاست",
+      "PlainText": "عرفی سخنت گرچه معما رنگ است\r\nوین زمزمه را به ذوق و یاران چنگ است",
+      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eعرفی سخنت گرچه معما رنگ است\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eوین زمزمه را به ذوق و یاران چنگ است\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "CoupletsCount": 4,
       "MetreId": 6,
-      "MetreRefSectionIndex": 3
+      "MetreRefSectionIndex": 4
     },
     {
       "Index": 9,
@@ -385,18 +385,6 @@
       "Number": 10,
       "SectionType": "Couplet",
       "VerseType": "Second",
-      "RhymeLetters": "ند",
-      "PlainText": "گر پشیمانی بر او عیبی کند\r\nاول آتش در پشیمانی زند",
-      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eگر پشیمانی بر او عیبی کند\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eاول آتش در پشیمانی زند\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 3,
-      "MetreId": 6,
-      "MetreRefSectionIndex": 5
-    },
-    {
-      "Index": 10,
-      "Number": 10,
-      "SectionType": "Couplet",
-      "VerseType": "Second",
       "RhymeLetters": "ت",
       "PlainText": "بخروش که مرغان چمن میدانند\r\nکاین نغمه و ناقوس کدام آهنگ است",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبخروش که مرغان چمن میدانند\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eکاین نغمه و ناقوس کدام آهنگ است\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
@@ -405,16 +393,16 @@
       "MetreRefSectionIndex": 4
     },
     {
-      "Index": 11,
-      "Number": 11,
+      "Index": 10,
+      "Number": 10,
       "SectionType": "Couplet",
       "VerseType": "Second",
-      "RhymeLetters": "انهنشین",
-      "PlainText": "ای دل پس زنجیر چو دیوانه نشین\r\nبر دامن درد خویش مردانه نشین",
-      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eای دل پس زنجیر چو دیوانه نشین\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبر دامن درد خویش مردانه نشین\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
+      "RhymeLetters": "ند",
+      "PlainText": "گر پشیمانی بر او عیبی کند\r\nاول آتش در پشیمانی زند",
+      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eگر پشیمانی بر او عیبی کند\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eاول آتش در پشیمانی زند\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "CoupletsCount": 3,
       "MetreId": 6,
-      "MetreRefSectionIndex": 4
+      "MetreRefSectionIndex": 5
     },
     {
       "Index": 11,
@@ -427,6 +415,18 @@
       "CoupletsCount": 3,
       "MetreId": 6,
       "MetreRefSectionIndex": 5
+    },
+    {
+      "Index": 11,
+      "Number": 11,
+      "SectionType": "Couplet",
+      "VerseType": "Second",
+      "RhymeLetters": "انهنشین",
+      "PlainText": "ای دل پس زنجیر چو دیوانه نشین\r\nبر دامن درد خویش مردانه نشین",
+      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eای دل پس زنجیر چو دیوانه نشین\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبر دامن درد خویش مردانه نشین\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
+      "CoupletsCount": 3,
+      "MetreId": 6,
+      "MetreRefSectionIndex": 4
     },
     {
       "Index": 11,
@@ -457,18 +457,6 @@
       "Number": 12,
       "SectionType": "Couplet",
       "VerseType": "Second",
-      "RhymeLetters": "ان",
-      "PlainText": "دلق خود میدوخت آن سلطان جان\r\nیک امیری آمد آن جا ناگهان",
-      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eدلق خود میدوخت آن سلطان جان\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eیک امیری آمد آن جا ناگهان\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 3,
-      "MetreId": 6,
-      "MetreRefSectionIndex": 5
-    },
-    {
-      "Index": 12,
-      "Number": 12,
-      "SectionType": "Couplet",
-      "VerseType": "Second",
       "RhymeLetters": "ن",
       "PlainText": "زآمد شد بیگانه تو خود را پی کن\r\nمعشوقه چو خانگیست در خانه نشین",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eزآمد شد بیگانه تو خود را پی کن\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eمعشوقه چو خانگیست، در خانه نشین\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
@@ -477,16 +465,16 @@
       "MetreRefSectionIndex": 4
     },
     {
-      "Index": 13,
-      "Number": 13,
+      "Index": 12,
+      "Number": 12,
       "SectionType": "Couplet",
       "VerseType": "Second",
-      "RhymeLetters": "اب",
-      "PlainText": "دوش از درم آمد آن مه لاله نقاب\r\nسیرش بندیدیم و روان شد بشتاب",
-      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eدوش از درم آمد آن مه لاله نقاب\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eسیرش بندیدیم و روان شد بشتاب\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
+      "RhymeLetters": "ان",
+      "PlainText": "دلق خود میدوخت آن سلطان جان\r\nیک امیری آمد آن جا ناگهان",
+      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eدلق خود میدوخت آن سلطان جان\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eیک امیری آمد آن جا ناگهان\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "CoupletsCount": 3,
       "MetreId": 6,
-      "MetreRefSectionIndex": 4
+      "MetreRefSectionIndex": 5
     },
     {
       "Index": 13,
@@ -499,6 +487,18 @@
       "CoupletsCount": 3,
       "MetreId": 6,
       "MetreRefSectionIndex": 5
+    },
+    {
+      "Index": 13,
+      "Number": 13,
+      "SectionType": "Couplet",
+      "VerseType": "Second",
+      "RhymeLetters": "اب",
+      "PlainText": "دوش از درم آمد آن مه لاله نقاب\r\nسیرش بندیدیم و روان شد بشتاب",
+      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eدوش از درم آمد آن مه لاله نقاب\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eسیرش بندیدیم و روان شد بشتاب\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
+      "CoupletsCount": 3,
+      "MetreId": 6,
+      "MetreRefSectionIndex": 4
     },
     {
       "Index": 13,
@@ -529,24 +529,24 @@
       "Number": 14,
       "SectionType": "Couplet",
       "VerseType": "Second",
-      "RhymeLetters": "لقاو",
-      "PlainText": "خیره شد در شیخ و اندر دلق او\r\nکه چسان گشته است خلق و خلق او",
-      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eخیره شد در شیخ و اندر دلق او\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eکه چسان گشته است خلق و خلق او\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 3,
-      "MetreId": 6,
-      "MetreRefSectionIndex": 5
-    },
-    {
-      "Index": 14,
-      "Number": 14,
-      "SectionType": "Couplet",
-      "VerseType": "Second",
       "RhymeLetters": "ب",
       "PlainText": "گفتم که دگر کیت بخواهم دیدن\r\nگفتا که بوقت سحر اما در خواب",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eگفتم که دگر کیت بخواهم دیدن؟\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eگفتا که بوقت سحر اما در خواب\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "CoupletsCount": 3,
       "MetreId": 6,
       "MetreRefSectionIndex": 4
+    },
+    {
+      "Index": 14,
+      "Number": 14,
+      "SectionType": "Couplet",
+      "VerseType": "Second",
+      "RhymeLetters": "لقاو",
+      "PlainText": "خیره شد در شیخ و اندر دلق او\r\nکه چسان گشته است خلق و خلق او",
+      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eخیره شد در شیخ و اندر دلق او\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eکه چسان گشته است خلق و خلق او\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
+      "CoupletsCount": 3,
+      "MetreId": 6,
+      "MetreRefSectionIndex": 5
     },
     {
       "Index": 15,

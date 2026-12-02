@@ -83,18 +83,6 @@
     {
       "Index": 3,
       "Number": 4,
-      "SectionType": "BandCouplets",
-      "VerseType": "Second",
-      "RhymeLetters": "وخته",
-      "PlainText": "بسکه بلبل چشم بر روی خوش گل دوخته\r\nلاله وارش چشم پرخون زآتش گل سوخته",
-      "HtmlText": "\u003Cdiv class=\u0022b2\u0022 id=\u0022bn1\u0022\u003E\u003Cp\u003Eبسکه بلبل چشم بر روی خوش گل دوخته\u003C/p\u003E\r\n\u003Cp\u003Eلاله وارش چشم پرخون زآتش گل سوخته\u003C/p\u003E\u003C/div\u003E",
-      "CoupletsCount": 1,
-      "MetreId": 8,
-      "MetreRefSectionIndex": 63
-    },
-    {
-      "Index": 3,
-      "Number": 4,
       "SectionType": "WholePoem",
       "VerseType": "First",
       "RhymeLetters": "ار",
@@ -103,6 +91,18 @@
       "PoemFormat": "Ghaside",
       "CoupletsCount": 3,
       "MetreId": 3
+    },
+    {
+      "Index": 3,
+      "Number": 4,
+      "SectionType": "BandCouplets",
+      "VerseType": "Second",
+      "RhymeLetters": "وخته",
+      "PlainText": "بسکه بلبل چشم بر روی خوش گل دوخته\r\nلاله وارش چشم پرخون زآتش گل سوخته",
+      "HtmlText": "\u003Cdiv class=\u0022b2\u0022 id=\u0022bn1\u0022\u003E\u003Cp\u003Eبسکه بلبل چشم بر روی خوش گل دوخته\u003C/p\u003E\r\n\u003Cp\u003Eلاله وارش چشم پرخون زآتش گل سوخته\u003C/p\u003E\u003C/div\u003E",
+      "CoupletsCount": 1,
+      "MetreId": 8,
+      "MetreRefSectionIndex": 63
     },
     {
       "Index": 4,
@@ -783,16 +783,6 @@
     {
       "Index": 23,
       "Number": 24,
-      "SectionType": "WholePoem",
-      "VerseType": "First",
-      "PlainText": "رکاب خنک فلک پیش رخش تست کران\r\nکه در هزیمت از او رفته شیر در پیکار\r\nبه پیش حمله او باد و آب سست تکند\r\nاگر چه هست به تن همچو سنگ زیر سوار\r\nپیش رخشت کش مبادا سست تک\r\nدر هزیمت رفته شیران همچو سگ",
-      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eرکاب خنک فلک پیش رخش تست کران\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eکه در هزیمت از او رفته شیر در پیکار\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبه پیش حمله او باد و آب سست تکند\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eاگر چه هست به تن همچو سنگ زیر سوار\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b2\u0022 id=\u0022bn3\u0022\u003E\u003Cp\u003Eپیش رخشت کش مبادا سست تک\u003C/p\u003E\r\n\u003Cp\u003Eدر هزیمت رفته شیران همچو سگ\u003C/p\u003E\u003C/div\u003E",
-      "PoemFormat": "MultiBand",
-      "CoupletsCount": 3
-    },
-    {
-      "Index": 23,
-      "Number": 24,
       "SectionType": "BandCouplets",
       "VerseType": "Second",
       "RhymeLetters": "ریان",
@@ -815,16 +805,14 @@
       "MetreRefSectionIndex": 22
     },
     {
-      "Index": 24,
-      "Number": 25,
-      "SectionType": "BandCouplets",
-      "VerseType": "Second",
-      "RhymeLetters": "ات",
-      "PlainText": "تو خضر رهروانی در کمالات\r\nتو شبلی و جنیدی در مقامات",
-      "HtmlText": "\u003Cdiv class=\u0022b2\u0022 id=\u0022bn1\u0022\u003E\u003Cp\u003Eتو خضر رهروانی در کمالات\u003C/p\u003E\r\n\u003Cp\u003Eتو شبلی و جنیدی در مقامات\u003C/p\u003E\u003C/div\u003E",
-      "CoupletsCount": 3,
-      "MetreId": 12,
-      "MetreRefSectionIndex": 69
+      "Index": 23,
+      "Number": 24,
+      "SectionType": "WholePoem",
+      "VerseType": "First",
+      "PlainText": "رکاب خنک فلک پیش رخش تست کران\r\nکه در هزیمت از او رفته شیر در پیکار\r\nبه پیش حمله او باد و آب سست تکند\r\nاگر چه هست به تن همچو سنگ زیر سوار\r\nپیش رخشت کش مبادا سست تک\r\nدر هزیمت رفته شیران همچو سگ",
+      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eرکاب خنک فلک پیش رخش تست کران\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eکه در هزیمت از او رفته شیر در پیکار\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبه پیش حمله او باد و آب سست تکند\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eاگر چه هست به تن همچو سنگ زیر سوار\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b2\u0022 id=\u0022bn3\u0022\u003E\u003Cp\u003Eپیش رخشت کش مبادا سست تک\u003C/p\u003E\r\n\u003Cp\u003Eدر هزیمت رفته شیران همچو سگ\u003C/p\u003E\u003C/div\u003E",
+      "PoemFormat": "MultiBand",
+      "CoupletsCount": 3
     },
     {
       "Index": 24,
@@ -850,6 +838,30 @@
       "MetreId": 3
     },
     {
+      "Index": 24,
+      "Number": 25,
+      "SectionType": "BandCouplets",
+      "VerseType": "Second",
+      "RhymeLetters": "ات",
+      "PlainText": "تو خضر رهروانی در کمالات\r\nتو شبلی و جنیدی در مقامات",
+      "HtmlText": "\u003Cdiv class=\u0022b2\u0022 id=\u0022bn1\u0022\u003E\u003Cp\u003Eتو خضر رهروانی در کمالات\u003C/p\u003E\r\n\u003Cp\u003Eتو شبلی و جنیدی در مقامات\u003C/p\u003E\u003C/div\u003E",
+      "CoupletsCount": 3,
+      "MetreId": 12,
+      "MetreRefSectionIndex": 69
+    },
+    {
+      "Index": 25,
+      "Number": 26,
+      "SectionType": "BandCouplets",
+      "VerseType": "Second",
+      "RhymeLetters": "نگین",
+      "PlainText": "بود کلک ترا خال و خط رنگین\r\nکه سوزد حسن خطت صد دل سنگین",
+      "HtmlText": "\u003Cdiv class=\u0022b2\u0022 id=\u0022bn1\u0022\u003E\u003Cp\u003Eبود کلک ترا خال و خط رنگین\u003C/p\u003E\r\n\u003Cp\u003Eکه سوزد حسن خطت صد دل سنگین\u003C/p\u003E\u003C/div\u003E",
+      "CoupletsCount": 1,
+      "MetreId": 28,
+      "MetreRefSectionIndex": 79
+    },
+    {
       "Index": 25,
       "Number": 26,
       "SectionType": "Band",
@@ -872,18 +884,6 @@
       "PoemFormat": "Ghaside",
       "CoupletsCount": 2,
       "MetreId": 3
-    },
-    {
-      "Index": 25,
-      "Number": 26,
-      "SectionType": "BandCouplets",
-      "VerseType": "Second",
-      "RhymeLetters": "نگین",
-      "PlainText": "بود کلک ترا خال و خط رنگین\r\nکه سوزد حسن خطت صد دل سنگین",
-      "HtmlText": "\u003Cdiv class=\u0022b2\u0022 id=\u0022bn1\u0022\u003E\u003Cp\u003Eبود کلک ترا خال و خط رنگین\u003C/p\u003E\r\n\u003Cp\u003Eکه سوزد حسن خطت صد دل سنگین\u003C/p\u003E\u003C/div\u003E",
-      "CoupletsCount": 1,
-      "MetreId": 28,
-      "MetreRefSectionIndex": 79
     },
     {
       "Index": 26,
@@ -1062,16 +1062,6 @@
     {
       "Index": 31,
       "Number": 32,
-      "SectionType": "WholePoem",
-      "VerseType": "First",
-      "PlainText": "یقین که کار تو را شد ز علم شرع اساس\r\nیقین که کام ترا شد ز حلم و صبر حصار\r\nکار ترا شد ز علم کام ترا شد زحلم",
-      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eیقین که کار تو را شد ز علم شرع اساس\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eیقین که کام ترا شد ز حلم و صبر حصار\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b2\u0022 id=\u0022bn2\u0022\u003E\u003Cp\u003Eکار ترا شد ز علم کام ترا شد زحلم\u003C/p\u003E\u003C/div\u003E",
-      "PoemFormat": "MultiBand",
-      "CoupletsCount": 2
-    },
-    {
-      "Index": 31,
-      "Number": 32,
       "SectionType": "BandCouplets",
       "VerseType": "Second",
       "RhymeLetters": "",
@@ -1092,15 +1082,14 @@
       "MetreRefSectionIndex": 30
     },
     {
-      "Index": 32,
-      "Number": 33,
-      "SectionType": "BandCouplets",
-      "VerseType": "Second",
-      "RhymeLetters": "",
-      "PlainText": "کی بجز مدحت ستایش روا باشد مرا",
-      "HtmlText": "\u003Cdiv class=\u0022b2\u0022 id=\u0022bn1\u0022\u003E\u003Cp\u003Eکی بجز مدحت ستایش روا باشد مرا\u003C/p\u003E\u003C/div\u003E",
-      "CoupletsCount": 2,
-      "MetreRefSectionIndex": 29
+      "Index": 31,
+      "Number": 32,
+      "SectionType": "WholePoem",
+      "VerseType": "First",
+      "PlainText": "یقین که کار تو را شد ز علم شرع اساس\r\nیقین که کام ترا شد ز حلم و صبر حصار\r\nکار ترا شد ز علم کام ترا شد زحلم",
+      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eیقین که کار تو را شد ز علم شرع اساس\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eیقین که کام ترا شد ز حلم و صبر حصار\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b2\u0022 id=\u0022bn2\u0022\u003E\u003Cp\u003Eکار ترا شد ز علم کام ترا شد زحلم\u003C/p\u003E\u003C/div\u003E",
+      "PoemFormat": "MultiBand",
+      "CoupletsCount": 2
     },
     {
       "Index": 32,
@@ -1124,14 +1113,26 @@
       "CoupletsCount": 2
     },
     {
+      "Index": 32,
+      "Number": 33,
+      "SectionType": "BandCouplets",
+      "VerseType": "Second",
+      "RhymeLetters": "",
+      "PlainText": "کی بجز مدحت ستایش روا باشد مرا",
+      "HtmlText": "\u003Cdiv class=\u0022b2\u0022 id=\u0022bn1\u0022\u003E\u003Cp\u003Eکی بجز مدحت ستایش روا باشد مرا\u003C/p\u003E\u003C/div\u003E",
+      "CoupletsCount": 2,
+      "MetreRefSectionIndex": 29
+    },
+    {
       "Index": 33,
       "Number": 34,
-      "SectionType": "WholePoem",
-      "VerseType": "First",
-      "PlainText": "بطوع من نگشایم کمر ازین خدمت\r\nبصدق مدح تو کارم بود نه از اعسار\r\nمن نگشایم کمر از مدح شاه",
-      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبطوع من نگشایم کمر ازین خدمت\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبصدق مدح تو کارم بود نه از اعسار\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b2\u0022 id=\u0022bn2\u0022\u003E\u003Cp\u003Eمن نگشایم کمر از مدح شاه\u003C/p\u003E\u003C/div\u003E",
-      "PoemFormat": "MultiBand",
-      "CoupletsCount": 2
+      "SectionType": "BandCouplets",
+      "VerseType": "Second",
+      "RhymeLetters": "",
+      "PlainText": "چه کنم اگر به ثنای تو نکنم سخن",
+      "HtmlText": "\u003Cdiv class=\u0022b2\u0022 id=\u0022bn1\u0022\u003E\u003Cp\u003Eچه کنم اگر به ثنای تو نکنم سخن\u003C/p\u003E\u003C/div\u003E",
+      "CoupletsCount": 2,
+      "MetreRefSectionIndex": 30
     },
     {
       "Index": 33,
@@ -1147,24 +1148,23 @@
     {
       "Index": 33,
       "Number": 34,
-      "SectionType": "BandCouplets",
-      "VerseType": "Second",
-      "RhymeLetters": "",
-      "PlainText": "چه کنم اگر به ثنای تو نکنم سخن",
-      "HtmlText": "\u003Cdiv class=\u0022b2\u0022 id=\u0022bn1\u0022\u003E\u003Cp\u003Eچه کنم اگر به ثنای تو نکنم سخن\u003C/p\u003E\u003C/div\u003E",
-      "CoupletsCount": 2,
-      "MetreRefSectionIndex": 30
+      "SectionType": "WholePoem",
+      "VerseType": "First",
+      "PlainText": "بطوع من نگشایم کمر ازین خدمت\r\nبصدق مدح تو کارم بود نه از اعسار\r\nمن نگشایم کمر از مدح شاه",
+      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبطوع من نگشایم کمر ازین خدمت\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبصدق مدح تو کارم بود نه از اعسار\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b2\u0022 id=\u0022bn2\u0022\u003E\u003Cp\u003Eمن نگشایم کمر از مدح شاه\u003C/p\u003E\u003C/div\u003E",
+      "PoemFormat": "MultiBand",
+      "CoupletsCount": 2
     },
     {
       "Index": 34,
       "Number": 35,
-      "SectionType": "BandCouplets",
+      "SectionType": "Band",
       "VerseType": "Second",
-      "RhymeLetters": "",
-      "PlainText": "کار ترا شد ز علم کام ترا شد زحلم",
-      "HtmlText": "\u003Cdiv class=\u0022b2\u0022 id=\u0022bn1\u0022\u003E\u003Cp\u003Eکار ترا شد ز علم کام ترا شد زحلم\u003C/p\u003E\u003C/div\u003E",
+      "RhymeLetters": "ر",
+      "PlainText": "بطوع من نگشایم کمر ازین خدمت\r\nبصدق مدح تو کارم بود نه از اعسار",
+      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبطوع من نگشایم کمر ازین خدمت\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبصدق مدح تو کارم بود نه از اعسار\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "CoupletsCount": 2,
-      "MetreRefSectionIndex": 31
+      "MetreRefSectionIndex": 33
     },
     {
       "Index": 34,
@@ -1181,13 +1181,13 @@
     {
       "Index": 34,
       "Number": 35,
-      "SectionType": "Band",
+      "SectionType": "BandCouplets",
       "VerseType": "Second",
-      "RhymeLetters": "ر",
-      "PlainText": "بطوع من نگشایم کمر ازین خدمت\r\nبصدق مدح تو کارم بود نه از اعسار",
-      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبطوع من نگشایم کمر ازین خدمت\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبصدق مدح تو کارم بود نه از اعسار\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
+      "RhymeLetters": "",
+      "PlainText": "کار ترا شد ز علم کام ترا شد زحلم",
+      "HtmlText": "\u003Cdiv class=\u0022b2\u0022 id=\u0022bn1\u0022\u003E\u003Cp\u003Eکار ترا شد ز علم کام ترا شد زحلم\u003C/p\u003E\u003C/div\u003E",
       "CoupletsCount": 2,
-      "MetreRefSectionIndex": 33
+      "MetreRefSectionIndex": 31
     },
     {
       "Index": 35,

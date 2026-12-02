@@ -76,17 +76,6 @@
     },
     {
       "Index": 6,
-      "Number": 7,
-      "SectionType": "WholePoem",
-      "VerseType": "First",
-      "RhymeLetters": "همهکسزانتهاترسندومنازابتداترسم",
-      "PlainText": "ندانم تا رقم چون رفت در رد و قبول ما\r\nهمه کس ز انتها ترسند و من از ابتدا ترسم",
-      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eندانم تا رقم چون رفت در ردّ و قبول ما\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eهمه کس ز انتها ترسند و من از ابتدا ترسم\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "PoemFormat": "Generic",
-      "CoupletsCount": 1
-    },
-    {
-      "Index": 6,
       "Number": 6,
       "SectionType": "Couplet",
       "VerseType": "Second",
@@ -96,6 +85,17 @@
       "CoupletsCount": 1,
       "MetreId": 3,
       "MetreRefSectionIndex": 4
+    },
+    {
+      "Index": 6,
+      "Number": 7,
+      "SectionType": "WholePoem",
+      "VerseType": "First",
+      "RhymeLetters": "همهکسزانتهاترسندومنازابتداترسم",
+      "PlainText": "ندانم تا رقم چون رفت در رد و قبول ما\r\nهمه کس ز انتها ترسند و من از ابتدا ترسم",
+      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eندانم تا رقم چون رفت در ردّ و قبول ما\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eهمه کس ز انتها ترسند و من از ابتدا ترسم\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
+      "PoemFormat": "Generic",
+      "CoupletsCount": 1
     },
     {
       "Index": 7,
@@ -145,6 +145,18 @@
     },
     {
       "Index": 9,
+      "Number": 9,
+      "SectionType": "Couplet",
+      "VerseType": "Second",
+      "RhymeLetters": "چوغنچهچاکدلازلعلنوشبهرتوایم",
+      "PlainText": "چو لاله خون چکد از نوبهار عارض تو\r\nچو غنچه چاک دل از لعل نوش بهر توایم",
+      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eچو لاله خون چکد از نوبهار عارض تو\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eچو غنچه چاک دل از لعل نوش بهر توایم\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
+      "CoupletsCount": 1,
+      "MetreId": 3,
+      "MetreRefSectionIndex": 4
+    },
+    {
+      "Index": 9,
       "Number": 10,
       "SectionType": "WholePoem",
       "VerseType": "First",
@@ -155,16 +167,14 @@
       "CoupletsCount": 1
     },
     {
-      "Index": 9,
-      "Number": 9,
-      "SectionType": "Couplet",
-      "VerseType": "Second",
-      "RhymeLetters": "چوغنچهچاکدلازلعلنوشبهرتوایم",
-      "PlainText": "چو لاله خون چکد از نوبهار عارض تو\r\nچو غنچه چاک دل از لعل نوش بهر توایم",
-      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eچو لاله خون چکد از نوبهار عارض تو\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eچو غنچه چاک دل از لعل نوش بهر توایم\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1,
-      "MetreId": 3,
-      "MetreRefSectionIndex": 4
+      "Index": 10,
+      "Number": 11,
+      "SectionType": "WholePoem",
+      "VerseType": "First",
+      "PlainText": "باری چو فسانه می شوی ای بخرد افسانه نیک شو نه افسانه بد",
+      "HtmlText": "\u003Cdiv class=\u0022l\u0022 id=\u0022bn1\u0022\u003E\u003Cp\u003Eباری چو فسانه می‌شوی ای بخرد، افسانهٔ نیک شو نه افسانهٔ بد\u003C/p\u003E\u003C/div\u003E",
+      "PoemFormat": "New",
+      "CoupletsCount": 0
     },
     {
       "Index": 10,
@@ -177,16 +187,6 @@
       "CoupletsCount": 1,
       "MetreId": 3,
       "MetreRefSectionIndex": 4
-    },
-    {
-      "Index": 10,
-      "Number": 11,
-      "SectionType": "WholePoem",
-      "VerseType": "First",
-      "PlainText": "باری چو فسانه می شوی ای بخرد افسانه نیک شو نه افسانه بد",
-      "HtmlText": "\u003Cdiv class=\u0022l\u0022 id=\u0022bn1\u0022\u003E\u003Cp\u003Eباری چو فسانه می‌شوی ای بخرد، افسانهٔ نیک شو نه افسانهٔ بد\u003C/p\u003E\u003C/div\u003E",
-      "PoemFormat": "New",
-      "CoupletsCount": 0
     },
     {
       "Index": 10,
@@ -212,17 +212,6 @@
     },
     {
       "Index": 11,
-      "Number": 12,
-      "SectionType": "WholePoem",
-      "VerseType": "First",
-      "RhymeLetters": "یاست",
-      "PlainText": "در دور ما ز کهنه سواران یکی می است\r\nو آن کو دم از قبول نفس میزند نی است\r\nاین سلطنت که ما ز گداییش یافتیم\r\nدارا نداشت هرگز و کاوسرا کی است\r\nمی نوش و جرعه این دردمند بخش\r\nرند شراب خواره به از حاتم طی است\r\nسنگ محک می است می آرید در میان\r\nپیدا کننده کس و ناکس همین می است\r\nدانی کان ابروی خوبان سیه چراست\r\nکز گوشهاش دود دل خلقی در پی است\r\nدارد بزلف او دل زنار بند ما\r\nسودای کفر و کافری و هرچه در وی است\r\nبابر رسید ناله زارت بگوش یار\r\nلیلی وقوف یافت که مجنون درین حی است",
-      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eدر دور ما ز کهنه سواران یکی می است\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eو آن کو دم از قبول نفس میزند نی است\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eاین سلطنت که ما ز گداییش یافتیم\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eدارا نداشت هرگز و کاوسرا کی است\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn3\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eمی نوش و جرعهٔ این دردمند بخش\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eرند شراب خواره به از حاتم طی است\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn4\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eسنگ محکّ می است می آرید در میان\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eپیدا کنندهٔ کس و ناکس همین می است\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn5\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eدانی کان ابروی خوبان سیه چراست\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eکز گوشهاش دود دل خلقی در پی است\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn6\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eدارد بزلف او دل زُنّار بند ما\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eسودای کفر و کافری و هرچه در وی است\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn7\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبابر رسید نالهٔ زارت بگوش یار\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eلیلی وقوف یافت که مجنون درین حی است\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "PoemFormat": "Generic",
-      "CoupletsCount": 7
-    },
-    {
-      "Index": 11,
       "Number": 11,
       "SectionType": "Couplet",
       "VerseType": "Second",
@@ -234,16 +223,15 @@
       "MetreRefSectionIndex": 4
     },
     {
-      "Index": 12,
+      "Index": 11,
       "Number": 12,
-      "SectionType": "Couplet",
-      "VerseType": "Second",
-      "RhymeLetters": "کانمرغکهمندیدمخوباقفسیدارد",
-      "PlainText": "از کنج غمش دیگر در باغ مخوان دل را\r\nکآن مرغ که من دیدم خوبا قفسی دارد",
-      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eاز کنج غمش دیگر در باغ مخوان دل را\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eکآن مرغ که من دیدم خوبا قفسی دارد\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1,
-      "MetreId": 3,
-      "MetreRefSectionIndex": 4
+      "SectionType": "WholePoem",
+      "VerseType": "First",
+      "RhymeLetters": "یاست",
+      "PlainText": "در دور ما ز کهنه سواران یکی می است\r\nو آن کو دم از قبول نفس میزند نی است\r\nاین سلطنت که ما ز گداییش یافتیم\r\nدارا نداشت هرگز و کاوسرا کی است\r\nمی نوش و جرعه این دردمند بخش\r\nرند شراب خواره به از حاتم طی است\r\nسنگ محک می است می آرید در میان\r\nپیدا کننده کس و ناکس همین می است\r\nدانی کان ابروی خوبان سیه چراست\r\nکز گوشهاش دود دل خلقی در پی است\r\nدارد بزلف او دل زنار بند ما\r\nسودای کفر و کافری و هرچه در وی است\r\nبابر رسید ناله زارت بگوش یار\r\nلیلی وقوف یافت که مجنون درین حی است",
+      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eدر دور ما ز کهنه سواران یکی می است\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eو آن کو دم از قبول نفس میزند نی است\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eاین سلطنت که ما ز گداییش یافتیم\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eدارا نداشت هرگز و کاوسرا کی است\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn3\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eمی نوش و جرعهٔ این دردمند بخش\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eرند شراب خواره به از حاتم طی است\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn4\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eسنگ محکّ می است می آرید در میان\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eپیدا کنندهٔ کس و ناکس همین می است\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn5\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eدانی کان ابروی خوبان سیه چراست\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eکز گوشهاش دود دل خلقی در پی است\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn6\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eدارد بزلف او دل زُنّار بند ما\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eسودای کفر و کافری و هرچه در وی است\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn7\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبابر رسید نالهٔ زارت بگوش یار\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eلیلی وقوف یافت که مجنون درین حی است\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
+      "PoemFormat": "Generic",
+      "CoupletsCount": 7
     },
     {
       "Index": 12,
@@ -261,22 +249,23 @@
       "Number": 12,
       "SectionType": "Couplet",
       "VerseType": "Second",
+      "RhymeLetters": "کانمرغکهمندیدمخوباقفسیدارد",
+      "PlainText": "از کنج غمش دیگر در باغ مخوان دل را\r\nکآن مرغ که من دیدم خوبا قفسی دارد",
+      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eاز کنج غمش دیگر در باغ مخوان دل را\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eکآن مرغ که من دیدم خوبا قفسی دارد\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
+      "CoupletsCount": 1,
+      "MetreId": 3,
+      "MetreRefSectionIndex": 4
+    },
+    {
+      "Index": 12,
+      "Number": 12,
+      "SectionType": "Couplet",
+      "VerseType": "Second",
       "RhymeLetters": "اد",
       "PlainText": "پیش بابر خدیو پر دل زاد\r\nچرخ آن جمله بر طبق بنهاد",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eپیش بابر خدیو پر دل زاد\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eچرخ آن جمله بر طبق بنهاد\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "CoupletsCount": 1,
       "MetreRefSectionIndex": 8
-    },
-    {
-      "Index": 13,
-      "Number": 14,
-      "SectionType": "WholePoem",
-      "VerseType": "First",
-      "RhymeLetters": "ان",
-      "PlainText": "کرم خوانده ام سیرت سروان\r\nغلط گفتم اخلاق پیغمبران",
-      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eکرم خوانده‌ام سیرت سروان\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eغلط گفتم اخلاق پیغمبران\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "PoemFormat": "Generic",
-      "CoupletsCount": 1
     },
     {
       "Index": 13,
@@ -291,16 +280,15 @@
       "MetreRefSectionIndex": 4
     },
     {
-      "Index": 14,
+      "Index": 13,
       "Number": 14,
-      "SectionType": "Couplet",
-      "VerseType": "Second",
-      "RhymeLetters": "خوشوقتاسیریکوفریادرسیدارد",
-      "PlainText": "شبهاسگ کویش را رحمی نبود بر من\r\nخوش وقت اسیری کو فریاد رسی دارد",
-      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eشبهاسگ کویش را رحمی نبود بر من\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eخوش وقت اسیری کو فریاد رسی دارد\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1,
-      "MetreId": 3,
-      "MetreRefSectionIndex": 4
+      "SectionType": "WholePoem",
+      "VerseType": "First",
+      "RhymeLetters": "ان",
+      "PlainText": "کرم خوانده ام سیرت سروان\r\nغلط گفتم اخلاق پیغمبران",
+      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eکرم خوانده‌ام سیرت سروان\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eغلط گفتم اخلاق پیغمبران\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
+      "PoemFormat": "Generic",
+      "CoupletsCount": 1
     },
     {
       "Index": 14,
@@ -314,14 +302,16 @@
       "CoupletsCount": 3
     },
     {
-      "Index": 15,
-      "Number": 16,
-      "SectionType": "WholePoem",
-      "VerseType": "First",
-      "PlainText": "عاشقانی که بسا خبر میرند پیش معشوق چون شکر میرند",
-      "HtmlText": "\u003Cdiv class=\u0022l\u0022 id=\u0022bn1\u0022\u003E\u003Cp\u003Eعاشقانی که بسا خبر میرند، پیش معشوق چون شکر میرند\u003C/p\u003E\u003C/div\u003E",
-      "PoemFormat": "New",
-      "CoupletsCount": 0
+      "Index": 14,
+      "Number": 14,
+      "SectionType": "Couplet",
+      "VerseType": "Second",
+      "RhymeLetters": "خوشوقتاسیریکوفریادرسیدارد",
+      "PlainText": "شبهاسگ کویش را رحمی نبود بر من\r\nخوش وقت اسیری کو فریاد رسی دارد",
+      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eشبهاسگ کویش را رحمی نبود بر من\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eخوش وقت اسیری کو فریاد رسی دارد\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
+      "CoupletsCount": 1,
+      "MetreId": 3,
+      "MetreRefSectionIndex": 4
     },
     {
       "Index": 15,
@@ -334,6 +324,16 @@
       "CoupletsCount": 1,
       "MetreId": 3,
       "MetreRefSectionIndex": 4
+    },
+    {
+      "Index": 15,
+      "Number": 16,
+      "SectionType": "WholePoem",
+      "VerseType": "First",
+      "PlainText": "عاشقانی که بسا خبر میرند پیش معشوق چون شکر میرند",
+      "HtmlText": "\u003Cdiv class=\u0022l\u0022 id=\u0022bn1\u0022\u003E\u003Cp\u003Eعاشقانی که بسا خبر میرند، پیش معشوق چون شکر میرند\u003C/p\u003E\u003C/div\u003E",
+      "PoemFormat": "New",
+      "CoupletsCount": 0
     },
     {
       "Index": 16,
