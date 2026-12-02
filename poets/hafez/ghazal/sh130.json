@@ -180,6 +180,35 @@
   ],
   "LiteraryTags": [
     {
+      "CoupletIndex": 0,
+      "DeviceId": 13,
+      "Uncertain": false,
+      "Origin": "Editor",
+      "MachineGenerated": false,
+      "Parts": [
+        {
+          "SlotId": 32,
+          "CoupletIndex": 0,
+          "Misra": 1,
+          "WordStart": 2,
+          "WordEnd": 2
+        },
+        {
+          "SlotId": 33,
+          "CoupletIndex": 0,
+          "Misra": 1,
+          "WordStart": 3,
+          "WordEnd": 6
+        },
+        {
+          "SlotId": 34,
+          "CoupletIndex": -1,
+          "Misra": 0,
+          "Text": "صحبت کردن بلبل با صبا"
+        }
+      ]
+    },
+    {
       "CoupletIndex": 1,
       "DeviceId": 2,
       "Uncertain": false,

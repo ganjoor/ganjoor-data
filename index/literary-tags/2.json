@@ -5985,6 +5985,31 @@
   },
   {
     "PoemId": 2293,
+    "CoupletIndex": 2,
+    "DeviceId": 2,
+    "Uncertain": false,
+    "Note": "گل مانند پادشاهی است برای خود سراپرده درست کرده",
+    "Origin": "Editor",
+    "MachineGenerated": false,
+    "Parts": [
+      {
+        "SlotId": 5,
+        "CoupletIndex": 2,
+        "Misra": 2,
+        "WordStart": 2,
+        "WordEnd": 3,
+        "ConceptId": 1290
+      },
+      {
+        "SlotId": 6,
+        "CoupletIndex": -1,
+        "Misra": 0,
+        "ConceptId": 1283
+      }
+    ]
+  },
+  {
+    "PoemId": 2293,
     "CoupletIndex": 5,
     "DeviceId": 2,
     "Uncertain": false,
