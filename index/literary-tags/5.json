@@ -10759,5 +10759,63 @@
         "Text": "شیر درنده"
       }
     ]
+  },
+  {
+    "PoemId": 64635,
+    "CoupletIndex": 0,
+    "DeviceId": 5,
+    "Uncertain": false,
+    "Origin": "Editor",
+    "MachineGenerated": false,
+    "Parts": [
+      {
+        "SlotId": 11,
+        "CoupletIndex": 0,
+        "Misra": 2,
+        "WordStart": 2,
+        "WordEnd": 3
+      },
+      {
+        "SlotId": 12,
+        "CoupletIndex": -1,
+        "Misra": 0,
+        "Text": "دهان کوچک معشوق"
+      },
+      {
+        "SlotId": 12,
+        "CoupletIndex": -1,
+        "Misra": 0,
+        "Text": "نکته های د ر سخن حضرت علی ع"
+      }
+    ]
+  },
+  {
+    "PoemId": 127986,
+    "CoupletIndex": 1,
+    "DeviceId": 5,
+    "Uncertain": false,
+    "Origin": "Editor",
+    "MachineGenerated": false,
+    "Parts": [
+      {
+        "SlotId": 11,
+        "CoupletIndex": 1,
+        "Misra": 2,
+        "WordStart": 6,
+        "WordEnd": 6
+      },
+      {
+        "SlotId": 12,
+        "CoupletIndex": -1,
+        "Misra": 0,
+        "Text": "شهر قم"
+      },
+      {
+        "SlotId": 12,
+        "CoupletIndex": -1,
+        "Misra": 0,
+        "Text": "قم فعل امر یعنی عربی یعنی برخیز"
+      }
+    ]
   }
 ]

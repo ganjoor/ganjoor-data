@@ -181,6 +181,31 @@
   "LiteraryTags": [
     {
       "CoupletIndex": 0,
+      "DeviceId": 1,
+      "Uncertain": false,
+      "Origin": "Editor",
+      "MachineGenerated": false,
+      "Parts": [
+        {
+          "SlotId": 1,
+          "CoupletIndex": 0,
+          "Misra": 2,
+          "WordStart": 1,
+          "WordEnd": 1,
+          "ConceptId": 1294
+        },
+        {
+          "SlotId": 2,
+          "CoupletIndex": 0,
+          "Misra": 2,
+          "WordStart": 5,
+          "WordEnd": 5,
+          "ConceptId": 335
+        }
+      ]
+    },
+    {
+      "CoupletIndex": 0,
       "DeviceId": 2,
       "Uncertain": false,
       "Origin": "AcademicCorpus",
@@ -205,25 +230,23 @@
     },
     {
       "CoupletIndex": 0,
-      "DeviceId": 2,
+      "DeviceId": 3,
       "Uncertain": false,
-      "Origin": "AcademicCorpus",
-      "SourceKey": "persian-literary-corpus-1.0.0 (MIT)",
+      "Origin": "Editor",
       "MachineGenerated": false,
       "Parts": [
         {
-          "SlotId": 5,
+          "SlotId": 7,
           "CoupletIndex": 0,
           "Misra": 2,
           "WordStart": 1,
-          "WordEnd": 2,
-          "ConceptId": 796
+          "WordEnd": 7
         },
         {
-          "SlotId": 6,
-          "CoupletIndex": 0,
+          "SlotId": 8,
+          "CoupletIndex": -1,
           "Misra": 0,
-          "ConceptId": 797
+          "Text": "پایان یافتن غم ها و فرا رسیدن شادی"
         }
       ]
     },
@@ -274,6 +297,29 @@
     },
     {
       "CoupletIndex": 1,
+      "DeviceId": 2,
+      "Uncertain": false,
+      "Origin": "Editor",
+      "MachineGenerated": false,
+      "Parts": [
+        {
+          "SlotId": 5,
+          "CoupletIndex": 1,
+          "Misra": 1,
+          "WordStart": 2,
+          "WordEnd": 2,
+          "ConceptId": 258
+        },
+        {
+          "SlotId": 6,
+          "CoupletIndex": -1,
+          "Misra": 0,
+          "ConceptId": 178
+        }
+      ]
+    },
+    {
+      "CoupletIndex": 1,
       "DeviceId": 3,
       "Uncertain": false,
       "Origin": "AcademicCorpus",
@@ -292,6 +338,73 @@
           "CoupletIndex": 1,
           "Misra": 0,
           "Text": "نگران و مضطرب بودن"
+        }
+      ]
+    },
+    {
+      "CoupletIndex": 1,
+      "DeviceId": 4,
+      "Uncertain": false,
+      "Origin": "Editor",
+      "MachineGenerated": false,
+      "Parts": [
+        {
+          "SlotId": 9,
+          "CoupletIndex": 1,
+          "Misra": 1,
+          "WordStart": 2,
+          "WordEnd": 2
+        },
+        {
+          "SlotId": 10,
+          "CoupletIndex": -1,
+          "Misra": 0,
+          "ConceptId": 178
+        }
+      ]
+    },
+    {
+      "CoupletIndex": 1,
+      "DeviceId": 4,
+      "Uncertain": false,
+      "Origin": "Editor",
+      "MachineGenerated": false,
+      "Parts": [
+        {
+          "SlotId": 9,
+          "CoupletIndex": 1,
+          "Misra": 2,
+          "WordStart": 2,
+          "WordEnd": 2
+        },
+        {
+          "SlotId": 10,
+          "CoupletIndex": -1,
+          "Misra": 0,
+          "ConceptId": 1295
+        }
+      ]
+    },
+    {
+      "CoupletIndex": 1,
+      "DeviceId": 7,
+      "Uncertain": false,
+      "Origin": "Editor",
+      "MachineGenerated": false,
+      "Parts": [
+        {
+          "SlotId": 15,
+          "CoupletIndex": 1,
+          "Misra": 2,
+          "WordStart": 3,
+          "WordEnd": 3
+        },
+        {
+          "SlotId": 16,
+          "CoupletIndex": 1,
+          "Misra": 2,
+          "WordStart": 7,
+          "WordEnd": 7
         }
       ]
     },
@@ -420,6 +533,73 @@
     },
     {
       "CoupletIndex": 3,
+      "DeviceId": 2,
+      "Uncertain": false,
+      "Origin": "Editor",
+      "MachineGenerated": false,
+      "Parts": [
+        {
+          "SlotId": 5,
+          "CoupletIndex": 3,
+          "Misra": 1,
+          "WordStart": 2,
+          "WordEnd": 2,
+          "ConceptId": 1296
+        },
+        {
+          "SlotId": 6,
+          "CoupletIndex": -1,
+          "Misra": 0,
+          "ConceptId": 349
+        }
+      ]
+    },
+    {
+      "CoupletIndex": 3,
+      "DeviceId": 3,
+      "Uncertain": false,
+      "Origin": "Editor",
+      "MachineGenerated": false,
+      "Parts": [
+        {
+          "SlotId": 7,
+          "CoupletIndex": 3,
+          "Misra": 1,
+          "WordStart": 6,
+          "WordEnd": 9
+        },
+        {
+          "SlotId": 8,
+          "CoupletIndex": -1,
+          "Misra": 0,
+          "Text": "مطابق میل نبودن"
+        }
+      ]
+    },
+    {
+      "CoupletIndex": 3,
+      "DeviceId": 4,
+      "Uncertain": false,
+      "Origin": "Editor",
+      "MachineGenerated": false,
+      "Parts": [
+        {
+          "SlotId": 9,
+          "CoupletIndex": 3,
+          "Misra": 1,
+          "WordStart": 4,
+          "WordEnd": 5
+        },
+        {
+          "SlotId": 10,
+          "CoupletIndex": -1,
+          "Misra": 0,
+          "ConceptId": 1297
+        }
+      ]
+    },
+    {
+      "CoupletIndex": 3,
       "DeviceId": 6,
       "Uncertain": false,
       "Origin": "Editor",
@@ -438,6 +618,23 @@
           "Misra": 1,
           "WordStart": 4,
           "WordEnd": 4
+        }
+      ]
+    },
+    {
+      "CoupletIndex": 3,
+      "DeviceId": 20,
+      "Uncertain": false,
+      "Note": "واج در حرف (ر)",
+      "Origin": "Editor",
+      "MachineGenerated": false,
+      "Parts": [
+        {
+          "SlotId": 50,
+          "CoupletIndex": 3,
+          "Misra": 1,
+          "WordStart": 1,
+          "WordEnd": 5
         }
       ]
     },
@@ -580,6 +777,75 @@
           "CoupletIndex": -1,
           "Misra": 0,
           "ConceptId": 109
+        }
+      ]
+    },
+    {
+      "CoupletIndex": 6,
+      "DeviceId": 2,
+      "Uncertain": false,
+      "Origin": "Editor",
+      "MachineGenerated": false,
+      "Parts": [
+        {
+          "SlotId": 5,
+          "CoupletIndex": 6,
+          "Misra": 2,
+          "WordStart": 4,
+          "WordEnd": 4,
+          "ConceptId": 495
+        },
+        {
+          "SlotId": 6,
+          "CoupletIndex": -1,
+          "Misra": 0,
+          "ConceptId": 178
+        }
+      ]
+    },
+    {
+      "CoupletIndex": 6,
+      "DeviceId": 2,
+      "Uncertain": false,
+      "Origin": "Editor",
+      "MachineGenerated": false,
+      "Parts": [
+        {
+          "SlotId": 5,
+          "CoupletIndex": 6,
+          "Misra": 2,
+          "WordStart": 4,
+          "WordEnd": 5,
+          "ConceptId": 1298
+        },
+        {
+          "SlotId": 6,
+          "CoupletIndex": -1,
+          "Misra": 0,
+          "ConceptId": 1299
+        }
+      ]
+    },
+    {
+      "CoupletIndex": 9,
+      "DeviceId": 2,
+      "Uncertain": false,
+      "Origin": "Editor",
+      "MachineGenerated": false,
+      "Parts": [
+        {
+          "SlotId": 5,
+          "CoupletIndex": 9,
+          "Misra": 1,
+          "WordStart": 3,
+          "WordEnd": 3,
+          "ConceptId": 1300
+        },
+        {
+          "SlotId": 6,
+          "CoupletIndex": -1,
+          "Misra": 0,
+          "ConceptId": 1301
         }
       ]
     }

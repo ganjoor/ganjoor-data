@@ -6157,6 +6157,30 @@
     ]
   },
   {
+    "PoemId": 4001,
+    "CoupletIndex": 7,
+    "DeviceId": 6,
+    "Uncertain": false,
+    "Origin": "Editor",
+    "MachineGenerated": false,
+    "Parts": [
+      {
+        "SlotId": 13,
+        "CoupletIndex": 7,
+        "Misra": 1,
+        "WordStart": 2,
+        "WordEnd": 2
+      },
+      {
+        "SlotId": 14,
+        "CoupletIndex": 7,
+        "Misra": 1,
+        "WordStart": 5,
+        "WordEnd": 5
+      }
+    ]
+  },
+  {
     "PoemId": 4017,
     "CoupletIndex": 1,
     "DeviceId": 6,

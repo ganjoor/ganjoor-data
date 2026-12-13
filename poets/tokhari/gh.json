@@ -6,7 +6,7 @@
   "FullUrl": "/tokhari/gh",
   "SourceName": "مجید امام‌وردی",
   "SourceUrlSlug": "imamverdi",
-  "PoemSummary": "هوش مصنوعی: این قطعهٔ کوتاه در وصف زیبایی معشوق است. شاعر نخست لب او را به گل نیم‌شکفته‌ای مانند می‌کند که شراب و عسل در خود دارد. سپس با خیال‌پردازی، زلفِ کشیده‌شده تا کنار چشم را چنین توجیه می‌کند که زلف از لب رنجیده و برای گله نزد چشم رفته است.",
+  "PoemSummary": "در این شعر، شاعر زیبایی های چهره معشوق را توصیف می‌کند. شاعر در این شعر لب، زلف، و چشمان معشوق را توصیف می‌کند ولی تمرکز اصلی شعر بر روی لبان معشوق است.",
   "Sections": [
     {
       "Index": 0,
@@ -15,8 +15,8 @@
       "VerseType": "First",
       "RhymeLetters": "فتستی",
       "PlainText": "لبت گویی که نیم کفته گل است\r\nمی و نوش اندر او نهفتستی\r\nزلف گویی ز لب نهازیده است\r\nبه گله سوی چشم رفتستی",
-      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eلبت گویی که نیم‌کُفته گل است\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eمی و نوش اندر او نهفتستی\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eزلف گویی ز لب نهازیده است\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبه گله سوی چشم رفتستی\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "PoemFormat": "Ghete",
+      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eلبت گویی که نیم‌کَفته گل است\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eمی و نوش اندر او نهفتستی\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eزلف گویی ز لب نِهازیده است\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبه گله سوی چشم رفتستی\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
+      "PoemFormat": "Generic",
       "CoupletsCount": 2,
       "MetreId": 9
     }
@@ -25,10 +25,10 @@
     {
       "VOrder": 1,
       "Position": "Right",
-      "Text": "لبت گویی که نیم‌کُفته گل است",
+      "Text": "لبت گویی که نیم‌کَفته گل است",
       "CoupletIndex": 0,
       "SectionIndex1": 0,
-      "CoupletSummary": "هوش مصنوعی: گویی لب تو گل سرخی نیم‌شکفته است که شراب و عسل در آن پنهان شده است؛ یعنی لبت هم سرخ و نوشکفته است و هم مستی‌آور و شیرین."
+      "CoupletSummary": "لب تو مانند یک غنچه نیم شکفته است که درون آن شراب و می پنهان شده است."
     },
     {
       "VOrder": 2,
@@ -40,10 +40,10 @@
     {
       "VOrder": 3,
       "Position": "Right",
-      "Text": "زلف گویی ز لب نهازیده است",
+      "Text": "زلف گویی ز لب نِهازیده است",
       "CoupletIndex": 1,
       "SectionIndex1": 0,
-      "CoupletSummary": "هوش مصنوعی: گویی زلف تو از لبت رنجیده و برای شکایت به سوی چشمت رفته است. منظور این است که زلفِ آویخته به جای آنکه نزدیک لب باشد، تا کنار چشم کشیده شده است."
+      "CoupletSummary": "انگار که زلف تو از لبت رنجیده است و برای شکایت پیش چشمانت رفته است."
     },
     {
       "VOrder": 4,
@@ -51,6 +51,69 @@
       "Text": "به گله سوی چشم رفتستی",
       "CoupletIndex": 1,
       "SectionIndex1": 0
+    }
+  ],
+  "LiteraryTags": [
+    {
+      "CoupletIndex": 0,
+      "DeviceId": 1,
+      "Uncertain": false,
+      "Origin": "Editor",
+      "MachineGenerated": false,
+      "Parts": [
+        {
+          "SlotId": 1,
+          "CoupletIndex": 0,
+          "Misra": 1,
+          "WordStart": 1,
+          "WordEnd": 1,
+          "ConceptId": 83
+        },
+        {
+          "SlotId": 2,
+          "CoupletIndex": 0,
+          "Misra": 1,
+          "WordStart": 4,
+          "WordEnd": 5,
+          "ConceptId": 130
+        },
+        {
+          "SlotId": 3,
+          "CoupletIndex": -1,
+          "Misra": 0,
+          "Text": "مست کننده بودن لب معشوق"
+        },
+        {
+          "SlotId": 4,
+          "CoupletIndex": 0,
+          "Misra": 1,
+          "WordStart": 2,
+          "WordEnd": 3
+        }
+      ]
+    },
+    {
+      "CoupletIndex": 1,
+      "DeviceId": 13,
+      "Uncertain": false,
+      "Origin": "Editor",
+      "MachineGenerated": false,
+      "Parts": [
+        {
+          "SlotId": 32,
+          "CoupletIndex": 1,
+          "Misra": 1,
+          "WordStart": 1,
+          "WordEnd": 1
+        },
+        {
+          "SlotId": 33,
+          "CoupletIndex": 1,
+          "Misra": 1,
+          "WordStart": 5,
+          "WordEnd": 5
+        }
+      ]
     }
   ]
 }

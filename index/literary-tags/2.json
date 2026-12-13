@@ -1,5 +1,30 @@
 [
   {
+    "PoemId": 1120,
+    "CoupletIndex": 1,
+    "DeviceId": 2,
+    "Uncertain": false,
+    "Note": "• جناس تام و ردّالعجز الی الصدر: تکرار واژه «ماه» در مصرع سوم («ای ماه که ماه»)؛ نخستین «ماه» استعاره از معشوق یا مخاطب زیباست و دومین «ماه» به معنای ماه آسمان است.\n• استعاره: «ماه» (نخستین «ماه» در مصرع سوم، استعاره از معشوق یا مخاطب).\n• مجاز: «فردا» (مجاز از آینده)؛ «دل» (مجاز از وجود و درون انسان)؛ «ما» (مجاز از ما در این جهان / زندگان).\n• تشخیص (جان‌بخشی): نسبت دادن «یافتن» یا «نیافتن» به «ماه» («ماه... نیابد ما را»).\n• کنایه: «عهده نمی‌شود... فردا را» (کنایه از نامعلوم بودن و در اختیار نبودن آینده)؛ «حالی خوش دار» (کنایه از شاد زیستن و غنیمت شمردن لحظه).\n• تضاد (طباق): تقابل مفهومی «فردا» (آینده) و «حال» (اکنون)، و «بتابد» و «نیابد» در بستر گذر زمان و فنا.\n• تکرار: تکرار واژه «ماه» برای تأکید و زیبایی آهنگین مصرع سوم.",
+    "Origin": "Editor",
+    "MachineGenerated": false,
+    "Parts": [
+      {
+        "SlotId": 5,
+        "CoupletIndex": 1,
+        "Misra": 1,
+        "WordStart": 8,
+        "WordEnd": 8,
+        "ConceptId": 1291
+      },
+      {
+        "SlotId": 6,
+        "CoupletIndex": -1,
+        "Misra": 0,
+        "ConceptId": 42
+      }
+    ]
+  },
+  {
     "PoemId": 2130,
     "CoupletIndex": 1,
     "DeviceId": 2,
@@ -8400,26 +8425,49 @@
   },
   {
     "PoemId": 2384,
-    "CoupletIndex": 0,
+    "CoupletIndex": 1,
     "DeviceId": 2,
     "Uncertain": false,
-    "Origin": "AcademicCorpus",
-    "SourceKey": "persian-literary-corpus-1.0.0 (MIT)",
+    "Origin": "Editor",
     "MachineGenerated": false,
     "Parts": [
       {
         "SlotId": 5,
-        "CoupletIndex": 0,
-        "Misra": 2,
-        "WordStart": 1,
+        "CoupletIndex": 1,
+        "Misra": 1,
+        "WordStart": 2,
         "WordEnd": 2,
-        "ConceptId": 796
+        "ConceptId": 258
       },
       {
         "SlotId": 6,
-        "CoupletIndex": 0,
+        "CoupletIndex": -1,
         "Misra": 0,
-        "ConceptId": 797
+        "ConceptId": 178
+      }
+    ]
+  },
+  {
+    "PoemId": 2384,
+    "CoupletIndex": 3,
+    "DeviceId": 2,
+    "Uncertain": false,
+    "Origin": "Editor",
+    "MachineGenerated": false,
+    "Parts": [
+      {
+        "SlotId": 5,
+        "CoupletIndex": 3,
+        "Misra": 1,
+        "WordStart": 2,
+        "WordEnd": 2,
+        "ConceptId": 1296
+      },
+      {
+        "SlotId": 6,
+        "CoupletIndex": -1,
+        "Misra": 0,
+        "ConceptId": 349
       }
     ]
   },
@@ -8444,6 +8492,78 @@
         "CoupletIndex": -1,
         "Misra": 0,
         "ConceptId": 109
+      }
+    ]
+  },
+  {
+    "PoemId": 2384,
+    "CoupletIndex": 6,
+    "DeviceId": 2,
+    "Uncertain": false,
+    "Origin": "Editor",
+    "MachineGenerated": false,
+    "Parts": [
+      {
+        "SlotId": 5,
+        "CoupletIndex": 6,
+        "Misra": 2,
+        "WordStart": 4,
+        "WordEnd": 4,
+        "ConceptId": 495
+      },
+      {
+        "SlotId": 6,
+        "CoupletIndex": -1,
+        "Misra": 0,
+        "ConceptId": 178
+      }
+    ]
+  },
+  {
+    "PoemId": 2384,
+    "CoupletIndex": 6,
+    "DeviceId": 2,
+    "Uncertain": false,
+    "Origin": "Editor",
+    "MachineGenerated": false,
+    "Parts": [
+      {
+        "SlotId": 5,
+        "CoupletIndex": 6,
+        "Misra": 2,
+        "WordStart": 4,
+        "WordEnd": 5,
+        "ConceptId": 1298
+      },
+      {
+        "SlotId": 6,
+        "CoupletIndex": -1,
+        "Misra": 0,
+        "ConceptId": 1299
+      }
+    ]
+  },
+  {
+    "PoemId": 2384,
+    "CoupletIndex": 9,
+    "DeviceId": 2,
+    "Uncertain": false,
+    "Origin": "Editor",
+    "MachineGenerated": false,
+    "Parts": [
+      {
+        "SlotId": 5,
+        "CoupletIndex": 9,
+        "Misra": 1,
+        "WordStart": 3,
+        "WordEnd": 3,
+        "ConceptId": 1300
+      },
+      {
+        "SlotId": 6,
+        "CoupletIndex": -1,
+        "Misra": 0,
+        "ConceptId": 1301
       }
     ]
   },
@@ -14841,6 +14961,54 @@
         "CoupletIndex": -1,
         "Misra": 0,
         "ConceptId": 109
+      }
+    ]
+  },
+  {
+    "PoemId": 27409,
+    "CoupletIndex": 1,
+    "DeviceId": 2,
+    "Uncertain": false,
+    "Origin": "Editor",
+    "MachineGenerated": false,
+    "Parts": [
+      {
+        "SlotId": 5,
+        "CoupletIndex": 1,
+        "Misra": 1,
+        "WordStart": 1,
+        "WordEnd": 1,
+        "ConceptId": 146
+      },
+      {
+        "SlotId": 6,
+        "CoupletIndex": -1,
+        "Misra": 0,
+        "ConceptId": 1302
+      }
+    ]
+  },
+  {
+    "PoemId": 27409,
+    "CoupletIndex": 1,
+    "DeviceId": 2,
+    "Uncertain": false,
+    "Origin": "Editor",
+    "MachineGenerated": false,
+    "Parts": [
+      {
+        "SlotId": 5,
+        "CoupletIndex": 1,
+        "Misra": 2,
+        "WordStart": 2,
+        "WordEnd": 2,
+        "ConceptId": 969
+      },
+      {
+        "SlotId": 6,
+        "CoupletIndex": -1,
+        "Misra": 0,
+        "ConceptId": 1303
       }
     ]
   },

@@ -177,5 +177,60 @@
       "CoupletIndex": 9,
       "SectionIndex1": 0
     }
+  ],
+  "LiteraryTags": [
+    {
+      "CoupletIndex": 0,
+      "DeviceId": 1,
+      "Uncertain": false,
+      "Origin": "Editor",
+      "MachineGenerated": false,
+      "Parts": [
+        {
+          "SlotId": 1,
+          "CoupletIndex": 0,
+          "Misra": 1,
+          "WordStart": 1,
+          "WordEnd": 3,
+          "ConceptId": 1292
+        },
+        {
+          "SlotId": 2,
+          "CoupletIndex": 0,
+          "Misra": 2,
+          "WordStart": 1,
+          "WordEnd": 7,
+          "ConceptId": 1293
+        },
+        {
+          "SlotId": 3,
+          "CoupletIndex": -1,
+          "Misra": 0,
+          "Text": "از لحاظ زیاد بودن خوشحالی و ذوق"
+        }
+      ]
+    },
+    {
+      "CoupletIndex": 0,
+      "DeviceId": 4,
+      "Uncertain": false,
+      "Origin": "Editor",
+      "MachineGenerated": false,
+      "Parts": [
+        {
+          "SlotId": 9,
+          "CoupletIndex": 0,
+          "Misra": 2,
+          "WordStart": 1,
+          "WordEnd": 1
+        },
+        {
+          "SlotId": 10,
+          "CoupletIndex": -1,
+          "Misra": 0,
+          "ConceptId": 970
+        }
+      ]
+    }
   ]
 }

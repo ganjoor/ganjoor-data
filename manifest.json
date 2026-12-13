@@ -1,15 +1,15 @@
 {
   "SchemaVersion": 4,
-  "GeneratedAtUtc": "2026-12-02T15:26:44.5015330Z",
-  "PoetsCount": 247,
-  "PoemsCount": 140017,
+  "GeneratedAtUtc": "2026-12-13T17:20:47.0172879Z",
+  "PoetsCount": 248,
+  "PoemsCount": 140064,
   "PeopleCount": 662,
-  "LocationsCount": 200,
-  "GeoTagsCount": 198,
+  "LocationsCount": 212,
+  "GeoTagsCount": 264,
   "PersonTagsCount": 5726,
-  "LiteraryDevicesCount": 23,
-  "LiteraryConceptsCount": 1290,
-  "LiteraryTagsCount": 3047,
+  "LiteraryDevicesCount": 24,
+  "LiteraryConceptsCount": 1303,
+  "LiteraryTagsCount": 3073,
   "PersonIndexShardSize": 500,
   "IdIndexShardSize": 2000,
   "UrlTemplates": {
@@ -1265,6 +1265,11 @@
       "Id": 248,
       "Nickname": "دولتشاه سمرقندی",
       "FullUrl": "/dowlatshah"
+    },
+    {
+      "Id": 249,
+      "Nickname": "بدیع‌الزمان فروزانفر",
+      "FullUrl": "/forouzanfar"
     }
   ]
 }

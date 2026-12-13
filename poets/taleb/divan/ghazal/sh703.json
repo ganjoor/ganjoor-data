@@ -14,17 +14,18 @@
       "SectionType": "WholePoem",
       "VerseType": "First",
       "RhymeLetters": "ینوشباد",
-      "PlainText": "می کشان درفصل گل جام پیاپی نوش باد\r\nبرشما می نوش و برما حسرت می نوش باد\r\nآنچه برما بخت ما درچار موسم زهرساخت\r\nبرشما فصل بهار و موسم دی نوش باد",
-      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eمی‌کشان درفصل گل جام پیاپی نوش‌باد\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبرشما می‌نوش و برما حسرت می‌نوش‌باد\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eآنچه‌برما بخت‌ما درچار موسم‌زهرساخت\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبرشما فصل بهار و موسم دی نوش‌باد\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
+      "PlainText": "می کشان در فصل گل جام پیاپی نوش باد\r\nبر شما می نوش و بر ما حسرت می نوش باد\r\nآنچه بر ما بخت ما در چار موسم زهر ساخت\r\nبر شما فصل بهار و موسم دی نوش باد",
+      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eمی کِشان در فصل گل جام پیاپی نوش باد\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبر شما می نوش و بر ما حسرت می نوش باد\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eآنچه بر ما بخت ما در چار موسم زهر ساخت\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبر شما فصل بهار و موسم دی نوش باد\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "PoemFormat": "Ghazal",
-      "CoupletsCount": 2
+      "CoupletsCount": 2,
+      "MetreId": 8
     }
   ],
   "Verses": [
     {
       "VOrder": 1,
       "Position": "Right",
-      "Text": "می‌کشان درفصل گل جام پیاپی نوش‌باد",
+      "Text": "می کِشان در فصل گل جام پیاپی نوش باد",
       "CoupletIndex": 0,
       "SectionIndex1": 0,
       "CoupletSummary": "هوش مصنوعی: ای باده‌نوشان، در فصل گل جام‌های پشت‌سرهم بر شما گوارا باد. شراب بر شما گوارا باشد و حسرتِ شراب بر ما؛ یعنی ما از می محرومیم و فقط حسرتش نصیب ماست."
@@ -32,14 +33,14 @@
     {
       "VOrder": 2,
       "Position": "Left",
-      "Text": "برشما می‌نوش و برما حسرت می‌نوش‌باد",
+      "Text": "بر شما می نوش و بر ما حسرت می نوش باد",
       "CoupletIndex": 0,
       "SectionIndex1": 0
     },
     {
       "VOrder": 3,
       "Position": "Right",
-      "Text": "آنچه‌برما بخت‌ما درچار موسم‌زهرساخت",
+      "Text": "آنچه بر ما بخت ما در چار موسم زهر ساخت",
       "CoupletIndex": 1,
       "SectionIndex1": 0,
       "CoupletSummary": "هوش مصنوعی: آنچه بخت بد ما در هر چهار فصل سال برایمان تلخ و زهرآلود کرد، یعنی شادی و باده‌نوشی، در بهار و زمستان بر شما گوارا باد."
@@ -47,7 +48,7 @@
     {
       "VOrder": 4,
       "Position": "Left",
-      "Text": "برشما فصل بهار و موسم دی نوش‌باد",
+      "Text": "بر شما فصل بهار و موسم دی نوش باد",
       "CoupletIndex": 1,
       "SectionIndex1": 0
     }

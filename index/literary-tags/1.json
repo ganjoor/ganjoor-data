@@ -8214,6 +8214,32 @@
   },
   {
     "PoemId": 2384,
+    "CoupletIndex": 0,
+    "DeviceId": 1,
+    "Uncertain": false,
+    "Origin": "Editor",
+    "MachineGenerated": false,
+    "Parts": [
+      {
+        "SlotId": 1,
+        "CoupletIndex": 0,
+        "Misra": 2,
+        "WordStart": 1,
+        "WordEnd": 1,
+        "ConceptId": 1294
+      },
+      {
+        "SlotId": 2,
+        "CoupletIndex": 0,
+        "Misra": 2,
+        "WordStart": 5,
+        "WordEnd": 5,
+        "ConceptId": 335
+      }
+    ]
+  },
+  {
+    "PoemId": 2384,
     "CoupletIndex": 2,
     "DeviceId": 1,
     "Uncertain": false,
@@ -17250,6 +17276,38 @@
     ]
   },
   {
+    "PoemId": 9486,
+    "CoupletIndex": 0,
+    "DeviceId": 1,
+    "Uncertain": false,
+    "Origin": "Editor",
+    "MachineGenerated": false,
+    "Parts": [
+      {
+        "SlotId": 1,
+        "CoupletIndex": 0,
+        "Misra": 1,
+        "WordStart": 1,
+        "WordEnd": 3,
+        "ConceptId": 1292
+      },
+      {
+        "SlotId": 2,
+        "CoupletIndex": 0,
+        "Misra": 2,
+        "WordStart": 1,
+        "WordEnd": 7,
+        "ConceptId": 1293
+      },
+      {
+        "SlotId": 3,
+        "CoupletIndex": -1,
+        "Misra": 0,
+        "Text": "از لحاظ زیاد بودن خوشحالی و ذوق"
+      }
+    ]
+  },
+  {
     "PoemId": 9654,
     "CoupletIndex": 7,
     "DeviceId": 1,
@@ -17685,6 +17743,45 @@
         "CoupletIndex": -1,
         "Misra": 0,
         "Text": "از نظر سرعت"
+      }
+    ]
+  },
+  {
+    "PoemId": 146680,
+    "CoupletIndex": 0,
+    "DeviceId": 1,
+    "Uncertain": false,
+    "Origin": "Editor",
+    "MachineGenerated": false,
+    "Parts": [
+      {
+        "SlotId": 1,
+        "CoupletIndex": 0,
+        "Misra": 1,
+        "WordStart": 1,
+        "WordEnd": 1,
+        "ConceptId": 83
+      },
+      {
+        "SlotId": 2,
+        "CoupletIndex": 0,
+        "Misra": 1,
+        "WordStart": 4,
+        "WordEnd": 5,
+        "ConceptId": 130
+      },
+      {
+        "SlotId": 3,
+        "CoupletIndex": -1,
+        "Misra": 0,
+        "Text": "مست کننده بودن لب معشوق"
+      },
+      {
+        "SlotId": 4,
+        "CoupletIndex": 0,
+        "Misra": 1,
+        "WordStart": 2,
+        "WordEnd": 3
       }
     ]
   }
