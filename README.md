@@ -32,3 +32,16 @@ Currently tracks **248 poets** / **140064 poems**, generated 2026-12-13T17:20:47
 
 No comments, bookmarks, reading history, edit/correction history, or any other data linked to a
 user account. See `API.md` for the full list of what each file kind does and doesn't contain.
+
+
+## License
+
+Except where otherwise noted, the Ganjoor dataset is licensed under the [Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License (CC BY-NC-SA 4.0)](https://creativecommons.org/licenses/by-nc-sa/4.0/).
+
+When redistributing or adapting this dataset, please credit [Ganjoor (گنجور)](https://ganjoor.net/) and include a link to this repository.
+
+This license applies to the dataset and its compilation to the extent that Ganjoor holds the relevant rights. It does not restrict the use of underlying public-domain literary works or supersede the licenses of third-party materials.
+
+See the [LICENSE](LICENSE) file for the full license text.
+
+[![License: CC BY-NC-SA 4.0](https://img.shields.io/badge/License-CC_BY--NC--SA_4.0-blue.svg)](https://creativecommons.org/licenses/by-nc-sa/4.0/)
