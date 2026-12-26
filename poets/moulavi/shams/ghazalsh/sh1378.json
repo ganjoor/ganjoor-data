@@ -132,5 +132,139 @@
       "CoupletIndex": 6,
       "SectionIndex1": 0
     }
+  ],
+  "LiteraryTags": [
+    {
+      "CoupletIndex": 0,
+      "DeviceId": 24,
+      "Uncertain": false,
+      "Origin": "Editor",
+      "MachineGenerated": false,
+      "Parts": [
+        {
+          "SlotId": 54,
+          "CoupletIndex": 0,
+          "Misra": 1,
+          "WordStart": 2,
+          "WordEnd": 2
+        },
+        {
+          "SlotId": 54,
+          "CoupletIndex": 0,
+          "Misra": 1,
+          "WordStart": 7,
+          "WordEnd": 7
+        },
+        {
+          "SlotId": 54,
+          "CoupletIndex": 0,
+          "Misra": 2,
+          "WordStart": 1,
+          "WordEnd": 1
+        }
+      ]
+    },
+    {
+      "CoupletIndex": 1,
+      "DeviceId": 1,
+      "Uncertain": false,
+      "Note": "مه(ماه) به نقابی بر چهرۀ او مانند شده است.",
+      "Origin": "Editor",
+      "MachineGenerated": false,
+      "Parts": [
+        {
+          "SlotId": 1,
+          "CoupletIndex": 1,
+          "Misra": 1,
+          "WordStart": 2,
+          "WordEnd": 2,
+          "ConceptId": 75
+        },
+        {
+          "SlotId": 2,
+          "CoupletIndex": 1,
+          "Misra": 1,
+          "WordStart": 3,
+          "WordEnd": 5,
+          "ConceptId": 760
+        }
+      ]
+    },
+    {
+      "CoupletIndex": 2,
+      "DeviceId": 13,
+      "Uncertain": false,
+      "Origin": "Editor",
+      "MachineGenerated": false,
+      "Parts": [
+        {
+          "SlotId": 32,
+          "CoupletIndex": 2,
+          "Misra": 1,
+          "WordStart": 1,
+          "WordEnd": 1
+        },
+        {
+          "SlotId": 33,
+          "CoupletIndex": 2,
+          "Misra": 1,
+          "WordStart": 2,
+          "WordEnd": 2
+        },
+        {
+          "SlotId": 34,
+          "CoupletIndex": -1,
+          "Misra": 0,
+          "Text": "سخن گفتن گلشن"
+        }
+      ]
+    },
+    {
+      "CoupletIndex": 5,
+      "DeviceId": 20,
+      "Uncertain": false,
+      "Note": "واج آرایی مصوت \u0022د\u0022",
+      "Origin": "Editor",
+      "MachineGenerated": false,
+      "Parts": [
+        {
+          "SlotId": 50,
+          "CoupletIndex": 5,
+          "Misra": 1,
+          "WordStart": 1,
+          "WordEnd": 9
+        }
+      ]
+    },
+    {
+      "CoupletIndex": 6,
+      "DeviceId": 8,
+      "Uncertain": false,
+      "Origin": "Editor",
+      "MachineGenerated": false,
+      "Parts": [
+        {
+          "SlotId": 17,
+          "CoupletIndex": 6,
+          "Misra": 2,
+          "WordStart": 2,
+          "WordEnd": 2
+        },
+        {
+          "SlotId": 17,
+          "CoupletIndex": 6,
+          "Misra": 2,
+          "WordStart": 5,
+          "WordEnd": 5
+        },
+        {
+          "SlotId": 17,
+          "CoupletIndex": 6,
+          "Misra": 2,
+          "WordStart": 9,
+          "WordEnd": 9
+        }
+      ]
+    }
   ]
 }

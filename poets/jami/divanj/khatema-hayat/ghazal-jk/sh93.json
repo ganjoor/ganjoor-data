@@ -132,5 +132,38 @@
       "CoupletIndex": 6,
       "SectionIndex1": 0
     }
+  ],
+  "LiteraryTags": [
+    {
+      "CoupletIndex": 2,
+      "DeviceId": 1,
+      "Uncertain": false,
+      "Origin": "Editor",
+      "MachineGenerated": false,
+      "Parts": [
+        {
+          "SlotId": 1,
+          "CoupletIndex": 2,
+          "Misra": 1,
+          "WordStart": 1,
+          "WordEnd": 1,
+          "ConceptId": 97
+        },
+        {
+          "SlotId": 2,
+          "CoupletIndex": 2,
+          "Misra": 2,
+          "WordStart": 4,
+          "WordEnd": 4,
+          "ConceptId": 75
+        },
+        {
+          "SlotId": 3,
+          "CoupletIndex": -1,
+          "Misra": 0,
+          "Text": "هلالی بودن"
+        }
+      ]
+    }
   ]
 }

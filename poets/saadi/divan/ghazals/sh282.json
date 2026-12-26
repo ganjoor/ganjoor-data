@@ -222,5 +222,35 @@
       "CoupletIndex": 12,
       "SectionIndex1": 0
     }
+  ],
+  "LiteraryTags": [
+    {
+      "CoupletIndex": 7,
+      "DeviceId": 5,
+      "Uncertain": false,
+      "Origin": "Editor",
+      "MachineGenerated": false,
+      "Parts": [
+        {
+          "SlotId": 11,
+          "CoupletIndex": 7,
+          "Misra": 1,
+          "WordStart": 7,
+          "WordEnd": 7
+        },
+        {
+          "SlotId": 12,
+          "CoupletIndex": -1,
+          "Misra": 0,
+          "Text": "شکیبایی"
+        },
+        {
+          "SlotId": 12,
+          "CoupletIndex": -1,
+          "Misra": 0,
+          "Text": "گیاهی تلخ"
+        }
+      ]
+    }
   ]
 }

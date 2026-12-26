@@ -57,5 +57,109 @@
       "CoupletIndex": 1,
       "SectionIndex1": 0
     }
+  ],
+  "LiteraryTags": [
+    {
+      "CoupletIndex": 0,
+      "DeviceId": 6,
+      "Uncertain": false,
+      "Origin": "Editor",
+      "MachineGenerated": false,
+      "Parts": [
+        {
+          "SlotId": 13,
+          "CoupletIndex": 0,
+          "Misra": 1,
+          "WordStart": 6,
+          "WordEnd": 6
+        },
+        {
+          "SlotId": 14,
+          "CoupletIndex": 0,
+          "Misra": 2,
+          "WordStart": 6,
+          "WordEnd": 6
+        }
+      ]
+    },
+    {
+      "CoupletIndex": 0,
+      "DeviceId": 11,
+      "Uncertain": false,
+      "Origin": "Editor",
+      "MachineGenerated": false,
+      "Parts": [
+        {
+          "SlotId": 25,
+          "CoupletIndex": 0,
+          "Misra": 1,
+          "WordStart": 2,
+          "WordEnd": 2
+        },
+        {
+          "SlotId": 25,
+          "CoupletIndex": 0,
+          "Misra": 1,
+          "WordStart": 4,
+          "WordEnd": 4
+        },
+        {
+          "SlotId": 25,
+          "CoupletIndex": 0,
+          "Misra": 1,
+          "WordStart": 6,
+          "WordEnd": 6
+        },
+        {
+          "SlotId": 26,
+          "CoupletIndex": -1,
+          "Misra": 0,
+          "ConceptId": 1304
+        }
+      ]
+    },
+    {
+      "CoupletIndex": 1,
+      "DeviceId": 11,
+      "Uncertain": false,
+      "Origin": "Editor",
+      "MachineGenerated": false,
+      "Parts": [
+        {
+          "SlotId": 25,
+          "CoupletIndex": 1,
+          "Misra": 2,
+          "WordStart": 3,
+          "WordEnd": 3
+        },
+        {
+          "SlotId": 25,
+          "CoupletIndex": 1,
+          "Misra": 2,
+          "WordStart": 5,
+          "WordEnd": 5
+        },
+        {
+          "SlotId": 25,
+          "CoupletIndex": 1,
+          "Misra": 2,
+          "WordStart": 7,
+          "WordEnd": 7
+        },
+        {
+          "SlotId": 25,
+          "CoupletIndex": 1,
+          "Misra": 2,
+          "WordStart": 9,
+          "WordEnd": 9
+        },
+        {
+          "SlotId": 26,
+          "CoupletIndex": -1,
+          "Misra": 0,
+          "ConceptId": 1304
+        }
+      ]
+    }
   ]
 }

@@ -34,18 +34,6 @@
     },
     {
       "Index": 2,
-      "Number": 3,
-      "SectionType": "WholePoem",
-      "VerseType": "First",
-      "RhymeLetters": "ا",
-      "PlainText": "چوب تو بر تارک من چندن است\r\nسنگ تو بر دیده من توتیا\r\nگر بزنی باز هلم داوری\r\nور بکشی بگذرم از خون بها",
-      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eچوب تو بر تارک من چندن است\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eسنگ تو بر دیده من توتیا\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eگر بزنی باز هلم داوری\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eور بکشی بگذرم از خون بها\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "PoemFormat": "Generic",
-      "CoupletsCount": 2,
-      "MetreId": 19
-    },
-    {
-      "Index": 2,
       "Number": 2,
       "SectionType": "Couplet",
       "VerseType": "Second",
@@ -57,16 +45,16 @@
       "MetreRefSectionIndex": 0
     },
     {
-      "Index": 3,
+      "Index": 2,
       "Number": 3,
-      "SectionType": "Couplet",
-      "VerseType": "Second",
-      "RhymeLetters": "ست",
-      "PlainText": "مرا نرم و آسوده چالاک و چست\r\nگریز از دبستان به دستان تست",
-      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eمرا نرم و آسوده چالاک و چست\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eگریز از دبستان به دستان تست\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
+      "SectionType": "WholePoem",
+      "VerseType": "First",
+      "RhymeLetters": "ا",
+      "PlainText": "چوب تو بر تارک من چندن است\r\nسنگ تو بر دیده من توتیا\r\nگر بزنی باز هلم داوری\r\nور بکشی بگذرم از خون بها",
+      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eچوب تو بر تارک من چندن است\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eسنگ تو بر دیده من توتیا\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eگر بزنی باز هلم داوری\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eور بکشی بگذرم از خون بها\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
+      "PoemFormat": "Generic",
       "CoupletsCount": 2,
-      "MetreId": 23,
-      "MetreRefSectionIndex": 0
+      "MetreId": 19
     },
     {
       "Index": 3,
@@ -79,6 +67,18 @@
       "PoemFormat": "Masnavi",
       "CoupletsCount": 10,
       "MetreId": 23
+    },
+    {
+      "Index": 3,
+      "Number": 3,
+      "SectionType": "Couplet",
+      "VerseType": "Second",
+      "RhymeLetters": "ست",
+      "PlainText": "مرا نرم و آسوده چالاک و چست\r\nگریز از دبستان به دستان تست",
+      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eمرا نرم و آسوده چالاک و چست\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eگریز از دبستان به دستان تست\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
+      "CoupletsCount": 2,
+      "MetreId": 23,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 3,
@@ -130,6 +130,18 @@
     },
     {
       "Index": 5,
+      "Number": 5,
+      "SectionType": "Couplet",
+      "VerseType": "Second",
+      "RhymeLetters": "فت",
+      "PlainText": "برادر که دید آشکار و نهفت\r\nکه خواهر پسندد به بیگانه جفت",
+      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبرادر که دید آشکار و نهفت\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eکه خواهر پسندد به بیگانه جفت\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
+      "CoupletsCount": 3,
+      "MetreId": 23,
+      "MetreRefSectionIndex": 3
+    },
+    {
+      "Index": 5,
       "Number": 6,
       "SectionType": "WholePoem",
       "VerseType": "First",
@@ -165,30 +177,6 @@
       "MetreRefSectionIndex": 1
     },
     {
-      "Index": 5,
-      "Number": 5,
-      "SectionType": "Couplet",
-      "VerseType": "Second",
-      "RhymeLetters": "فت",
-      "PlainText": "برادر که دید آشکار و نهفت\r\nکه خواهر پسندد به بیگانه جفت",
-      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبرادر که دید آشکار و نهفت\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eکه خواهر پسندد به بیگانه جفت\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 3,
-      "MetreId": 23,
-      "MetreRefSectionIndex": 3
-    },
-    {
-      "Index": 6,
-      "Number": 6,
-      "SectionType": "Couplet",
-      "VerseType": "Second",
-      "RhymeLetters": "نگ",
-      "PlainText": "نگه کن که چون آخته یال جنگ\r\nبه خون من اندر فرو برده چنگ",
-      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eنگه کن که چون آخته یال جنگ\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبه خون من اندر فرو برده چنگ\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 4,
-      "MetreId": 23,
-      "MetreRefSectionIndex": 3
-    },
-    {
       "Index": 6,
       "Number": 6,
       "SectionType": "Couplet",
@@ -211,6 +199,18 @@
       "CoupletsCount": 4,
       "MetreId": 23,
       "MetreRefSectionIndex": 0
+    },
+    {
+      "Index": 6,
+      "Number": 6,
+      "SectionType": "Couplet",
+      "VerseType": "Second",
+      "RhymeLetters": "نگ",
+      "PlainText": "نگه کن که چون آخته یال جنگ\r\nبه خون من اندر فرو برده چنگ",
+      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eنگه کن که چون آخته یال جنگ\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبه خون من اندر فرو برده چنگ\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
+      "CoupletsCount": 4,
+      "MetreId": 23,
+      "MetreRefSectionIndex": 3
     },
     {
       "Index": 6,
@@ -241,6 +241,18 @@
       "Number": 7,
       "SectionType": "Couplet",
       "VerseType": "Second",
+      "RhymeLetters": "ار",
+      "PlainText": "مراین خیره کش مست بی زینهار\r\nبرانگیخت از هستی من دمار",
+      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eمراین خیره کش مست بی زینهار\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبرانگیخت از هستی من دمار\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
+      "CoupletsCount": 4,
+      "MetreId": 23,
+      "MetreRefSectionIndex": 3
+    },
+    {
+      "Index": 7,
+      "Number": 7,
+      "SectionType": "Couplet",
+      "VerseType": "Second",
       "RhymeLetters": "ان",
       "PlainText": "از آن تاب و تیمار و زخم و زیان\r\nبه بیغاره در خود نهادم زبان",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eاز آن تاب و تیمار و زخم و زیان\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبه بیغاره در خود نهادم زبان\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
@@ -259,30 +271,6 @@
       "CoupletsCount": 4,
       "MetreId": 23,
       "MetreRefSectionIndex": 1
-    },
-    {
-      "Index": 7,
-      "Number": 7,
-      "SectionType": "Couplet",
-      "VerseType": "Second",
-      "RhymeLetters": "ار",
-      "PlainText": "مراین خیره کش مست بی زینهار\r\nبرانگیخت از هستی من دمار",
-      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eمراین خیره کش مست بی زینهار\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبرانگیخت از هستی من دمار\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 4,
-      "MetreId": 23,
-      "MetreRefSectionIndex": 3
-    },
-    {
-      "Index": 8,
-      "Number": 8,
-      "SectionType": "Couplet",
-      "VerseType": "Second",
-      "RhymeLetters": "نج",
-      "PlainText": "رخم کز گل آسیب دیدی و رنج\r\nبراز سیم سارا شکست و شکنج",
-      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eرخم کز گل آسیب دیدی و رنج\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبراز سیم سارا شکست و شکنج\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 4,
-      "MetreId": 23,
-      "MetreRefSectionIndex": 3
     },
     {
       "Index": 8,
@@ -313,6 +301,18 @@
       "Number": 8,
       "SectionType": "Couplet",
       "VerseType": "Second",
+      "RhymeLetters": "نج",
+      "PlainText": "رخم کز گل آسیب دیدی و رنج\r\nبراز سیم سارا شکست و شکنج",
+      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eرخم کز گل آسیب دیدی و رنج\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبراز سیم سارا شکست و شکنج\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
+      "CoupletsCount": 4,
+      "MetreId": 23,
+      "MetreRefSectionIndex": 3
+    },
+    {
+      "Index": 8,
+      "Number": 8,
+      "SectionType": "Couplet",
+      "VerseType": "Second",
       "RhymeLetters": "ن",
       "PlainText": "فرو برده چون غمزه خویشتن\r\nبکاوش ده انگشت در خون من",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eفرو برده چون غمزه خویشتن\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبکاوش ده انگشت در خون من\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
@@ -337,6 +337,18 @@
       "Number": 9,
       "SectionType": "Couplet",
       "VerseType": "Second",
+      "RhymeLetters": "یاه",
+      "PlainText": "نگه کن یک از مشت نیلی گیاه\r\nیک از زخمه خشت سنگ سیاه",
+      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eنگه کن یک، از مشت نیلی گیاه\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eیک از زخمه خشت سنگ سیاه\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
+      "CoupletsCount": 4,
+      "MetreId": 23,
+      "MetreRefSectionIndex": 3
+    },
+    {
+      "Index": 9,
+      "Number": 9,
+      "SectionType": "Couplet",
+      "VerseType": "Second",
       "RhymeLetters": "انگی",
       "PlainText": "به شرم از تو فرجام فرزانگی\r\nبه ننگ از تو در نام دیوانگی",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبه شرم از تو فرجام فرزانگی\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبه ننگ از تو در، نام دیوانگی\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
@@ -355,30 +367,6 @@
       "CoupletsCount": 4,
       "MetreId": 23,
       "MetreRefSectionIndex": 1
-    },
-    {
-      "Index": 9,
-      "Number": 9,
-      "SectionType": "Couplet",
-      "VerseType": "Second",
-      "RhymeLetters": "یاه",
-      "PlainText": "نگه کن یک از مشت نیلی گیاه\r\nیک از زخمه خشت سنگ سیاه",
-      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eنگه کن یک، از مشت نیلی گیاه\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eیک از زخمه خشت سنگ سیاه\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 4,
-      "MetreId": 23,
-      "MetreRefSectionIndex": 3
-    },
-    {
-      "Index": 10,
-      "Number": 10,
-      "SectionType": "Couplet",
-      "VerseType": "Second",
-      "RhymeLetters": "ویمن",
-      "PlainText": "ترا دیده بازو نگه سوی من\r\nوزان سوی بیگانه بر روی من",
-      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eترا دیده بازو نگه سوی من\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eوزان سوی بیگانه بر روی من\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 4,
-      "MetreId": 23,
-      "MetreRefSectionIndex": 3
     },
     {
       "Index": 10,
@@ -409,6 +397,18 @@
       "Number": 10,
       "SectionType": "Couplet",
       "VerseType": "Second",
+      "RhymeLetters": "ویمن",
+      "PlainText": "ترا دیده بازو نگه سوی من\r\nوزان سوی بیگانه بر روی من",
+      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eترا دیده بازو نگه سوی من\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eوزان سوی بیگانه بر روی من\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
+      "CoupletsCount": 4,
+      "MetreId": 23,
+      "MetreRefSectionIndex": 3
+    },
+    {
+      "Index": 10,
+      "Number": 10,
+      "SectionType": "Couplet",
+      "VerseType": "Second",
       "RhymeLetters": "ل",
       "PlainText": "وز آن سوی قربان پیمان گسل\r\nگران کینه پولادرو سنگدل",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eوز آن سوی «قربان» پیمان گسل\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eگران کینه، پولادرو، سنگدل\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
@@ -433,6 +433,18 @@
       "Number": 11,
       "SectionType": "Couplet",
       "VerseType": "Second",
+      "RhymeLetters": "زد",
+      "PlainText": "ز چاووش نشنیده کس تا بدزد\r\nدر این دامگه جز تو خواهر بمزد",
+      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eز چاووش نشنیده کس تا بدزد\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eدر این دامگه جز تو خواهر بمزد\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
+      "CoupletsCount": 4,
+      "MetreId": 23,
+      "MetreRefSectionIndex": 3
+    },
+    {
+      "Index": 11,
+      "Number": 11,
+      "SectionType": "Couplet",
+      "VerseType": "Second",
       "RhymeLetters": "اشتی",
       "PlainText": "خورا بود و خوش تا زبان داشتی\r\nسخن ساختن از در آشتی",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eخورا بود و خوش تا زبان داشتی\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eسخن ساختن از در آشتی\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
@@ -451,30 +463,6 @@
       "CoupletsCount": 4,
       "MetreId": 23,
       "MetreRefSectionIndex": 1
-    },
-    {
-      "Index": 11,
-      "Number": 11,
-      "SectionType": "Couplet",
-      "VerseType": "Second",
-      "RhymeLetters": "زد",
-      "PlainText": "ز چاووش نشنیده کس تا بدزد\r\nدر این دامگه جز تو خواهر بمزد",
-      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eز چاووش نشنیده کس تا بدزد\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eدر این دامگه جز تو خواهر بمزد\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 4,
-      "MetreId": 23,
-      "MetreRefSectionIndex": 3
-    },
-    {
-      "Index": 12,
-      "Number": 12,
-      "SectionType": "Couplet",
-      "VerseType": "Second",
-      "RhymeLetters": "لت",
-      "PlainText": "سرشته است از سنگ و سندان دلت\r\nنرسته است مردم گیاه از گلت",
-      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eسرشته است از سنگ و سندان دلت\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eنرسته است مردم گیاه از گلت\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 4,
-      "MetreId": 23,
-      "MetreRefSectionIndex": 3
     },
     {
       "Index": 12,
@@ -505,6 +493,18 @@
       "Number": 12,
       "SectionType": "Couplet",
       "VerseType": "Second",
+      "RhymeLetters": "لت",
+      "PlainText": "سرشته است از سنگ و سندان دلت\r\nنرسته است مردم گیاه از گلت",
+      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eسرشته است از سنگ و سندان دلت\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eنرسته است مردم گیاه از گلت\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
+      "CoupletsCount": 4,
+      "MetreId": 23,
+      "MetreRefSectionIndex": 3
+    },
+    {
+      "Index": 12,
+      "Number": 12,
+      "SectionType": "Couplet",
+      "VerseType": "Second",
       "RhymeLetters": "وب",
       "PlainText": "نه سنگی رها شد ز چنگش نه چوب\r\nکه نه پوست درگشت و نه مغز کوب",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eنه سنگی رها شد ز چنگش نه چوب\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eکه نه پوست درگشت و نه مغز کوب\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
@@ -529,18 +529,6 @@
       "Number": 13,
       "SectionType": "Couplet",
       "VerseType": "Second",
-      "RhymeLetters": "ند",
-      "PlainText": "به نیروی اندرز و بازوی پند\r\nسر هر دو دربستی از کوب و کند",
-      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبه نیروی اندرز و بازوی پند\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eسر هر دو دربستی از کوب و کند\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 3,
-      "MetreId": 23,
-      "MetreRefSectionIndex": 5
-    },
-    {
-      "Index": 13,
-      "Number": 13,
-      "SectionType": "Couplet",
-      "VerseType": "Second",
       "RhymeLetters": "انگی",
       "PlainText": "بدین فر و فرجام و فرزانگی\r\nمبر نام مردی و مردانگی",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبدین فر و فرجام و فرزانگی\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eمبر نام مردی و مردانگی\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
@@ -549,16 +537,16 @@
       "MetreRefSectionIndex": 3
     },
     {
-      "Index": 14,
-      "Number": 14,
+      "Index": 13,
+      "Number": 13,
       "SectionType": "Couplet",
       "VerseType": "Second",
-      "RhymeLetters": "وش",
-      "PlainText": "زن زشت کردار پیمانه نوش\r\nبسی به ز زن های مردانه پوش",
-      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eزن زشت کردار پیمانه نوش\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبسی به ز زن های مردانه پوش\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
+      "RhymeLetters": "ند",
+      "PlainText": "به نیروی اندرز و بازوی پند\r\nسر هر دو دربستی از کوب و کند",
+      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبه نیروی اندرز و بازوی پند\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eسر هر دو دربستی از کوب و کند\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "CoupletsCount": 3,
       "MetreId": 23,
-      "MetreRefSectionIndex": 3
+      "MetreRefSectionIndex": 5
     },
     {
       "Index": 14,
@@ -571,6 +559,18 @@
       "CoupletsCount": 3,
       "MetreId": 23,
       "MetreRefSectionIndex": 5
+    },
+    {
+      "Index": 14,
+      "Number": 14,
+      "SectionType": "Couplet",
+      "VerseType": "Second",
+      "RhymeLetters": "وش",
+      "PlainText": "زن زشت کردار پیمانه نوش\r\nبسی به ز زن های مردانه پوش",
+      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eزن زشت کردار پیمانه نوش\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبسی به ز زن های مردانه پوش\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
+      "CoupletsCount": 3,
+      "MetreId": 23,
+      "MetreRefSectionIndex": 3
     },
     {
       "Index": 14,

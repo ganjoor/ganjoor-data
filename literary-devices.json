@@ -586,5 +586,56 @@
         "Order": 0
       }
     ]
+  },
+  {
+    "Id": 26,
+    "Name": "اشتقاق",
+    "Category": "BadiManavi",
+    "Definition": "استفاده از کلمات هم ریشه یا هم خانواده",
+    "IsCore": false,
+    "Slots": [
+      {
+        "Id": 56,
+        "Name": "اشتقاق",
+        "Kind": "Span",
+        "Required": true,
+        "AllowMultiple": true,
+        "Order": 0
+      }
+    ]
+  },
+  {
+    "Id": 27,
+    "Name": "شبه اشتقاق",
+    "Category": "Other",
+    "Definition": "به کار بردن واژگانی نامرتبط که به نظر از یک ریشه می آیند",
+    "IsCore": false,
+    "Slots": [
+      {
+        "Id": 57,
+        "Name": "شبه اشتقاق",
+        "Kind": "Span",
+        "Required": true,
+        "AllowMultiple": true,
+        "Order": 0
+      }
+    ]
+  },
+  {
+    "Id": 28,
+    "Name": "تجاهل العارف",
+    "Category": "BadiManavi",
+    "Definition": "شاعر خود را در مورد موضوعی به ندانستن می‌زند در حالی که به ویژگی آن موضوع آگاه است",
+    "IsCore": false,
+    "Slots": [
+      {
+        "Id": 58,
+        "Name": "مشبه‌به",
+        "Kind": "Span",
+        "Required": true,
+        "AllowMultiple": false,
+        "Order": 0
+      }
+    ]
   }
 ]

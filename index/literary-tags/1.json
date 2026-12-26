@@ -1836,6 +1836,32 @@
   },
   {
     "PoemId": 2195,
+    "CoupletIndex": 2,
+    "DeviceId": 1,
+    "Uncertain": false,
+    "Origin": "Editor",
+    "MachineGenerated": false,
+    "Parts": [
+      {
+        "SlotId": 1,
+        "CoupletIndex": 2,
+        "Misra": 2,
+        "WordStart": 4,
+        "WordEnd": 4,
+        "ConceptId": 302
+      },
+      {
+        "SlotId": 2,
+        "CoupletIndex": 2,
+        "Misra": 2,
+        "WordStart": 3,
+        "WordEnd": 3,
+        "ConceptId": 417
+      }
+    ]
+  },
+  {
+    "PoemId": 2195,
     "CoupletIndex": 4,
     "DeviceId": 1,
     "Uncertain": false,
@@ -17237,6 +17263,33 @@
     ]
   },
   {
+    "PoemId": 4002,
+    "CoupletIndex": 1,
+    "DeviceId": 1,
+    "Uncertain": false,
+    "Note": "مه(ماه) به نقابی بر چهرۀ او مانند شده است.",
+    "Origin": "Editor",
+    "MachineGenerated": false,
+    "Parts": [
+      {
+        "SlotId": 1,
+        "CoupletIndex": 1,
+        "Misra": 1,
+        "WordStart": 2,
+        "WordEnd": 2,
+        "ConceptId": 75
+      },
+      {
+        "SlotId": 2,
+        "CoupletIndex": 1,
+        "Misra": 1,
+        "WordStart": 3,
+        "WordEnd": 5,
+        "ConceptId": 760
+      }
+    ]
+  },
+  {
     "PoemId": 9386,
     "CoupletIndex": 6,
     "DeviceId": 1,
@@ -17566,6 +17619,38 @@
     ]
   },
   {
+    "PoemId": 25229,
+    "CoupletIndex": 0,
+    "DeviceId": 1,
+    "Uncertain": false,
+    "Origin": "Editor",
+    "MachineGenerated": false,
+    "Parts": [
+      {
+        "SlotId": 1,
+        "CoupletIndex": 0,
+        "Misra": 2,
+        "WordStart": 2,
+        "WordEnd": 2,
+        "ConceptId": 1305
+      },
+      {
+        "SlotId": 2,
+        "CoupletIndex": 0,
+        "Misra": 2,
+        "WordStart": 5,
+        "WordEnd": 5,
+        "ConceptId": 719
+      },
+      {
+        "SlotId": 3,
+        "CoupletIndex": -1,
+        "Misra": 0,
+        "Text": "تابان بودن"
+      }
+    ]
+  },
+  {
     "PoemId": 25306,
     "CoupletIndex": 4,
     "DeviceId": 1,
@@ -17743,6 +17828,38 @@
         "CoupletIndex": -1,
         "Misra": 0,
         "Text": "از نظر سرعت"
+      }
+    ]
+  },
+  {
+    "PoemId": 80481,
+    "CoupletIndex": 2,
+    "DeviceId": 1,
+    "Uncertain": false,
+    "Origin": "Editor",
+    "MachineGenerated": false,
+    "Parts": [
+      {
+        "SlotId": 1,
+        "CoupletIndex": 2,
+        "Misra": 1,
+        "WordStart": 1,
+        "WordEnd": 1,
+        "ConceptId": 97
+      },
+      {
+        "SlotId": 2,
+        "CoupletIndex": 2,
+        "Misra": 2,
+        "WordStart": 4,
+        "WordEnd": 4,
+        "ConceptId": 75
+      },
+      {
+        "SlotId": 3,
+        "CoupletIndex": -1,
+        "Misra": 0,
+        "Text": "هلالی بودن"
       }
     ]
   },

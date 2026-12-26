@@ -1,1 +1,33 @@
-[]
+[
+  {
+    "PoemId": 4002,
+    "CoupletIndex": 0,
+    "DeviceId": 24,
+    "Uncertain": false,
+    "Origin": "Editor",
+    "MachineGenerated": false,
+    "Parts": [
+      {
+        "SlotId": 54,
+        "CoupletIndex": 0,
+        "Misra": 1,
+        "WordStart": 2,
+        "WordEnd": 2
+      },
+      {
+        "SlotId": 54,
+        "CoupletIndex": 0,
+        "Misra": 1,
+        "WordStart": 7,
+        "WordEnd": 7
+      },
+      {
+        "SlotId": 54,
+        "CoupletIndex": 0,
+        "Misra": 2,
+        "WordStart": 1,
+        "WordEnd": 1
+      }
+    ]
+  }
+]
