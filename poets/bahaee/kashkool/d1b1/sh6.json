@@ -81,18 +81,6 @@
     },
     {
       "Index": 5,
-      "Number": 5,
-      "SectionType": "Couplet",
-      "VerseType": "Second",
-      "RhymeLetters": "ی",
-      "PlainText": "آتشی در زن بهر دو تا به کی\r\nپر گره باشی از این هر دو چو نی",
-      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eآتشی در زن بهر دو تا به کی\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eپر گره باشی از این هر دو چو نی\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1,
-      "MetreId": 6,
-      "MetreRefSectionIndex": 2
-    },
-    {
-      "Index": 5,
       "Number": 6,
       "SectionType": "WholePoem",
       "VerseType": "First",
@@ -102,6 +90,18 @@
       "PoemFormat": "Masnavi",
       "CoupletsCount": 9,
       "MetreId": 6
+    },
+    {
+      "Index": 5,
+      "Number": 5,
+      "SectionType": "Couplet",
+      "VerseType": "Second",
+      "RhymeLetters": "ی",
+      "PlainText": "آتشی در زن بهر دو تا به کی\r\nپر گره باشی از این هر دو چو نی",
+      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eآتشی در زن بهر دو تا به کی\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eپر گره باشی از این هر دو چو نی\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
+      "CoupletsCount": 1,
+      "MetreId": 6,
+      "MetreRefSectionIndex": 2
     },
     {
       "Index": 6,
@@ -132,6 +132,18 @@
       "Number": 7,
       "SectionType": "Couplet",
       "VerseType": "Second",
+      "RhymeLetters": "اررا",
+      "PlainText": "کفر کافر راو دین دین دار را\r\nذره دردت دل عطار را",
+      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eکفر کافر راو دین، دین دار را\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eذره دردت دل عطار را\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
+      "CoupletsCount": 3,
+      "MetreId": 6,
+      "MetreRefSectionIndex": 5
+    },
+    {
+      "Index": 7,
+      "Number": 7,
+      "SectionType": "Couplet",
+      "VerseType": "Second",
       "RhymeLetters": "ز",
       "PlainText": "صحرای دلم عشق تو شورستان کرد\r\nتا مهر کسی دگر نروید هرگز",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eصحرای دلم عشق تو شورستان کرد\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eتا مهر کسی دگر نروید هرگز\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
@@ -150,30 +162,6 @@
       "CoupletsCount": 3,
       "MetreId": 6,
       "MetreRefSectionIndex": 2
-    },
-    {
-      "Index": 7,
-      "Number": 7,
-      "SectionType": "Couplet",
-      "VerseType": "Second",
-      "RhymeLetters": "اررا",
-      "PlainText": "کفر کافر راو دین دین دار را\r\nذره دردت دل عطار را",
-      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eکفر کافر راو دین، دین دار را\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eذره دردت دل عطار را\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 3,
-      "MetreId": 6,
-      "MetreRefSectionIndex": 5
-    },
-    {
-      "Index": 8,
-      "Number": 8,
-      "SectionType": "Couplet",
-      "VerseType": "Second",
-      "RhymeLetters": "لترا",
-      "PlainText": "ذره ای درد خدا در دل ترا\r\nبهتر از هر دو جهان حاصل ترا",
-      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eذره ای درد خدا در دل ترا\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبهتر از هر دو جهان حاصل ترا\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 3,
-      "MetreId": 6,
-      "MetreRefSectionIndex": 5
     },
     {
       "Index": 8,
@@ -198,6 +186,18 @@
       "CoupletsCount": 3,
       "MetreId": 6,
       "MetreRefSectionIndex": 4
+    },
+    {
+      "Index": 8,
+      "Number": 8,
+      "SectionType": "Couplet",
+      "VerseType": "Second",
+      "RhymeLetters": "لترا",
+      "PlainText": "ذره ای درد خدا در دل ترا\r\nبهتر از هر دو جهان حاصل ترا",
+      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eذره ای درد خدا در دل ترا\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبهتر از هر دو جهان حاصل ترا\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
+      "CoupletsCount": 3,
+      "MetreId": 6,
+      "MetreRefSectionIndex": 5
     },
     {
       "Index": 9,

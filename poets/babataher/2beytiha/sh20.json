@@ -19,8 +19,8 @@
       "SectionType": "WholePoem",
       "VerseType": "First",
       "RhymeLetters": "اج",
-      "PlainText": "من آن رندم که گیرم از شهان باج\r\nبپوشم جوشن و بر سر نهم تاج\r\nفرو ناید سر مردان به نامرد\r\nاگر دارم کشند مانند حلاج",
-      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eمن آن رندم که گیرم از شهان باج\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبپوشم جوشن و بر سر نهم تاج\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eفرو ناید سر مردان به نامرد\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eاگر دارم کشند مانند حلاج\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
+      "PlainText": "من آن رندم که گیرم از شهان باج\r\nبپوشم جوشن و بر سر نهم تاج\r\nفرو نایه سر مردان به نامرد\r\nاگر دارم کشند مانند حلاج",
+      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eمن آن رندم که گیرُم از شَهان باج\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبپوشم جوشن و بر سر نهم تاج\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eفرو نایه سر مردان به نامرد\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eاگر دارُم کشند مانند حلاج\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "PoemFormat": "Dobeyti",
       "CoupletsCount": 2,
       "MetreId": 12
@@ -30,7 +30,7 @@
     {
       "VOrder": 1,
       "Position": "Right",
-      "Text": "من آن رندم که گیرم از شهان باج",
+      "Text": "من آن رندم که گیرُم از شَهان باج",
       "CoupletIndex": 0,
       "SectionIndex1": 0,
       "CoupletSummary": "من شخصی هستم که از پادشاهان به اجبار پول دریافت میکنم و همچنین با سربلندی و تظاهر به زیبایی و مقام خود را معرفی میکنم"
@@ -45,7 +45,7 @@
     {
       "VOrder": 3,
       "Position": "Right",
-      "Text": "فرو ناید سر مردان به نامرد",
+      "Text": "فرو نایه سر مردان به نامرد",
       "CoupletIndex": 1,
       "SectionIndex1": 0,
       "CoupletSummary": "هوش مصنوعی: سر مردان راستین در برابر نامردان خم نمی‌شود، حتی اگر مرا مانند حلاج به دار بیاویزند. اشاره به منصور حلاج است که بر سر عقیدهٔ خود ایستاد و به دار کشیده شد."
@@ -53,7 +53,7 @@
     {
       "VOrder": 4,
       "Position": "Left",
-      "Text": "اگر دارم کشند مانند حلاج",
+      "Text": "اگر دارُم کشند مانند حلاج",
       "CoupletIndex": 1,
       "SectionIndex1": 0
     }

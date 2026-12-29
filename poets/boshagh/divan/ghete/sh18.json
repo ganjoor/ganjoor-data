@@ -1,0 +1,81 @@
+{
+  "Id": 162007,
+  "CatId": 3730,
+  "Title": "شمارهٔ ۱۸",
+  "FullTitle": "بسحق اطعمه » دیوان اطعمه » قطعات » شمارهٔ ۱۸",
+  "FullUrl": "/boshagh/divan/ghete/sh18",
+  "SourceName": "دواوین | پایگاه شعر و ادب فارسی و عربی",
+  "SourceUrlSlug": "dawawin",
+  "Sections": [
+    {
+      "Index": 0,
+      "Number": 1,
+      "SectionType": "WholePoem",
+      "VerseType": "First",
+      "RhymeLetters": "",
+      "PlainText": "میان مرغ و مزعفر چو حلقه چی بنهاد\r\nز شعر شیخ مرا این دو مصرع آمد یاد\r\nچه خوش بود دو دلارام دست در گردن\r\nبه هم نشستن و حلوای آشتی خوردن",
+      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eمیانِ مرغ و مزعفر چو حلقه‌چی، بنهاد،\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eز شعر شیخ مرا این دو مصرع آمد یاد:\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003E«چه خوش بود دو دلارام دست در گردن»\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003E«به هم نشستن و حلوای آشتی خوردن»\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
+      "PoemFormat": "Masnavi",
+      "CoupletsCount": 2,
+      "MetreId": 3
+    },
+    {
+      "Index": 2,
+      "Number": 2,
+      "SectionType": "Couplet",
+      "VerseType": "Second",
+      "RhymeLetters": "اد",
+      "PlainText": "میان مرغ و مزعفر چو حلقه چی بنهاد\r\nز شعر شیخ مرا این دو مصرع آمد یاد",
+      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eمیانِ مرغ و مزعفر چو حلقه‌چی، بنهاد،\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eز شعر شیخ مرا این دو مصرع آمد یاد:\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
+      "CoupletsCount": 1,
+      "MetreId": 3,
+      "MetreRefSectionIndex": 0
+    },
+    {
+      "Index": 3,
+      "Number": 3,
+      "SectionType": "Couplet",
+      "VerseType": "Second",
+      "RhymeLetters": "ردن",
+      "PlainText": "چه خوش بود دو دلارام دست در گردن\r\nبه هم نشستن و حلوای آشتی خوردن",
+      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003E«چه خوش بود دو دلارام دست در گردن»\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003E«به هم نشستن و حلوای آشتی خوردن»\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
+      "CoupletsCount": 1,
+      "MetreId": 3,
+      "MetreRefSectionIndex": 0
+    }
+  ],
+  "Verses": [
+    {
+      "VOrder": 1,
+      "Position": "Right",
+      "Text": "میانِ مرغ و مزعفر چو حلقه‌چی، بنهاد،",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0,
+      "SectionIndex2": 2
+    },
+    {
+      "VOrder": 2,
+      "Position": "Left",
+      "Text": "ز شعر شیخ مرا این دو مصرع آمد یاد:",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0,
+      "SectionIndex2": 2
+    },
+    {
+      "VOrder": 3,
+      "Position": "Right",
+      "Text": "«چه خوش بود دو دلارام دست در گردن»",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0,
+      "SectionIndex2": 3
+    },
+    {
+      "VOrder": 4,
+      "Position": "Left",
+      "Text": "«به هم نشستن و حلوای آشتی خوردن»",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0,
+      "SectionIndex2": 3
+    }
+  ]
+}

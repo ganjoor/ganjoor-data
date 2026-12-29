@@ -1,15 +1,15 @@
 {
   "SchemaVersion": 4,
-  "GeneratedAtUtc": "2026-12-26T17:08:07.8336495Z",
-  "PoetsCount": 250,
-  "PoemsCount": 145085,
+  "GeneratedAtUtc": "2026-12-29T07:33:55.4853609Z",
+  "PoetsCount": 253,
+  "PoemsCount": 147325,
   "PeopleCount": 664,
-  "LocationsCount": 212,
+  "LocationsCount": 213,
   "GeoTagsCount": 284,
   "PersonTagsCount": 5728,
   "LiteraryDevicesCount": 27,
   "LiteraryConceptsCount": 1305,
-  "LiteraryTagsCount": 3094,
+  "LiteraryTagsCount": 3095,
   "PersonIndexShardSize": 500,
   "IdIndexShardSize": 2000,
   "UrlTemplates": {
@@ -1280,6 +1280,21 @@
       "Id": 251,
       "Nickname": "ابن جنید شیرازی",
       "FullUrl": "/isa"
+    },
+    {
+      "Id": 252,
+      "Nickname": "بسحق اطعمه",
+      "FullUrl": "/boshagh"
+    },
+    {
+      "Id": 253,
+      "Nickname": "عطاملک جوینی",
+      "FullUrl": "/joveyni"
+    },
+    {
+      "Id": 254,
+      "Nickname": "حمدالله مستوفی",
+      "FullUrl": "/mostowfi"
     }
   ]
 }
