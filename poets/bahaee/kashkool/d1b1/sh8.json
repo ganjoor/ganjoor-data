@@ -92,18 +92,6 @@
     },
     {
       "Index": 4,
-      "Number": 4,
-      "SectionType": "Couplet",
-      "VerseType": "Second",
-      "RhymeLetters": "اخت",
-      "PlainText": "آفتی نبود بتر از ناشناخت\r\nتو بر یارونیاری عشق باخت",
-      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eآفتی نبود بتر از ناشناخت\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eتو بر یارونیاری عشق باخت\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1,
-      "MetreId": 9,
-      "MetreRefSectionIndex": 2
-    },
-    {
-      "Index": 4,
       "Number": 5,
       "SectionType": "WholePoem",
       "VerseType": "First",
@@ -113,6 +101,18 @@
       "PoemFormat": "Masnavi",
       "CoupletsCount": 39,
       "MetreId": 23
+    },
+    {
+      "Index": 4,
+      "Number": 4,
+      "SectionType": "Couplet",
+      "VerseType": "Second",
+      "RhymeLetters": "اخت",
+      "PlainText": "آفتی نبود بتر از ناشناخت\r\nتو بر یارونیاری عشق باخت",
+      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eآفتی نبود بتر از ناشناخت\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eتو بر یارونیاری عشق باخت\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
+      "CoupletsCount": 1,
+      "MetreId": 9,
+      "MetreRefSectionIndex": 2
     },
     {
       "Index": 5,
@@ -167,6 +167,18 @@
       "Number": 6,
       "SectionType": "Couplet",
       "VerseType": "Second",
+      "RhymeLetters": "ار",
+      "PlainText": "گر آسایشی خواهی از روزگار\r\nجمال عزیزان غنیمت شمار",
+      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eگر آسایشی خواهی از روزگار\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eجمال عزیزان غنیمت شمار\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
+      "CoupletsCount": 2,
+      "MetreId": 23,
+      "MetreRefSectionIndex": 4
+    },
+    {
+      "Index": 6,
+      "Number": 6,
+      "SectionType": "Couplet",
+      "VerseType": "Second",
       "RhymeLetters": "ارماست",
       "PlainText": "این چنین نخلی که قد یار ماست\r\nچون که ما دزدیم نخلش دار ماست",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eاین چنین نخلی که قد یار ماست\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eچون که ما دزدیم نخلش دار ماست\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
@@ -175,16 +187,16 @@
       "MetreRefSectionIndex": 2
     },
     {
-      "Index": 6,
-      "Number": 6,
+      "Index": 7,
+      "Number": 7,
       "SectionType": "Couplet",
       "VerseType": "Second",
-      "RhymeLetters": "ار",
-      "PlainText": "گر آسایشی خواهی از روزگار\r\nجمال عزیزان غنیمت شمار",
-      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eگر آسایشی خواهی از روزگار\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eجمال عزیزان غنیمت شمار\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 2,
-      "MetreId": 23,
-      "MetreRefSectionIndex": 4
+      "RhymeLetters": "ماست",
+      "PlainText": "این چنین مشکین که زلف میرماست\r\nچون که بی عقلیم آن زنجیره ماست",
+      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eاین چنین مشکین که زلف میرماست\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eچون که بی عقلیم آن زنجیره ماست\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
+      "CoupletsCount": 1,
+      "MetreId": 9,
+      "MetreRefSectionIndex": 2
     },
     {
       "Index": 7,
@@ -207,18 +219,6 @@
       "PlainText": "این چنین مشکین که زلف میرماست\r\nچون که بی عقلیم آن زنجیره ماست",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eاین چنین مشکین که زلف میرماست\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eچون که بی عقلیم آن زنجیره ماست\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "CoupletsCount": 1,
-      "MetreId": 9,
-      "MetreRefSectionIndex": 2
-    },
-    {
-      "Index": 7,
-      "Number": 7,
-      "SectionType": "Couplet",
-      "VerseType": "Second",
-      "RhymeLetters": "ماست",
-      "PlainText": "این چنین مشکین که زلف میرماست\r\nچون که بی عقلیم آن زنجیره ماست",
-      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eاین چنین مشکین که زلف میرماست\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eچون که بی عقلیم آن زنجیره ماست\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1,
       "MetreId": 24,
       "MetreRefSectionIndex": 3
     },
@@ -233,18 +233,6 @@
       "CoupletsCount": 1,
       "MetreId": 24,
       "MetreRefSectionIndex": 3
-    },
-    {
-      "Index": 8,
-      "Number": 8,
-      "SectionType": "Couplet",
-      "VerseType": "Second",
-      "RhymeLetters": "یدکنند",
-      "PlainText": "صوفیان در دمی دو عید کنند\r\nعنکبوتان مگس قدید کنند",
-      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eصوفیان در دمی دو عید کنند\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eعنکبوتان مگس قدید کنند\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1,
-      "MetreId": 9,
-      "MetreRefSectionIndex": 2
     },
     {
       "Index": 8,
@@ -257,6 +245,30 @@
       "CoupletsCount": 1,
       "MetreId": 23,
       "MetreRefSectionIndex": 4
+    },
+    {
+      "Index": 8,
+      "Number": 8,
+      "SectionType": "Couplet",
+      "VerseType": "Second",
+      "RhymeLetters": "یدکنند",
+      "PlainText": "صوفیان در دمی دو عید کنند\r\nعنکبوتان مگس قدید کنند",
+      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eصوفیان در دمی دو عید کنند\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eعنکبوتان مگس قدید کنند\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
+      "CoupletsCount": 1,
+      "MetreId": 9,
+      "MetreRefSectionIndex": 2
+    },
+    {
+      "Index": 9,
+      "Number": 9,
+      "SectionType": "Couplet",
+      "VerseType": "Second",
+      "RhymeLetters": "وتخورد",
+      "PlainText": "آنکه از دست روح قوت خورد\r\nکی نمک سود عنکبوت خورد",
+      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eآنکه از دست روح قوت خورد\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eکی نمک سود عنکبوت خورد\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
+      "CoupletsCount": 1,
+      "MetreId": 9,
+      "MetreRefSectionIndex": 2
     },
     {
       "Index": 9,
@@ -279,18 +291,6 @@
       "PlainText": "آنکه از دست روح قوت خورد\r\nکی نمک سود عنکبوت خورد",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eآنکه از دست روح قوت خورد\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eکی نمک سود عنکبوت خورد\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "CoupletsCount": 1,
-      "MetreId": 9,
-      "MetreRefSectionIndex": 2
-    },
-    {
-      "Index": 9,
-      "Number": 9,
-      "SectionType": "Couplet",
-      "VerseType": "Second",
-      "RhymeLetters": "وتخورد",
-      "PlainText": "آنکه از دست روح قوت خورد\r\nکی نمک سود عنکبوت خورد",
-      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eآنکه از دست روح قوت خورد\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eکی نمک سود عنکبوت خورد\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1,
       "MetreId": 24,
       "MetreRefSectionIndex": 3
     },
@@ -305,18 +305,6 @@
       "CoupletsCount": 1,
       "MetreId": 24,
       "MetreRefSectionIndex": 3
-    },
-    {
-      "Index": 10,
-      "Number": 10,
-      "SectionType": "Couplet",
-      "VerseType": "Second",
-      "RhymeLetters": "فت",
-      "PlainText": "زالکی کرد سر برون زنهفت\r\nکشته خود چو خشک دید بگفت",
-      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eزالکی کرد سر برون زنهفت\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eکشته خود چو خشک دید بگفت\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1,
-      "MetreId": 9,
-      "MetreRefSectionIndex": 2
     },
     {
       "Index": 10,
@@ -331,16 +319,16 @@
       "MetreRefSectionIndex": 4
     },
     {
-      "Index": 11,
-      "Number": 11,
+      "Index": 10,
+      "Number": 10,
       "SectionType": "Couplet",
       "VerseType": "Second",
-      "RhymeLetters": "یست",
-      "PlainText": "چو لابد جدایی است از بعد زیست\r\nبه عمدا جدا زیستن بهر چیست",
-      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eچو لابد جدائی است از بعد زیست\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبه عمدا جدا زیستن بهر چیست؟\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
+      "RhymeLetters": "فت",
+      "PlainText": "زالکی کرد سر برون زنهفت\r\nکشته خود چو خشک دید بگفت",
+      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eزالکی کرد سر برون زنهفت\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eکشته خود چو خشک دید بگفت\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "CoupletsCount": 1,
-      "MetreId": 23,
-      "MetreRefSectionIndex": 4
+      "MetreId": 9,
+      "MetreRefSectionIndex": 2
     },
     {
       "Index": 11,
@@ -353,6 +341,18 @@
       "CoupletsCount": 1,
       "MetreId": 9,
       "MetreRefSectionIndex": 2
+    },
+    {
+      "Index": 11,
+      "Number": 11,
+      "SectionType": "Couplet",
+      "VerseType": "Second",
+      "RhymeLetters": "یست",
+      "PlainText": "چو لابد جدایی است از بعد زیست\r\nبه عمدا جدا زیستن بهر چیست",
+      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eچو لابد جدائی است از بعد زیست\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبه عمدا جدا زیستن بهر چیست؟\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
+      "CoupletsCount": 1,
+      "MetreId": 23,
+      "MetreRefSectionIndex": 4
     },
     {
       "Index": 11,

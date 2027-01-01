@@ -31,6 +31,17 @@
     },
     {
       "Index": 2,
+      "Number": 2,
+      "SectionType": "Couplet",
+      "VerseType": "Second",
+      "RhymeLetters": "ول",
+      "PlainText": "من احب قوما آن صادق رسول\r\nفهو منهم  گفت با شخص سؤول",
+      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003E«مَنْ اَحَبَّ قَوْماً» آن صادق رسول\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003E«فَهْوَ مِنْهُمْ‌» گفت با شخصِ سَؤول\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
+      "CoupletsCount": 1,
+      "MetreRefSectionIndex": 0
+    },
+    {
+      "Index": 2,
       "Number": 3,
       "SectionType": "WholePoem",
       "VerseType": "First",
@@ -40,17 +51,6 @@
       "PoemFormat": "Masnavi",
       "CoupletsCount": 34,
       "MetreId": 30
-    },
-    {
-      "Index": 2,
-      "Number": 2,
-      "SectionType": "Couplet",
-      "VerseType": "Second",
-      "RhymeLetters": "ول",
-      "PlainText": "من احب قوما آن صادق رسول\r\nفهو منهم  گفت با شخص سؤول",
-      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003E«مَنْ اَحَبَّ قَوْماً» آن صادق رسول\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003E«فَهْوَ مِنْهُمْ‌» گفت با شخصِ سَؤول\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1,
-      "MetreRefSectionIndex": 0
     },
     {
       "Index": 3,
@@ -90,18 +90,6 @@
       "Number": 4,
       "SectionType": "Couplet",
       "VerseType": "Second",
-      "RhymeLetters": "وشیشود",
-      "PlainText": "گر ولی زهری خورد نوشی شود\r\nور خورد طالب سیه هوشی شود",
-      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003E«گر وَلیّ زهری خورَد نوشی شود\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eوَرْ خورَد طالب سیه هوشی شود\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1,
-      "MetreId": 30,
-      "MetreRefSectionIndex": 2
-    },
-    {
-      "Index": 4,
-      "Number": 4,
-      "SectionType": "Couplet",
-      "VerseType": "Second",
       "RhymeLetters": "قی",
       "PlainText": "گر بود آنکس شقی  باشی شقی\r\nور بود او متقی باشی تقی",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eگر بُوَد آنکس شَقیّ‌، باشی شَقیّ\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eور بود او مُتّقی، باشی تَقیّ\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
@@ -109,15 +97,16 @@
       "MetreRefSectionIndex": 0
     },
     {
-      "Index": 5,
-      "Number": 5,
+      "Index": 4,
+      "Number": 4,
       "SectionType": "Couplet",
       "VerseType": "Second",
-      "RhymeLetters": "ود",
-      "PlainText": "پس ازین دریاب اگر فهمت بود\r\nعاشق حق عاقبت چی می شود",
-      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eپس ازین دریاب اگر فهمت بُوَد\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eعاشق حقّ عاقبت چی می‌شود\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
+      "RhymeLetters": "وشیشود",
+      "PlainText": "گر ولی زهری خورد نوشی شود\r\nور خورد طالب سیه هوشی شود",
+      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003E«گر وَلیّ زهری خورَد نوشی شود\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eوَرْ خورَد طالب سیه هوشی شود\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "CoupletsCount": 1,
-      "MetreRefSectionIndex": 0
+      "MetreId": 30,
+      "MetreRefSectionIndex": 2
     },
     {
       "Index": 5,
@@ -130,6 +119,17 @@
       "CoupletsCount": 1,
       "MetreId": 30,
       "MetreRefSectionIndex": 2
+    },
+    {
+      "Index": 5,
+      "Number": 5,
+      "SectionType": "Couplet",
+      "VerseType": "Second",
+      "RhymeLetters": "ود",
+      "PlainText": "پس ازین دریاب اگر فهمت بود\r\nعاشق حق عاقبت چی می شود",
+      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eپس ازین دریاب اگر فهمت بُوَد\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eعاشق حقّ عاقبت چی می‌شود\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
+      "CoupletsCount": 1,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 5,
@@ -158,18 +158,6 @@
       "Number": 6,
       "SectionType": "Couplet",
       "VerseType": "Second",
-      "RhymeLetters": "لتشود",
-      "PlainText": "هرچه گیرد علتی علت شود\r\nکفر گیرد کاملی ملت شود",
-      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eهرچه گیرد علّتی، عِلّت شود\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eکُفْر گیرد کاملی. ملّت شود\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1,
-      "MetreId": 30,
-      "MetreRefSectionIndex": 2
-    },
-    {
-      "Index": 6,
-      "Number": 6,
-      "SectionType": "Couplet",
-      "VerseType": "Second",
       "RhymeLetters": "فت",
       "PlainText": "می شود چیزی که گر آرم به گفت\r\nنیست گردی لیک می دارم نهفت",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eمی‌شود چیزی که گر آرم به گفت\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eنیست گردی، لیک می‌دارم نهفت\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
@@ -177,15 +165,16 @@
       "MetreRefSectionIndex": 0
     },
     {
-      "Index": 7,
-      "Number": 7,
+      "Index": 6,
+      "Number": 6,
       "SectionType": "Couplet",
       "VerseType": "Second",
-      "RhymeLetters": "یر",
-      "PlainText": "آنچنان کس را ازین خلقان مگیر\r\nتا کند زنده ترا پیشش بمیر",
-      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eآنچنان کس را ازین خَلقان مگیر\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eتا کُند زنده ترا، پیشش بمیر\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
+      "RhymeLetters": "لتشود",
+      "PlainText": "هرچه گیرد علتی علت شود\r\nکفر گیرد کاملی ملت شود",
+      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eهرچه گیرد علّتی، عِلّت شود\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eکُفْر گیرد کاملی. ملّت شود\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "CoupletsCount": 1,
-      "MetreRefSectionIndex": 0
+      "MetreId": 30,
+      "MetreRefSectionIndex": 2
     },
     {
       "Index": 7,
@@ -198,6 +187,17 @@
       "CoupletsCount": 1,
       "MetreId": 30,
       "MetreRefSectionIndex": 2
+    },
+    {
+      "Index": 7,
+      "Number": 7,
+      "SectionType": "Couplet",
+      "VerseType": "Second",
+      "RhymeLetters": "یر",
+      "PlainText": "آنچنان کس را ازین خلقان مگیر\r\nتا کند زنده ترا پیشش بمیر",
+      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eآنچنان کس را ازین خَلقان مگیر\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eتا کُند زنده ترا، پیشش بمیر\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
+      "CoupletsCount": 1,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 7,
@@ -226,18 +226,6 @@
       "Number": 8,
       "SectionType": "Couplet",
       "VerseType": "Second",
-      "RhymeLetters": "و",
-      "PlainText": "در تو نمرودیست آتش در مرو\r\nرفت خواهی اول ابراهیم شو",
-      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eدر تو نمرودیست، آتش در مرو\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eرفت خواهی، اوّل ابراهیم شو»\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1,
-      "MetreId": 30,
-      "MetreRefSectionIndex": 2
-    },
-    {
-      "Index": 8,
-      "Number": 8,
-      "SectionType": "Couplet",
-      "VerseType": "Second",
       "RhymeLetters": "یر",
       "PlainText": "هرچ ازو بینی بد و نیک ای فقیر\r\nرو مگردان سر بنه دستش بگیر",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eهرچ اَزُو بینی بد و نیک، ای فقیر\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eرُو مگردان، سَر بِنِه، دستش بگیر\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
@@ -245,15 +233,16 @@
       "MetreRefSectionIndex": 0
     },
     {
-      "Index": 9,
-      "Number": 9,
+      "Index": 8,
+      "Number": 8,
       "SectionType": "Couplet",
       "VerseType": "Second",
-      "RhymeLetters": "ریز",
-      "PlainText": "مقصد آن را دان و اندر وی گریز\r\nزر و سیمت را همه درپاش ریز",
-      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eمقصدْ آن را دان و اندر وی گریز\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eزَرّ و سیمت را همه درپاش ریز\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
+      "RhymeLetters": "و",
+      "PlainText": "در تو نمرودیست آتش در مرو\r\nرفت خواهی اول ابراهیم شو",
+      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eدر تو نمرودیست، آتش در مرو\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eرفت خواهی، اوّل ابراهیم شو»\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "CoupletsCount": 1,
-      "MetreRefSectionIndex": 0
+      "MetreId": 30,
+      "MetreRefSectionIndex": 2
     },
     {
       "Index": 9,
@@ -266,6 +255,17 @@
       "CoupletsCount": 1,
       "MetreId": 30,
       "MetreRefSectionIndex": 2
+    },
+    {
+      "Index": 9,
+      "Number": 9,
+      "SectionType": "Couplet",
+      "VerseType": "Second",
+      "RhymeLetters": "ریز",
+      "PlainText": "مقصد آن را دان و اندر وی گریز\r\nزر و سیمت را همه درپاش ریز",
+      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eمقصدْ آن را دان و اندر وی گریز\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eزَرّ و سیمت را همه درپاش ریز\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
+      "CoupletsCount": 1,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 9,
@@ -294,18 +294,6 @@
       "Number": 10,
       "SectionType": "Couplet",
       "VerseType": "Second",
-      "RhymeLetters": "ورشد",
-      "PlainText": "چرب و شیرین قاتل رنجور شد\r\nچونکه خورد از تن درستی دور شد",
-      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eچرب و شیرین قاتلِ رنجور شد\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eچونکه خُورد از تن‌درستی دور شد\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1,
-      "MetreId": 30,
-      "MetreRefSectionIndex": 2
-    },
-    {
-      "Index": 10,
-      "Number": 10,
-      "SectionType": "Couplet",
-      "VerseType": "Second",
       "RhymeLetters": "و",
       "PlainText": "منکر کردار و گفتارش مشو\r\nاز بر او نزد دیگر کس مرو",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eمُنّکِرِ کردار و گفتارش مشو\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eاز برِ او نزدِ دیگر کس مرو\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
@@ -313,15 +301,16 @@
       "MetreRefSectionIndex": 0
     },
     {
-      "Index": 11,
-      "Number": 11,
+      "Index": 10,
+      "Number": 10,
       "SectionType": "Couplet",
       "VerseType": "Second",
-      "RhymeLetters": "ود",
-      "PlainText": "ز آنکه هرچه او کند حق آن بود\r\nبد چو آید پیش او نیکو شود",
-      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eز آنکه هرچه او کُند، حقّ آن بُوَد\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبد چو آید پیش او نیکو شود\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
+      "RhymeLetters": "ورشد",
+      "PlainText": "چرب و شیرین قاتل رنجور شد\r\nچونکه خورد از تن درستی دور شد",
+      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eچرب و شیرین قاتلِ رنجور شد\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eچونکه خُورد از تن‌درستی دور شد\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "CoupletsCount": 1,
-      "MetreRefSectionIndex": 0
+      "MetreId": 30,
+      "MetreRefSectionIndex": 2
     },
     {
       "Index": 11,
@@ -334,6 +323,17 @@
       "CoupletsCount": 1,
       "MetreId": 30,
       "MetreRefSectionIndex": 2
+    },
+    {
+      "Index": 11,
+      "Number": 11,
+      "SectionType": "Couplet",
+      "VerseType": "Second",
+      "RhymeLetters": "ود",
+      "PlainText": "ز آنکه هرچه او کند حق آن بود\r\nبد چو آید پیش او نیکو شود",
+      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eز آنکه هرچه او کُند، حقّ آن بُوَد\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبد چو آید پیش او نیکو شود\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
+      "CoupletsCount": 1,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 11,
@@ -362,18 +362,6 @@
       "Number": 12,
       "SectionType": "Couplet",
       "VerseType": "Second",
-      "RhymeLetters": "ر",
-      "PlainText": "بر یکی شد زهر و بر دیگر شکر\r\nبر یکی شد نور و بر دیگر شرر",
-      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبر یکی شد زَهْر و بر دیگر شکر\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبر یکی شد نور و بر دیگر شَرَر\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1,
-      "MetreId": 30,
-      "MetreRefSectionIndex": 2
-    },
-    {
-      "Index": 12,
-      "Number": 12,
-      "SectionType": "Couplet",
-      "VerseType": "Second",
       "RhymeLetters": "ام",
       "PlainText": "غیر او را نیست این عالی مقام\r\nچشمه نیکی وی آمد و السلام",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eغیر او را نیست این عالی مَقام\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eچشمهٔ نیکی وی آمد و السّلام\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
@@ -381,15 +369,16 @@
       "MetreRefSectionIndex": 0
     },
     {
-      "Index": 13,
-      "Number": 13,
+      "Index": 12,
+      "Number": 12,
       "SectionType": "Couplet",
       "VerseType": "Second",
-      "RhymeLetters": "ام",
-      "PlainText": "گر خورد غیر ولی نان و طعام\r\nبیش از حاجت شود بر وی حرام",
-      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eگر خورَد غیر ولیّ نان و طعام\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبیش از حاجت، شود بَرْ وی حرام\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
+      "RhymeLetters": "ر",
+      "PlainText": "بر یکی شد زهر و بر دیگر شکر\r\nبر یکی شد نور و بر دیگر شرر",
+      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبر یکی شد زَهْر و بر دیگر شکر\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبر یکی شد نور و بر دیگر شَرَر\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "CoupletsCount": 1,
-      "MetreRefSectionIndex": 0
+      "MetreId": 30,
+      "MetreRefSectionIndex": 2
     },
     {
       "Index": 13,
@@ -402,6 +391,17 @@
       "CoupletsCount": 1,
       "MetreId": 30,
       "MetreRefSectionIndex": 2
+    },
+    {
+      "Index": 13,
+      "Number": 13,
+      "SectionType": "Couplet",
+      "VerseType": "Second",
+      "RhymeLetters": "ام",
+      "PlainText": "گر خورد غیر ولی نان و طعام\r\nبیش از حاجت شود بر وی حرام",
+      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eگر خورَد غیر ولیّ نان و طعام\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبیش از حاجت، شود بَرْ وی حرام\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
+      "CoupletsCount": 1,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 13,
@@ -430,18 +430,6 @@
       "Number": 14,
       "SectionType": "Couplet",
       "VerseType": "Second",
-      "RhymeLetters": "ندهاند",
-      "PlainText": "خار و گل گرچه به آبی زنده اند\r\nنی یکند و نی به هم ماننده اند",
-      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eخار و گُل گرچه به آبی زنده‌اند\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eنی یکند و نی به هم ماننده‌اند\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1,
-      "MetreId": 30,
-      "MetreRefSectionIndex": 2
-    },
-    {
-      "Index": 14,
-      "Number": 14,
-      "SectionType": "Couplet",
-      "VerseType": "Second",
       "RhymeLetters": "اریشود",
       "PlainText": "گر بود روشن ازو تاری شود\r\nجان پاک نوریش ناری شود",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eگر بُوَد روشن، ازو تاری شود\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eجانِ پاکِ نوریَش، ناری شود\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
@@ -449,15 +437,16 @@
       "MetreRefSectionIndex": 0
     },
     {
-      "Index": 15,
-      "Number": 15,
+      "Index": 14,
+      "Number": 14,
       "SectionType": "Couplet",
       "VerseType": "Second",
-      "RhymeLetters": "زان",
-      "PlainText": "پند می ده تا کند پرهیز از آن\r\nتا نگردد عاقبت دستان گزان",
-      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eپند می‌ده تا کُند پرهیز از آن\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eتا نگردد عاقبت دستان‌گَزان\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
+      "RhymeLetters": "ندهاند",
+      "PlainText": "خار و گل گرچه به آبی زنده اند\r\nنی یکند و نی به هم ماننده اند",
+      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eخار و گُل گرچه به آبی زنده‌اند\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eنی یکند و نی به هم ماننده‌اند\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "CoupletsCount": 1,
-      "MetreRefSectionIndex": 0
+      "MetreId": 30,
+      "MetreRefSectionIndex": 2
     },
     {
       "Index": 15,
@@ -470,6 +459,17 @@
       "CoupletsCount": 1,
       "MetreId": 30,
       "MetreRefSectionIndex": 2
+    },
+    {
+      "Index": 15,
+      "Number": 15,
+      "SectionType": "Couplet",
+      "VerseType": "Second",
+      "RhymeLetters": "زان",
+      "PlainText": "پند می ده تا کند پرهیز از آن\r\nتا نگردد عاقبت دستان گزان",
+      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eپند می‌ده تا کُند پرهیز از آن\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eتا نگردد عاقبت دستان‌گَزان\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
+      "CoupletsCount": 1,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 15,
@@ -498,18 +498,6 @@
       "Number": 16,
       "SectionType": "Couplet",
       "VerseType": "Second",
-      "RhymeLetters": "وست",
-      "PlainText": "هر یکی از آب آن گردد که اوست\r\nمی شمر از خشک و تر وز مغز و پوست",
-      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eهر یکی از آب آن گردد که اوست\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eمی‌شمر از خشک و تر وَز مغز و پوست\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1,
-      "MetreId": 30,
-      "MetreRefSectionIndex": 2
-    },
-    {
-      "Index": 16,
-      "Number": 16,
-      "SectionType": "Couplet",
-      "VerseType": "Second",
       "RhymeLetters": "وع",
       "PlainText": "گوی او را هل طعام و گیر جوع\r\nباش دایم در سجود و در رکوع",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eگوی او را هِلْ طعام و گیر جوع\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eباش دایم در سجود و در رکوع\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
@@ -517,15 +505,16 @@
       "MetreRefSectionIndex": 0
     },
     {
-      "Index": 17,
-      "Number": 17,
+      "Index": 16,
+      "Number": 16,
       "SectionType": "Couplet",
       "VerseType": "Second",
-      "RhymeLetters": "ری",
-      "PlainText": "تا ز عین جوع نعمتها خوری\r\nتا ز بی برگی هزاران بر بری",
-      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eتا ز عینِ جوع نعمتها خورَی\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eتا ز بی‌برگی هزاران بَر بری\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
+      "RhymeLetters": "وست",
+      "PlainText": "هر یکی از آب آن گردد که اوست\r\nمی شمر از خشک و تر وز مغز و پوست",
+      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eهر یکی از آب آن گردد که اوست\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eمی‌شمر از خشک و تر وَز مغز و پوست\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "CoupletsCount": 1,
-      "MetreRefSectionIndex": 0
+      "MetreId": 30,
+      "MetreRefSectionIndex": 2
     },
     {
       "Index": 17,
@@ -538,6 +527,17 @@
       "CoupletsCount": 1,
       "MetreId": 30,
       "MetreRefSectionIndex": 2
+    },
+    {
+      "Index": 17,
+      "Number": 17,
+      "SectionType": "Couplet",
+      "VerseType": "Second",
+      "RhymeLetters": "ری",
+      "PlainText": "تا ز عین جوع نعمتها خوری\r\nتا ز بی برگی هزاران بر بری",
+      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eتا ز عینِ جوع نعمتها خورَی\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eتا ز بی‌برگی هزاران بَر بری\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
+      "CoupletsCount": 1,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 17,
@@ -566,18 +566,6 @@
       "Number": 18,
       "SectionType": "Couplet",
       "VerseType": "Second",
-      "RhymeLetters": "یخرد",
-      "PlainText": "فهم این سر کن اگر داری خرد\r\nتا ترا این فهم از شک وا خرد",
-      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eفهمِ این سِرّ کُن، اگر داری خِرَد\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eتا ترا این فهم از شک وا خَرَد\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1,
-      "MetreId": 30,
-      "MetreRefSectionIndex": 2
-    },
-    {
-      "Index": 18,
-      "Number": 18,
-      "SectionType": "Couplet",
-      "VerseType": "Second",
       "RhymeLetters": "خور",
       "PlainText": "تا شود روشن دل و رخشان چو خور\r\nبی ضرورت در طلب چیزی مخور",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eتا شود روشن، دل و رخشان چو خور\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبی‌ضرورت در طلب چیزی مخور\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
@@ -585,15 +573,16 @@
       "MetreRefSectionIndex": 0
     },
     {
-      "Index": 19,
-      "Number": 19,
+      "Index": 18,
+      "Number": 18,
       "SectionType": "Couplet",
       "VerseType": "Second",
-      "RhymeLetters": "وتایپسر",
-      "PlainText": "قوت از حق جونه از قوت ای پسر\r\nدر گذر از کبر و طاغوت ای پسر",
-      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eقُوَّت از حقّ جونه از قُوت، ای پسر\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eدر گذر از کِبر و طاغوت، ای پسر\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
+      "RhymeLetters": "یخرد",
+      "PlainText": "فهم این سر کن اگر داری خرد\r\nتا ترا این فهم از شک وا خرد",
+      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eفهمِ این سِرّ کُن، اگر داری خِرَد\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eتا ترا این فهم از شک وا خَرَد\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "CoupletsCount": 1,
-      "MetreRefSectionIndex": 0
+      "MetreId": 30,
+      "MetreRefSectionIndex": 2
     },
     {
       "Index": 19,
@@ -606,6 +595,17 @@
       "CoupletsCount": 1,
       "MetreId": 30,
       "MetreRefSectionIndex": 2
+    },
+    {
+      "Index": 19,
+      "Number": 19,
+      "SectionType": "Couplet",
+      "VerseType": "Second",
+      "RhymeLetters": "وتایپسر",
+      "PlainText": "قوت از حق جونه از قوت ای پسر\r\nدر گذر از کبر و طاغوت ای پسر",
+      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eقُوَّت از حقّ جونه از قُوت، ای پسر\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eدر گذر از کِبر و طاغوت، ای پسر\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
+      "CoupletsCount": 1,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 19,

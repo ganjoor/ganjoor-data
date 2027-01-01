@@ -1,0 +1,81 @@
+{
+  "Id": 169236,
+  "CatId": 4080,
+  "Title": "بخش ۶ - درخواست مهر و مدارا",
+  "FullTitle": "عماد فقیه » پنج گنج » گنج چهارم - محبت‌نامه » باب چهارم - مناظرهٔ کاه و کهربا » بخش ۶ - درخواست مهر و مدارا",
+  "FullUrl": "/faghih/panjganj/mahabbatname/bab4/sh6",
+  "SourceName": "دواوین | پایگاه شعر و ادب فارسی و عربی",
+  "SourceUrlSlug": "dawawin",
+  "Sections": [
+    {
+      "Index": 0,
+      "Number": 1,
+      "SectionType": "WholePoem",
+      "VerseType": "First",
+      "RhymeLetters": "",
+      "PlainText": "بیا آیین دل داری بیاموز\r\nطریق لطف و غم خواری بیاموز\r\nمیازارم که خود زار و ضعیفم\r\nز سودای تو بیمار و نحیفم",
+      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبیا آیین دل‌داری بیاموز\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eطریق لطف و غم خواری بیاموز\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eمیازارم که خود زار و ضعیفم\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eز سودای تو بیمار و نحیفم\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
+      "PoemFormat": "Masnavi",
+      "CoupletsCount": 2,
+      "MetreId": 12
+    },
+    {
+      "Index": 2,
+      "Number": 2,
+      "SectionType": "Couplet",
+      "VerseType": "Second",
+      "RhymeLetters": "اریبیاموز",
+      "PlainText": "بیا آیین دل داری بیاموز\r\nطریق لطف و غم خواری بیاموز",
+      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبیا آیین دل‌داری بیاموز\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eطریق لطف و غم خواری بیاموز\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
+      "CoupletsCount": 1,
+      "MetreId": 12,
+      "MetreRefSectionIndex": 0
+    },
+    {
+      "Index": 3,
+      "Number": 3,
+      "SectionType": "Couplet",
+      "VerseType": "Second",
+      "RhymeLetters": "یفم",
+      "PlainText": "میازارم که خود زار و ضعیفم\r\nز سودای تو بیمار و نحیفم",
+      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eمیازارم که خود زار و ضعیفم\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eز سودای تو بیمار و نحیفم\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
+      "CoupletsCount": 1,
+      "MetreId": 12,
+      "MetreRefSectionIndex": 0
+    }
+  ],
+  "Verses": [
+    {
+      "VOrder": 1,
+      "Position": "Right",
+      "Text": "بیا آیین دل‌داری بیاموز",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0,
+      "SectionIndex2": 2
+    },
+    {
+      "VOrder": 2,
+      "Position": "Left",
+      "Text": "طریق لطف و غم خواری بیاموز",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0,
+      "SectionIndex2": 2
+    },
+    {
+      "VOrder": 3,
+      "Position": "Right",
+      "Text": "میازارم که خود زار و ضعیفم",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0,
+      "SectionIndex2": 3
+    },
+    {
+      "VOrder": 4,
+      "Position": "Left",
+      "Text": "ز سودای تو بیمار و نحیفم",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0,
+      "SectionIndex2": 3
+    }
+  ]
+}

@@ -71,18 +71,6 @@
     {
       "Index": 3,
       "Number": 4,
-      "SectionType": "BandCouplets",
-      "VerseType": "Second",
-      "RhymeLetters": "ر",
-      "PlainText": "نسیم کاکل مشکین کرا خیزد از این خوشتر\r\nشمیم سنبل پرچین کجا ریزد چنین عنبر",
-      "HtmlText": "\u003Cdiv class=\u0022b2\u0022 id=\u0022bn1\u0022\u003E\u003Cp\u003Eنسیم کاکل مشکین کرا خیزد از این خوشتر\u003C/p\u003E\r\n\u003Cp\u003Eشمیم سنبل پرچین کجا ریزد چنین عنبر\u003C/p\u003E\u003C/div\u003E",
-      "CoupletsCount": 1,
-      "MetreId": 2,
-      "MetreRefSectionIndex": 101
-    },
-    {
-      "Index": 3,
-      "Number": 4,
       "SectionType": "Band",
       "VerseType": "Second",
       "RhymeLetters": "ار",
@@ -91,6 +79,18 @@
       "CoupletsCount": 1,
       "MetreId": 3,
       "MetreRefSectionIndex": 2
+    },
+    {
+      "Index": 3,
+      "Number": 4,
+      "SectionType": "BandCouplets",
+      "VerseType": "Second",
+      "RhymeLetters": "ر",
+      "PlainText": "نسیم کاکل مشکین کرا خیزد از این خوشتر\r\nشمیم سنبل پرچین کجا ریزد چنین عنبر",
+      "HtmlText": "\u003Cdiv class=\u0022b2\u0022 id=\u0022bn1\u0022\u003E\u003Cp\u003Eنسیم کاکل مشکین کرا خیزد از این خوشتر\u003C/p\u003E\r\n\u003Cp\u003Eشمیم سنبل پرچین کجا ریزد چنین عنبر\u003C/p\u003E\u003C/div\u003E",
+      "CoupletsCount": 1,
+      "MetreId": 2,
+      "MetreRefSectionIndex": 101
     },
     {
       "Index": 3,
@@ -359,6 +359,18 @@
     {
       "Index": 11,
       "Number": 12,
+      "SectionType": "WholePoem",
+      "VerseType": "First",
+      "RhymeLetters": "ر",
+      "PlainText": "اگر بر آن رخ کش دیده نیز میدیدی\r\nتو باز از کرم خویش پرده بردار\r\nلب تو کردم ازین گونه خوش خراب از اشک\r\nمرا بدرد چو شد بیم مرگ از او برادر",
+      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eاگر بر آن رخ کش دیده نیز میدیدی\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eتو باز از کرم خویش پرده بردار\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eلب تو کردم ازین گونه خوش خراب از اشک\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eمرا بدرد چو شد بیم مرگ از او برادر\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
+      "PoemFormat": "Ghaside",
+      "CoupletsCount": 2,
+      "MetreId": 3
+    },
+    {
+      "Index": 11,
+      "Number": 12,
       "SectionType": "BandCouplets",
       "VerseType": "Second",
       "RhymeLetters": "ل",
@@ -381,16 +393,16 @@
       "MetreRefSectionIndex": 10
     },
     {
-      "Index": 11,
-      "Number": 12,
-      "SectionType": "WholePoem",
-      "VerseType": "First",
-      "RhymeLetters": "ر",
-      "PlainText": "اگر بر آن رخ کش دیده نیز میدیدی\r\nتو باز از کرم خویش پرده بردار\r\nلب تو کردم ازین گونه خوش خراب از اشک\r\nمرا بدرد چو شد بیم مرگ از او برادر",
-      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eاگر بر آن رخ کش دیده نیز میدیدی\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eتو باز از کرم خویش پرده بردار\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eلب تو کردم ازین گونه خوش خراب از اشک\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eمرا بدرد چو شد بیم مرگ از او برادر\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "PoemFormat": "Ghaside",
-      "CoupletsCount": 2,
-      "MetreId": 3
+      "Index": 12,
+      "Number": 13,
+      "SectionType": "BandCouplets",
+      "VerseType": "Second",
+      "RhymeLetters": "ن",
+      "PlainText": "از تو کجا چاک نیست سینه به ناخن\r\nتا بنویسم بحشر شرح تغابن",
+      "HtmlText": "\u003Cdiv class=\u0022b2\u0022 id=\u0022bn1\u0022\u003E\u003Cp\u003Eاز تو کجا چاک نیست سینه به ناخن\u003C/p\u003E\r\n\u003Cp\u003Eتا بنویسم بحشر شرح تغابن\u003C/p\u003E\u003C/div\u003E",
+      "CoupletsCount": 1,
+      "MetreId": 14,
+      "MetreRefSectionIndex": 59
     },
     {
       "Index": 12,
@@ -417,16 +429,16 @@
       "MetreId": 3
     },
     {
-      "Index": 12,
-      "Number": 13,
-      "SectionType": "BandCouplets",
+      "Index": 13,
+      "Number": 14,
+      "SectionType": "Band",
       "VerseType": "Second",
-      "RhymeLetters": "ن",
-      "PlainText": "از تو کجا چاک نیست سینه به ناخن\r\nتا بنویسم بحشر شرح تغابن",
-      "HtmlText": "\u003Cdiv class=\u0022b2\u0022 id=\u0022bn1\u0022\u003E\u003Cp\u003Eاز تو کجا چاک نیست سینه به ناخن\u003C/p\u003E\r\n\u003Cp\u003Eتا بنویسم بحشر شرح تغابن\u003C/p\u003E\u003C/div\u003E",
+      "RhymeLetters": "ار",
+      "PlainText": "هزار سال چو رویت گلی نیارد کس\r\nکه چون من از همه سویش بود هزار هزار\r\nاگر چه در چمنی چون تو نوگلی نشکفت\r\nنداشت درد گلی بلبلی چو من افکار",
+      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eهزار سال چو رویت گلی نیارد کس\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eکه چون من از همه سویش بود هزار هزار\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eاگر چه در چمنی چون تو نوگلی نشکفت\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eنداشت درد گلی بلبلی چو من افکار\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "CoupletsCount": 1,
-      "MetreId": 14,
-      "MetreRefSectionIndex": 59
+      "MetreId": 3,
+      "MetreRefSectionIndex": 12
     },
     {
       "Index": 13,
@@ -453,30 +465,6 @@
       "MetreRefSectionIndex": 62
     },
     {
-      "Index": 13,
-      "Number": 14,
-      "SectionType": "Band",
-      "VerseType": "Second",
-      "RhymeLetters": "ار",
-      "PlainText": "هزار سال چو رویت گلی نیارد کس\r\nکه چون من از همه سویش بود هزار هزار\r\nاگر چه در چمنی چون تو نوگلی نشکفت\r\nنداشت درد گلی بلبلی چو من افکار",
-      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eهزار سال چو رویت گلی نیارد کس\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eکه چون من از همه سویش بود هزار هزار\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eاگر چه در چمنی چون تو نوگلی نشکفت\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eنداشت درد گلی بلبلی چو من افکار\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1,
-      "MetreId": 3,
-      "MetreRefSectionIndex": 12
-    },
-    {
-      "Index": 14,
-      "Number": 15,
-      "SectionType": "BandCouplets",
-      "VerseType": "Second",
-      "RhymeLetters": "اب",
-      "PlainText": "بارخش وه نیز میدیدیم زین هوش خراب\r\nباز اگر میبرد بارم را بدر بیمرگ از آب",
-      "HtmlText": "\u003Cdiv class=\u0022b2\u0022 id=\u0022bn1\u0022\u003E\u003Cp\u003Eبارخش وه نیز میدیدیم زین هوش خراب\u003C/p\u003E\r\n\u003Cp\u003Eباز اگر میبرد بارم را بدر بیمرگ از آب\u003C/p\u003E\u003C/div\u003E",
-      "CoupletsCount": 1,
-      "MetreId": 8,
-      "MetreRefSectionIndex": 68
-    },
-    {
       "Index": 14,
       "Number": 15,
       "SectionType": "Band",
@@ -501,6 +489,30 @@
       "MetreId": 3
     },
     {
+      "Index": 14,
+      "Number": 15,
+      "SectionType": "BandCouplets",
+      "VerseType": "Second",
+      "RhymeLetters": "اب",
+      "PlainText": "بارخش وه نیز میدیدیم زین هوش خراب\r\nباز اگر میبرد بارم را بدر بیمرگ از آب",
+      "HtmlText": "\u003Cdiv class=\u0022b2\u0022 id=\u0022bn1\u0022\u003E\u003Cp\u003Eبارخش وه نیز میدیدیم زین هوش خراب\u003C/p\u003E\r\n\u003Cp\u003Eباز اگر میبرد بارم را بدر بیمرگ از آب\u003C/p\u003E\u003C/div\u003E",
+      "CoupletsCount": 1,
+      "MetreId": 8,
+      "MetreRefSectionIndex": 68
+    },
+    {
+      "Index": 15,
+      "Number": 16,
+      "SectionType": "BandCouplets",
+      "VerseType": "Second",
+      "RhymeLetters": "لی",
+      "PlainText": "چو رویت نیارد کسی نو گلی\r\nچو من هم ندارد گلی بلبلی",
+      "HtmlText": "\u003Cdiv class=\u0022b2\u0022 id=\u0022bn1\u0022\u003E\u003Cp\u003Eچو رویت نیارد کسی نو گلی\u003C/p\u003E\r\n\u003Cp\u003Eچو من هم ندارد گلی بلبلی\u003C/p\u003E\u003C/div\u003E",
+      "CoupletsCount": 1,
+      "MetreId": 23,
+      "MetreRefSectionIndex": 75
+    },
+    {
       "Index": 15,
       "Number": 16,
       "SectionType": "Band",
@@ -523,18 +535,6 @@
       "PoemFormat": "Ghaside",
       "CoupletsCount": 3,
       "MetreId": 3
-    },
-    {
-      "Index": 15,
-      "Number": 16,
-      "SectionType": "BandCouplets",
-      "VerseType": "Second",
-      "RhymeLetters": "لی",
-      "PlainText": "چو رویت نیارد کسی نو گلی\r\nچو من هم ندارد گلی بلبلی",
-      "HtmlText": "\u003Cdiv class=\u0022b2\u0022 id=\u0022bn1\u0022\u003E\u003Cp\u003Eچو رویت نیارد کسی نو گلی\u003C/p\u003E\r\n\u003Cp\u003Eچو من هم ندارد گلی بلبلی\u003C/p\u003E\u003C/div\u003E",
-      "CoupletsCount": 1,
-      "MetreId": 23,
-      "MetreRefSectionIndex": 75
     },
     {
       "Index": 16,
@@ -623,18 +623,6 @@
     {
       "Index": 18,
       "Number": 19,
-      "SectionType": "WholePoem",
-      "VerseType": "First",
-      "RhymeLetters": "کهستیستبسیازتبتبهبستنزار",
-      "PlainText": "خمد ز سستی تب پشت بیتو بس تن را\r\nکه ستیست بسی از تبت به بس تن زار",
-      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eخمد ز سستی تب پشت بیتو بس تن را\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eکه ستیست بسی از تبت به بس تن زار\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "PoemFormat": "Ghaside",
-      "CoupletsCount": 1,
-      "MetreId": 18
-    },
-    {
-      "Index": 18,
-      "Number": 19,
       "SectionType": "BandCouplets",
       "VerseType": "Second",
       "RhymeLetters": "رستمت",
@@ -645,16 +633,16 @@
       "MetreRefSectionIndex": 90
     },
     {
-      "Index": 19,
-      "Number": 20,
-      "SectionType": "BandCouplets",
-      "VerseType": "Second",
-      "RhymeLetters": "ر",
-      "PlainText": "قد تو قامت طوبی لب تو شربت کوثر\r\nخط تو سر خط خوبی خد تو لاله نوبر",
-      "HtmlText": "\u003Cdiv class=\u0022b2\u0022 id=\u0022bn1\u0022\u003E\u003Cp\u003Eقد تو قامت طوبی لب تو شربت کوثر\u003C/p\u003E\r\n\u003Cp\u003Eخط تو سر خط خوبی خد تو لاله نوبر\u003C/p\u003E\u003C/div\u003E",
+      "Index": 18,
+      "Number": 19,
+      "SectionType": "WholePoem",
+      "VerseType": "First",
+      "RhymeLetters": "کهستیستبسیازتبتبهبستنزار",
+      "PlainText": "خمد ز سستی تب پشت بیتو بس تن را\r\nکه ستیست بسی از تبت به بس تن زار",
+      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eخمد ز سستی تب پشت بیتو بس تن را\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eکه ستیست بسی از تبت به بس تن زار\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
+      "PoemFormat": "Ghaside",
       "CoupletsCount": 1,
-      "MetreId": 18,
-      "MetreRefSectionIndex": 94
+      "MetreId": 18
     },
     {
       "Index": 19,
@@ -667,6 +655,18 @@
       "PoemFormat": "Ghaside",
       "CoupletsCount": 4,
       "MetreId": 3
+    },
+    {
+      "Index": 19,
+      "Number": 20,
+      "SectionType": "BandCouplets",
+      "VerseType": "Second",
+      "RhymeLetters": "ر",
+      "PlainText": "قد تو قامت طوبی لب تو شربت کوثر\r\nخط تو سر خط خوبی خد تو لاله نوبر",
+      "HtmlText": "\u003Cdiv class=\u0022b2\u0022 id=\u0022bn1\u0022\u003E\u003Cp\u003Eقد تو قامت طوبی لب تو شربت کوثر\u003C/p\u003E\r\n\u003Cp\u003Eخط تو سر خط خوبی خد تو لاله نوبر\u003C/p\u003E\u003C/div\u003E",
+      "CoupletsCount": 1,
+      "MetreId": 18,
+      "MetreRefSectionIndex": 94
     },
     {
       "Index": 20,
@@ -765,6 +765,17 @@
     {
       "Index": 23,
       "Number": 24,
+      "SectionType": "Band",
+      "VerseType": "Second",
+      "RhymeLetters": "ار",
+      "PlainText": "مرا که جان نکند تازه غیر غمزه تو\r\nنه میسزد که کنم جایت ای صنم دل تار\r\nیقین که جان رودم هر زمان ز حال از آنک\r\nتویی میانه جان لحظه لحظه ای خونخوار",
+      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eمرا که جان نکند تازه غیر غمزه تو\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eنه میسزد که کنم جایت ای صنم دل تار\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eیقین که جان رودم هر زمان ز حال از آنک\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eتویی میانه جان لحظه لحظه ای خونخوار\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
+      "CoupletsCount": 3,
+      "MetreRefSectionIndex": 22
+    },
+    {
+      "Index": 23,
+      "Number": 24,
       "SectionType": "BandCouplets",
       "VerseType": "Second",
       "RhymeLetters": "مکرد",
@@ -773,17 +784,6 @@
       "CoupletsCount": 3,
       "MetreId": 12,
       "MetreRefSectionIndex": 36
-    },
-    {
-      "Index": 23,
-      "Number": 24,
-      "SectionType": "Band",
-      "VerseType": "Second",
-      "RhymeLetters": "ار",
-      "PlainText": "مرا که جان نکند تازه غیر غمزه تو\r\nنه میسزد که کنم جایت ای صنم دل تار\r\nیقین که جان رودم هر زمان ز حال از آنک\r\nتویی میانه جان لحظه لحظه ای خونخوار",
-      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eمرا که جان نکند تازه غیر غمزه تو\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eنه میسزد که کنم جایت ای صنم دل تار\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eیقین که جان رودم هر زمان ز حال از آنک\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eتویی میانه جان لحظه لحظه ای خونخوار\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 3,
-      "MetreRefSectionIndex": 22
     },
     {
       "Index": 23,

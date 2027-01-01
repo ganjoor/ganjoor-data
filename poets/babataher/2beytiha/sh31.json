@@ -19,8 +19,8 @@
       "SectionType": "WholePoem",
       "VerseType": "First",
       "RhymeLetters": "یردارد",
-      "PlainText": "غریبی بس مرا دلگیر دارد\r\nفلک بر گردنم زنجیر دارد\r\nفلک از گردنم زنجیر بردار\r\nکه غربت خاک دامنگیر دارد",
-      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eغریبی بس مرا دلگیر دارد\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eفلک بر گردنم زنجیر دارد\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eفلک از گردنم زنجیر بردار\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eکه غربت خاک دامنگیر دارد\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
+      "PlainText": "غریبی بس مرا دلگیر دارد\r\nفلک بر گردنم زنجیر دارد\r\nفلک از گردنم زنجیر بردار\r\nکه غربت خاک دامن گیر دارد",
+      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eغریبی بس مرا دلگیر دارد\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eفلک بر گردنُم زنجیر دارد\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eفلک از گردنُم، زنجیر بردار\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eکه غربت خاک دامن‌گیر دارد\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "PoemFormat": "Dobeyti",
       "CoupletsCount": 2,
       "MetreId": 12
@@ -38,14 +38,14 @@
     {
       "VOrder": 2,
       "Position": "Left",
-      "Text": "فلک بر گردنم زنجیر دارد",
+      "Text": "فلک بر گردنُم زنجیر دارد",
       "CoupletIndex": 0,
       "SectionIndex1": 0
     },
     {
       "VOrder": 3,
       "Position": "Right",
-      "Text": "فلک از گردنم زنجیر بردار",
+      "Text": "فلک از گردنُم، زنجیر بردار",
       "CoupletIndex": 1,
       "SectionIndex1": 0,
       "CoupletSummary": "هوش مصنوعی: ای روزگار، این زنجیر را از گردنم بردار و رهایم کن، زیرا خاک غربت دامن آدمی را می‌گیرد و نمی‌گذارد به وطن بازگردد."
@@ -53,7 +53,7 @@
     {
       "VOrder": 4,
       "Position": "Left",
-      "Text": "که غربت خاک دامنگیر دارد",
+      "Text": "که غربت خاک دامن‌گیر دارد",
       "CoupletIndex": 1,
       "SectionIndex1": 0
     }

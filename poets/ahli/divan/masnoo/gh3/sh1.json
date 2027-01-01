@@ -90,18 +90,6 @@
     {
       "Index": 3,
       "Number": 4,
-      "SectionType": "BandCouplets",
-      "VerseType": "Second",
-      "RhymeLetters": "ت",
-      "PlainText": "بیت",
-      "HtmlText": "\u003Cdiv class=\u0022b2\u0022 id=\u0022bn1\u0022\u003E\u003Cp\u003Eبیت\u003C/p\u003E\u003C/div\u003E",
-      "CoupletsCount": 2,
-      "MetreId": 1,
-      "MetreRefSectionIndex": 1
-    },
-    {
-      "Index": 3,
-      "Number": 4,
       "SectionType": "WholePoem",
       "VerseType": "First",
       "RhymeLetters": "اجبخش",
@@ -110,6 +98,18 @@
       "PoemFormat": "Ghaside",
       "CoupletsCount": 1,
       "MetreId": 1
+    },
+    {
+      "Index": 3,
+      "Number": 4,
+      "SectionType": "BandCouplets",
+      "VerseType": "Second",
+      "RhymeLetters": "ت",
+      "PlainText": "بیت",
+      "HtmlText": "\u003Cdiv class=\u0022b2\u0022 id=\u0022bn1\u0022\u003E\u003Cp\u003Eبیت\u003C/p\u003E\u003C/div\u003E",
+      "CoupletsCount": 2,
+      "MetreId": 1,
+      "MetreRefSectionIndex": 1
     },
     {
       "Index": 4,
